@@ -378,6 +378,7 @@
           <a href="/#hotel" data-filter="hotel">ホテル</a>
           <a href="/#selection" data-filter="selection">Robu’s Selection</a>
           <a href="/about/">運営者</a>
+          <a href="/social/products/" data-social-products-link>SNSで紹介した商品</a>
         </nav>
       </div>
     </div>
@@ -1365,6 +1366,11 @@
       document.querySelectorAll('.nav a[data-filter]').forEach((item, index) => item.textContent = locale.nav[index]);
       const operatorLink = document.querySelector('.nav a:not([data-filter])');
       if (operatorLink) operatorLink.textContent = locale.operator;
+      const productsLink = document.querySelector('[data-social-products-link]');
+      if (productsLink) {
+        productsLink.href = locale.code === 'en' ? '/en/social/products/' : '/social/products/';
+        productsLink.textContent = locale.code === 'en' ? 'Products from social posts' : 'SNSで紹介した商品';
+      }
       document.querySelector('.lead').innerHTML = locale.lead;
       document.querySelector('.section h2').textContent = locale.section;
       button.textContent = digest.classList.contains('open') ? locale.close : locale.latest;
