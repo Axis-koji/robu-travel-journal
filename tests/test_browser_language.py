@@ -1,3 +1,4 @@
+from pathlib import Path
 import unittest
 
 from playwright.sync_api import sync_playwright
@@ -33,6 +34,24 @@ class BrowserLanguageTests(unittest.TestCase):
         href = page.locator('a[href*="sarashina-service-six-models-beta"]').first.get_attribute("href")
         self.assertEqual(href, "/en/articles/sarashina-service-six-models-beta/")
         context.close()
+
+    def test_english_home_article_links_have_existing_destinations(self):
+        root = Path(__file__).resolve().parents[1]
+        context = self.context("en-US")
+        try:
+            page = context.new_page()
+            page.goto(BASE + "/", wait_until="domcontentloaded")
+            cards = page.locator("#articleCards .card-body .article-preview-link")
+            self.assertGreater(cards.count(), 0)
+            for link in cards.all():
+                href = link.get_attribute("href")
+                with self.subTest(href=href):
+                    self.assertTrue((root / href.lstrip("/") / "index.html").is_file())
+                    if href.startswith("/articles/"):
+                        self.assertEqual(link.get_attribute("hreflang"), "ja")
+                        self.assertEqual(link.text_content(), "Read in Japanese")
+        finally:
+            context.close()
 
     def test_home_uses_japanese_browser_language_on_first_visit(self):
         context = self.context("ja-JP")

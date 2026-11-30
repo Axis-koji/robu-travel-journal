@@ -30,7 +30,7 @@ def ledger_for(config):
 
 
 def copy_site(root, out):
-    excluded = {".git", ".github", ".openai", ".social", "scripts", "tests", "docs", "records", "social", "_social_media"}
+    excluded = {".git", ".github", ".openai", ".social", "scripts", "tests", "docs", "records", "social", "_social_media", "wordpress-published"}
     names = subprocess.check_output(["git", "ls-files", "-z"], cwd=root).decode().split("\0")
     for name in names:
         public_products = name.startswith("social/products/")
