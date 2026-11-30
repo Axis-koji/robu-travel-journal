@@ -44,31 +44,35 @@ class BrowserLanguageTests(unittest.TestCase):
         self.assertEqual(href, "/articles/sarashina-service-six-models-beta/")
         context.close()
 
-    def test_english_browser_redirects_default_article_to_authored_english(self):
-        context = self.context("en-US")
-        page = context.new_page()
-        page.set_default_timeout(10_000)
-        page.goto(
-            BASE + "/articles/sarashina-service-six-models-beta/",
-            wait_until="domcontentloaded",
-        )
-        self.assertEqual(page.url, BASE + "/en/articles/sarashina-service-six-models-beta/")
-        self.assertEqual(page.locator("html").get_attribute("lang"), "en")
-        context.close()
+    def test_explicit_article_urls_keep_their_language(self):
+        for locale in ("ja-JP", "en-US"):
+            with self.subTest(locale=locale):
+                context = self.context(locale)
+                page = context.new_page()
+                for prefix, lang in (("", "ja"), ("/en", "en")):
+                    path = prefix + "/articles/moxy-umeda/"
+                    response = page.goto(BASE + path, wait_until="load")
+                    self.assertEqual(response.status, 200)
+                    self.assertEqual(page.url, BASE + path)
+                    self.assertEqual(page.locator("html").get_attribute("lang"), lang)
+                    self.assertEqual(
+                        page.locator('link[rel="canonical"]').get_attribute("href"),
+                        "https://www.axis-jp.net" + path,
+                    )
+                context.close()
 
-    def test_manual_japanese_choice_overrides_english_browser(self):
+    def test_article_language_picker_links_both_versions(self):
         context = self.context("en-US")
         page = context.new_page()
-        page.set_default_timeout(10_000)
-        page.goto(BASE + "/", wait_until="domcontentloaded")
-        page.locator(".language-trigger").click()
-        page.locator('[data-lang="ja"]').click()
-        page.goto(
-            BASE + "/articles/sarashina-service-six-models-beta/",
-            wait_until="domcontentloaded",
-        )
-        self.assertEqual(page.url, BASE + "/articles/sarashina-service-six-models-beta/")
-        self.assertEqual(page.locator("html").get_attribute("lang"), "ja")
+        page.goto(BASE + "/articles/moxy-umeda/", wait_until="load")
+        for target, path in (
+            ("en", "/en/articles/moxy-umeda/"),
+            ("ja", "/articles/moxy-umeda/"),
+        ):
+            page.locator("[data-robu-language-picker] summary").click()
+            page.locator(f'[data-robu-translation-language="{target}"]').click()
+            page.wait_for_url(BASE + path, wait_until="load")
+            self.assertEqual(page.locator("html").get_attribute("lang"), target)
         context.close()
 
     def test_article_shell_images_and_mobile_width(self):
