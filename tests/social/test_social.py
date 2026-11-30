@@ -7,7 +7,7 @@ import unittest
 from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
-from scripts.social.__main__ import select_articles, wait_for_media
+from scripts.social.__main__ import copy_site, select_articles, wait_for_media
 from scripts.social.content import PLATFORMS, caption, catalog, local_image
 from scripts.social.publish import DeliveryError, configure, delivery_id, publish, resolve
 from scripts.social.providers import Direct, Rejected, automatic_platforms, connection_settings
@@ -44,6 +44,23 @@ class MemoryLedger:
         if self.saves == self.fail_at:
             raise DeliveryError("write failed")
         self.persisted = copy.deepcopy(self.data)
+
+
+class SiteArtifactTests(unittest.TestCase):
+    def test_raw_wordpress_archives_are_not_published(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            archived = Path("wordpress-published/record/source.wordpress.html")
+            article = Path("articles/record/index.html")
+            for name in (archived, article):
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
+                (root / name).write_text("test", encoding="utf-8")
+            tracked = f"{archived.as_posix()}\0{article.as_posix()}\0".encode()
+            output = root / "_site"
+            with patch("scripts.social.__main__.subprocess.check_output", return_value=tracked):
+                copy_site(root, output)
+            self.assertFalse((output / archived).exists())
+            self.assertTrue((output / article).is_file())
 
 
 class ScopedSelectionTests(unittest.TestCase):
