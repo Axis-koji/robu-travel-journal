@@ -534,9 +534,10 @@
       "post_id": "1324933827363335_122134237647463588"
     },
     "amazon-japan-black-friday-2026-best-selling-laptops:instagram": {
-      "status": "submitting",
+      "status": "published",
       "attempted_at": "2026-12-03T22:28:29.472549+00:00",
-      "payload_hash": "cf0df80671bb2c064fc4cd13ea4bee8c5df52394fcf413a693ba58e02d599c1a"
+      "payload_hash": "cf0df80671bb2c064fc4cd13ea4bee8c5df52394fcf413a693ba58e02d599c1a",
+      "post_id": "18132637375755494"
     }
   },
   "channels": {
