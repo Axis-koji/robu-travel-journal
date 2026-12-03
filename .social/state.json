@@ -522,9 +522,10 @@
       "post_id": "1324933827363335_122134237431463588"
     },
     "amazon-black-friday-2026-7-picks:instagram": {
-      "status": "submitting",
+      "status": "published",
       "attempted_at": "2026-12-03T22:24:36.949894+00:00",
-      "payload_hash": "572cb8f4bfe84d2e18e0963f7231200a6c6084afb80c0448a26e08465eec0f29"
+      "payload_hash": "572cb8f4bfe84d2e18e0963f7231200a6c6084afb80c0448a26e08465eec0f29",
+      "post_id": "18141747964734614"
     }
   },
   "channels": {
