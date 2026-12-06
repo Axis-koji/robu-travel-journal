@@ -11,3 +11,8 @@
 - アフィリエイト: なし
 - 公式・一次情報: 京都大学研究成果ニュースとEcology論文DOIの2件
 - SNS: 記事公開のみ。投稿は未承認のため公開メタデータを無効化
+- 日本語URL: https://www.axis-jp.net/articles/gecko-planthopper-honeydew-madagascar/
+- 英語URL: https://www.axis-jp.net/en/articles/gecko-planthopper-honeydew-madagascar/
+- 本番検査: 2026-12-07 07:22 JST、日英ともHTTP 200、自己canonical、相互hreflang、index/follow、サイトマップ収録を確認
+- Google判定: 未確認。今回の公開経路には認証済みGoogle Search Console URL検査コンテキストがないため、公開URLテストとインデックス登録リクエストは未実施
+- 検索登録状況: 公開済み・Google検索登録待ち。実際の登録とGoogleが選んだcanonicalは再クロール後に確認する
