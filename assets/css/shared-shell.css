@@ -335,8 +335,12 @@
   background-image: linear-gradient(var(--robu-header-tab-overlay), var(--robu-header-tab-overlay)), url("/assets/images/category-selection.jpg");
 }
 
-.robu-common-header .main-nav a:nth-child(7) {
+.robu-common-header .main-nav a[href="/about/"] {
   background-image: linear-gradient(var(--robu-header-tab-overlay), var(--robu-header-tab-overlay)), url("/assets/images/hero-user-photo-2026-08-09.jpg");
+}
+
+.robu-common-header .main-nav a[href$="/why/"] {
+  background-image: linear-gradient(var(--robu-header-tab-overlay), var(--robu-header-tab-overlay)), url("/assets/images/category-travel.jpg");
 }
 
 .robu-common-header .main-nav a:hover,

@@ -32,7 +32,7 @@
     wait_for_update: 500
   });
 
-  var cssHref = '/assets/css/shared-shell.css?v=20261003-desktop-left-toc-1';
+  var cssHref = '/assets/css/shared-shell.css?v=20261207-why-v2';
   var selectionCssHref = '/assets/css/robus-selection-theme.css?v=20261025-related-readable-1';
   var homePath = window.location.pathname === '/' || window.location.pathname === '/index.html';
   var articlePath = /^\/(?:en\/)?articles\//.test(window.location.pathname);
@@ -292,6 +292,7 @@
   function currentNavigationKey(shellTheme) {
     if (shellTheme === 'selection') return 'selection';
     if (/^\/about\/?$/.test(currentPath)) return 'about';
+    if (/^\/(?:en\/)?(?:why\/?|articles\/ryokan-hiroen\/?)$/.test(currentPath)) return 'why';
     return regularArticleNavigation[currentPath] || 'home';
   }
 
@@ -326,6 +327,7 @@
 
   function headerMarkup(shellTheme, currentNavKey) {
     var selection = shellTheme === 'selection';
+    var isEnglish = document.documentElement.lang === 'en';
     var brand = selection ? 'Robu’s Selection' : 'ろぶーの<span>気になる事</span>';
     var navigationItems = [
       ['home', '/', 'ホーム'],
@@ -334,7 +336,10 @@
       ['travel', '/#travel', '旅行'],
       ['hotel', '/#hotel', 'ホテル'],
       ['selection', '/#selection', 'Robu’s Selection'],
-      ['about', '/about/', '運営者']
+      ['why', isEnglish ? '/en/why/' : '/why/', isEnglish ? 'Why Is That?' : 'これ、なんで？'],
+      ['social-products', isEnglish ? '/en/social/products/' : '/social/products/',
+        isEnglish ? 'Products from social posts' : 'SNSで紹介した商品'],
+      ['about', '/about/', isEnglish ? 'About' : '運営者']
     ];
     var navigation = navigationItems.map(function (item) {
       var current = item[0] === currentNavKey ? ' aria-current="page"' : '';
@@ -553,7 +558,8 @@
 
     var details = document.createElement('details');
     details.className = 'robu-article-toc-details';
-    details.open = true;
+    details.open = !document.body.hasAttribute('data-robu-toc-collapse-mobile') ||
+      !window.matchMedia('(max-width: 720px)').matches;
 
     var summary = document.createElement('summary');
     summary.textContent = 'この記事の目次';
