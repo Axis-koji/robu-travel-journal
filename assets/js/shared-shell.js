@@ -292,7 +292,7 @@
   function currentNavigationKey(shellTheme) {
     if (shellTheme === 'selection') return 'selection';
     if (/^\/about\/?$/.test(currentPath)) return 'about';
-    if (/^\/(?:en\/)?(?:why\/?|articles\/ryokan-hiroen\/?)$/.test(currentPath)) return 'why';
+    if (/^\/(?:en\/)?(?:why\/?|articles\/(?:ryokan-hiroen|cup-noodle)\/?)$/.test(currentPath)) return 'why';
     return regularArticleNavigation[currentPath] || 'home';
   }
 
