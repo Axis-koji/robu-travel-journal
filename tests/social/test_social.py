@@ -47,6 +47,29 @@ class MemoryLedger:
 
 
 class SiteArtifactTests(unittest.TestCase):
+    def test_pages_keeps_current_artwork_and_sources(self):
+        from scripts.social.__main__ import ARCHIVED_ARTWORK
+        keep = {
+            "assets/images/coming-soon-guide-v7.png",
+            "articles/seiko-lukia-liberty-limited-2026/lukia-liberty-concept-detail-heg-floral-v8.png",
+            "articles/seiko-lukia-liberty-limited-2026/lukia-liberty-concept-hero-heg-floral-v8.png",
+            "assets/images/articles/oceanus-ocw-p3000/detail-v6.png",
+            "articles/other/detail-v5.png",
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            out = root / "_site"
+            names = keep | ARCHIVED_ARTWORK
+            for name in names:
+                (root / name).parent.mkdir(exist_ok=True, parents=True)
+                (root / name).write_bytes(b"picture")
+            listing = b"".join(name.encode() + b"\0" for name in names)
+            with patch("scripts.social.__main__.subprocess.check_output", return_value=listing):
+                copy_site(root, out)
+            for name in names:
+                self.assertTrue((root / name).is_file(), name)
+                self.assertEqual((out / name).is_file(), name in keep, name)
+
     def test_only_migrated_soufuren_video_is_omitted(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
