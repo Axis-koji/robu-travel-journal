@@ -29,10 +29,29 @@ def ledger_for(config):
     return Ledger(os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN"), config["site_url"])
 
 
+# Only superseded variants. Keep Git originals and all current media URLs.
+ARCHIVED_ARTWORK = frozenset({
+    "articles/seiko-lukia-liberty-limited-2026/lukia-liberty-concept-detail-v4.png",
+    "articles/seiko-lukia-liberty-limited-2026/lukia-liberty-concept-hero-v4.png",
+    "assets/images/articles/oceanus-ocw-p3000/detail-v5.png",
+    "assets/images/coming-soon-digger-v1.png",
+    "assets/images/coming-soon-guide-v4.svg",
+    "assets/images/coming-soon-guide-v5.svg",
+    "assets/images/coming-soon-guide-v6.svg",
+    "assets/images/coming-soon-pattern-1.png",
+    "assets/images/coming-soon-pattern-2.png",
+    "assets/images/coming-soon-pattern-3.png",
+    "assets/images/coming-soon-pattern-4.png",
+    "assets/images/coming-soon-pattern-5.png",
+})
+
+
 def copy_site(root, out):
     excluded = {".git", ".github", ".openai", ".social", "scripts", "tests", "docs", "records", "social", "_social_media", "wordpress-published"}
     names = subprocess.check_output(["git", "ls-files", "-z"], cwd=root).decode().split("\0")
     for name in names:
+        if name in ARCHIVED_ARTWORK:
+            continue
         # Keep the original in Git for rollback, but serve this clip through YouTube.
         if name == "articles/soufuren-kyoto-shichijo-omiya/soufuren-yakisoba-cooking.mp4":
             continue
