@@ -47,6 +47,26 @@ class MemoryLedger:
 
 
 class SiteArtifactTests(unittest.TestCase):
+    def test_only_migrated_soufuren_video_is_omitted(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            article = Path("articles/soufuren-kyoto-shichijo-omiya")
+            clip = article / "soufuren-yakisoba-cooking.mp4"
+            keep = [article / "index.html", article / "soufuren-yakisoba-finishing.jpg",
+                    article / "other.mp4", Path("articles/another") / clip.name]
+            tracked = [clip, *keep]
+            for name in tracked:
+                (root / name).parent.mkdir(parents=True, exist_ok=True)
+                (root / name).write_bytes(b"test")
+            listing = b"".join(name.as_posix().encode() + b"\0" for name in tracked)
+            output = root / "_site"
+            with patch("scripts.social.__main__.subprocess.check_output", return_value=listing):
+                copy_site(root, output)
+            self.assertFalse((output / clip).exists())
+            self.assertTrue((root / clip).is_file())
+            for name in keep:
+                self.assertTrue((output / name).is_file(), name)
+
     def test_raw_wordpress_archives_are_not_published(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

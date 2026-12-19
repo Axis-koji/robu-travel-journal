@@ -33,6 +33,9 @@ def copy_site(root, out):
     excluded = {".git", ".github", ".openai", ".social", "scripts", "tests", "docs", "records", "social", "_social_media", "wordpress-published"}
     names = subprocess.check_output(["git", "ls-files", "-z"], cwd=root).decode().split("\0")
     for name in names:
+        # Keep the original in Git for rollback, but serve this clip through YouTube.
+        if name == "articles/soufuren-kyoto-shichijo-omiya/soufuren-yakisoba-cooking.mp4":
+            continue
         public_products = name.startswith("social/products/")
         if not name or (Path(name).parts[0] in excluded and not public_products) or name.endswith((".md", ".py", ".ps1")):
             continue
