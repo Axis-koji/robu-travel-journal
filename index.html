@@ -188,6 +188,17 @@
     h1 { font-size: clamp(50px,8vw,105px); line-height: 1.03; letter-spacing: .06em; margin: 24px 0; }
     h1 em { font-style: normal; color: #e0f7f6; }
     .lead { font-size: 17px; line-height: 2; margin-bottom: 28px; }
+    .video-gift-link {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 52px; max-width: 100%; padding: 12px 16px;
+      background: #e0f7f6; color: #073441; text-shadow: none;
+      font-weight: 700; font-size: 15px; line-height: 1.5;
+      margin: 0 10px 12px 0; vertical-align: middle; text-decoration: none;
+    }
+    .video-gift-link:hover, .video-gift-link:focus-visible { background: white; text-decoration: underline; }
+    @media (max-width: 600px) {
+      .video-gift-link { display: flex; width: fit-content; margin-right: 0; font-size: 14px; }
+    }
     .latest-button {
       appearance: none;
       border: 1px solid rgba(255,255,255,.8);
@@ -388,6 +399,7 @@
       <p class="kicker">LIFE &amp; TRAVEL JOURNAL</p>
       <h1>ろぶーの<br><em>気になる事</em></h1>
       <p class="lead">今日の話題、街の空気感、暮らしの知恵を、ひと目で見てすぐ読める形で並べました。</p>
+      <a class="video-gift-link" href="/articles/furusato-year-end-2026/#video-gifts">ふるさと納税｜動画の返礼品6つを見る</a>
       <button class="latest-button" type="button" aria-expanded="false" aria-controls="latestDigest">最新の記事ダイジェスト</button>
       <article class="latest-digest" id="latestDigest" aria-live="polite"></article>
     </div>
@@ -1434,6 +1446,9 @@
       document.querySelectorAll('.nav a[data-filter]').forEach((item, index) => item.textContent = locale.nav[index]);
       const operatorLink = document.querySelector('.nav a[href="/about/"]');
       if (operatorLink) operatorLink.textContent = locale.code === 'en' ? 'About' : locale.operator;
+      const giftsLink = document.querySelector('.video-gift-link');
+      giftsLink.href = locale.code === 'en' ? '/en/articles/furusato-year-end-2026/#video-gifts' : '/articles/furusato-year-end-2026/#video-gifts';
+      giftsLink.textContent = locale.code === 'en' ? 'Furusato Nozei · 6 gifts from the videos' : 'ふるさと納税｜動画の返礼品6つを見る';
       const productsLink = document.querySelector('[data-social-products-link]');
       if (productsLink) {
         productsLink.href = locale.code === 'en' ? '/en/social/products/' : '/social/products/';
