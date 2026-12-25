@@ -693,7 +693,7 @@
     });
     document.body.appendChild(banner);
     var preferred = banner.querySelector('[data-robu-consent="' + (storedConsent || 'denied') + '"]');
-    if (preferred) preferred.focus();
+    if (preferred) preferred.focus({ preventScroll: true });
   }
 
   function init() {
