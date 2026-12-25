@@ -1,6 +1,8 @@
 (function () {
   'use strict';
   const gifts = {
+    B0BTLHNCK1: 'gyutan',
+    B0HGFLFSST: 'ginzake',
     B0DJQVTWDY: 'gyoza',
     B0GGPZ43F7: 'rice',
     B0DNFM8MBW: 'hamburg',
