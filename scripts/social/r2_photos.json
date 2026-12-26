@@ -1,0 +1,810 @@
+[
+  {
+    "src": "articles/anker-power-bank-25000mah-review/IMG_20260926_072143.jpg",
+    "source_sha256": "dc6da12a774b0febfbca40a3f4eb306d62eee4ec9ea8e76a7b5baaf042a2578b",
+    "object_key": "p-3bd41f831700f1747fadbfa6.jpg",
+    "sha256": "3bd41f831700f1747fadbfa637ad4cff0ef666595e95565cec780076dcd1ba6f",
+    "bytes": 88711,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/anker-power-bank-25000mah-review/IMG_20260926_072156.jpg",
+    "source_sha256": "a9bbeaeec32dde9af81bcbc248094cbb01594841432bd34c3d7ec47d404ad75f",
+    "object_key": "p-a4e93fd552ea1984d4062444.jpg",
+    "sha256": "a4e93fd552ea1984d40624445477fb03ef151e88184a005fc7591e6d70c54ff7",
+    "bytes": 118651,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/aoi-noen-fruit-cafe/aoi-noen-exterior.jpg",
+    "source_sha256": "b111f78bfa1ffa0061c5b5ebf8281331b6bff795d16105e34b40ced1f2b04242",
+    "object_key": "p-26b850485cd6f445ad85d508.jpg",
+    "sha256": "26b850485cd6f445ad85d508fe6db53907bb12f882b53cad6505729f1f27994d",
+    "bytes": 197657,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/aoi-noen-fruit-cafe/budou-no-ki-interior.jpg",
+    "source_sha256": "44982129a9d84a1939f7fa4029f9ace790f375a268e3adbe05550967b6e1459c",
+    "object_key": "p-1889beea88cecb53b449d25f.jpg",
+    "sha256": "1889beea88cecb53b449d25ff32486a68e5d9c13b5bac9e3184e814af52a0eb8",
+    "bytes": 196139,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/aoi-noen-fruit-cafe/fruit-specials.jpg",
+    "source_sha256": "b87637ff19e0bb04e07f60c8889031f5386cb61ee735c8612618f65cdc57d674",
+    "object_key": "p-bebc07630609262b8b24f984.jpg",
+    "sha256": "bebc07630609262b8b24f984cb280d765850a81587f2044e9359b71d04670d14",
+    "bytes": 255850,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/aoi-noen-fruit-cafe/fruit-tart-takeaway.jpg",
+    "source_sha256": "12fbe01b5da444800a6298ce7d909c5b6600bf027e302b2621577dbe6b7ab6d6",
+    "object_key": "photos-v1/v1-f4f48c1259c1edf4f1a26a7fa781e5f1e13f187373fb7a384066c64f0d9588ab.jpg",
+    "sha256": "f4f48c1259c1edf4f1a26a7fa781e5f1e13f187373fb7a384066c64f0d9588ab",
+    "bytes": 520718,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/aoi-noen-fruit-cafe/lumiere-du-ciel-tart-case.jpg",
+    "source_sha256": "eeb2226243e39f2bfd353d0c8dd1a150b2bf9faf286c724a68ce9d08e67e813f",
+    "object_key": "p-9473dc79a0064b67a7f131cc.jpg",
+    "sha256": "9473dc79a0064b67a7f131cce2448b85544ef902275d1b8cf5c0c6ceaa8323fd",
+    "bytes": 237024,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/aoi-noen-fruit-cafe/melon-juice.jpg",
+    "source_sha256": "a40bfe5ca0782f3267ae52805a839dd5ffeb7314b73fcbfe2f0ae5f2b65bdd1e",
+    "object_key": "photos-v1/v1-3f2effa4868d79fb2a488633e8c333309f37d9130982020004436c2511374f95.jpg",
+    "sha256": "3f2effa4868d79fb2a488633e8c333309f37d9130982020004436c2511374f95",
+    "bytes": 596917,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/aoi-noen-fruit-cafe/premium-fruit-display.jpg",
+    "source_sha256": "c699b696666f7c630a74eb6efc82ec138069e46ec19bb18966850e4067ffbbbc",
+    "object_key": "p-2db74f7358dfbe19b3fee78e.jpg",
+    "sha256": "2db74f7358dfbe19b3fee78e7afa25319c3ff841905fe582981ba50bf37073be",
+    "bytes": 306992,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/aoi-noen-fruit-cafe/watermelon-juice.jpg",
+    "source_sha256": "5d6ac2673b31bf78c580746f8da23b0eb374886623a08fd7da724cd6f1e08370",
+    "object_key": "photos-v1/v1-74655f83d06ef033bee0ccd47028e7c43f6dfcca90376f00ba85651c14a15b7d.jpg",
+    "sha256": "74655f83d06ef033bee0ccd47028e7c43f6dfcca90376f00ba85651c14a15b7d",
+    "bytes": 620062,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/azusa-ice-coffee/ice-coffee-hero.jpg",
+    "source_sha256": "b6626476b96c14b0711007cf668cf2e6df9ba9924b219fec7194c215c5bab00d",
+    "object_key": "photos-v1/v1-885206709b98e29a0d08b68d4e916340525b787b65529ffba899d0d755553364.jpg",
+    "sha256": "885206709b98e29a0d08b68d4e916340525b787b65529ffba899d0d755553364",
+    "bytes": 211939,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/azusa-ice-coffee/ice-coffee-melting.jpg",
+    "source_sha256": "3b2d152e2de70905c3375cc53c947c9baa12e2dd173305efa1acaa283d489ed9",
+    "object_key": "p-7c5ac1fef1cd216a5dd02658.jpg",
+    "sha256": "7c5ac1fef1cd216a5dd026589604daa067f6176c147ff8a7bad81c5b00d16a0e",
+    "bytes": 134769,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/azusa-ice-coffee/ice-coffee-side.jpg",
+    "source_sha256": "b7d9850946a9527d8473e17934f64d91321c81763b1a61e356e8944117695d83",
+    "object_key": "photos-v1/v1-e39aa3d7d61caedc427b14739b21b37bf012c9304c3ed8ab8411d1126e2532e1.jpg",
+    "sha256": "e39aa3d7d61caedc427b14739b21b37bf012c9304c3ed8ab8411d1126e2532e1",
+    "bytes": 225841,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/azusa-ice-coffee/ice-vessel-after.jpg",
+    "source_sha256": "49b4ec5a4bc0c1b176028ef9a92895a4faabf32c37ca2758ec1e251dd2c0e4b5",
+    "object_key": "p-f4b249c0ebf544c4d00c89ac.jpg",
+    "sha256": "f4b249c0ebf544c4d00c89acd683904e4e97c477caf64858df617fb63c2c1449",
+    "bytes": 32270,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/azusa-ice-coffee/ice-vessel-and-milk.jpg",
+    "source_sha256": "8b536e319717e16e4bc5bc9f7c7442fe8b712acf3cf7a6ef4c12c3785fcbc9a5",
+    "object_key": "p-33dc4ede776c5062441f70e2.jpg",
+    "sha256": "33dc4ede776c5062441f70e2e3c225d88b39c14c6186cab7fd4ce6d9e5119102",
+    "bytes": 222197,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/izutsu-yatsuhashi-shinkouetsu/curry.jpg",
+    "source_sha256": "1ccf5d71e559572203e88baf988c35bb3a5ee0f15ef30e3875061087c7dcf6f7",
+    "object_key": "photos-v1/v1-d077319dd1e91b9c37592faac2369a7dc078d1bcd577387d3c473a8f35be5ccb.jpg",
+    "sha256": "d077319dd1e91b9c37592faac2369a7dc078d1bcd577387d3c473a8f35be5ccb",
+    "bytes": 418018,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/izutsu-yatsuhashi-shinkouetsu/duck-sable.jpg",
+    "source_sha256": "3f5567b02f43e08214d3777d3149f6be69fd770bd6db4052f09c02cf52ca0364",
+    "object_key": "p-c40ffae214f1059795791c31.jpg",
+    "sha256": "c40ffae214f1059795791c31b711f51d9dc0a6d0968de8625ca25c4ec2049d95",
+    "bytes": 317470,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/izutsu-yatsuhashi-shinkouetsu/hayashi.jpg",
+    "source_sha256": "8a21e5e74c18181bdd38d609ea93e8c1e02d3b35efe577f8ddb190cb4ec9500d",
+    "object_key": "photos-v1/v1-f668b7a910126193b1c1c14d947723acd347251a4f6084d7e2ebc2e8beacb4f0.jpg",
+    "sha256": "f668b7a910126193b1c1c14d947723acd347251a4f6084d7e2ebc2e8beacb4f0",
+    "bytes": 385123,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/izutsu-yatsuhashi-shinkouetsu/matcha.jpg",
+    "source_sha256": "85aae1409bbb95efe98b3bec4cffcafeec8868f17908c0ed5336461c352a10e0",
+    "object_key": "photos-v1/v1-de6314389a1c606e4f0127654972501c4afa1489f765e1dd42397c8b2fddaec9.jpg",
+    "sha256": "de6314389a1c606e4f0127654972501c4afa1489f765e1dd42397c8b2fddaec9",
+    "bytes": 294226,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/izutsu-yatsuhashi-shinkouetsu/seasonal.jpg",
+    "source_sha256": "451dfe17a4c9bc85f8a7bc9e1ef523c8c5ed2f8876f2722db0e276f682733b66",
+    "object_key": "p-bd650c8691fdd773a7f8e56f.jpg",
+    "sha256": "bd650c8691fdd773a7f8e56fab4feeb344fa15316da4e028a3827e28466c955a",
+    "bytes": 338000,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/izutsu-yatsuhashi-shinkouetsu/shine-muscat.jpg",
+    "source_sha256": "875647203998190f938323ae7d16148aefe72aea3aeffbf355147dcba0d7079c",
+    "object_key": "p-990fbf231bac5a7f4b88bab5.jpg",
+    "sha256": "990fbf231bac5a7f4b88bab5df3d11a13262c737b7790624439dd23e577a740b",
+    "bytes": 365326,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/izutsu-yatsuhashi-shinkouetsu/spoons.jpg",
+    "source_sha256": "d0d8896c45490d860cb4516d825f7d39afa5ae3ad7df008e1896d2709fbccdcf",
+    "object_key": "p-967dee6b6d243a4812b101cc.jpg",
+    "sha256": "967dee6b6d243a4812b101ccacaaf6447e5df0f386f68f8b39035afebe6040e5",
+    "bytes": 311181,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/izutsu-yatsuhashi-shinkouetsu/storefront.jpg",
+    "source_sha256": "69ee9e63970135bb4dba944c3f6c88f97820633e007cd6c8cc273976f37cf327",
+    "object_key": "p-727470c71c152f22bd3ff2c1.jpg",
+    "sha256": "727470c71c152f22bd3ff2c1899daeb763681bc8db6d7146e1b5c8dfd4c4cb6a",
+    "bytes": 309857,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/kyoto-favorite-unagi-day/maisaka-set-before-opening.jpg",
+    "source_sha256": "946067ff6e4de581666cfab1c40ea54994d75a0c3b6ff8b583fa1a996eee6b3d",
+    "object_key": "photos-v1/v1-600cad2a27dbb0bf5cabbf17b5b9cfe7b5f8bea1df828bcd09a233a77c4722cc.jpg",
+    "sha256": "600cad2a27dbb0bf5cabbf17b5b9cfe7b5f8bea1df828bcd09a233a77c4722cc",
+    "bytes": 310975,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/kyoto-favorite-unagi-day/maisaka-soup.jpg",
+    "source_sha256": "c78886d5ff1171ff75b0c5d62c16ecd2b20f38a546e07a54e15f1f29cfd2f6c2",
+    "object_key": "photos-v1/v1-da408efae50b9f953f8480dab94d3ddd63aa6c6463a5e377116ab00cf815f6aa.jpg",
+    "sha256": "da408efae50b9f953f8480dab94d3ddd63aa6c6463a5e377116ab00cf815f6aa",
+    "bytes": 304410,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/kyoto-favorite-unagi-day/maisaka-storefront.jpg",
+    "source_sha256": "756af5a55985e2239d3439505ddcdf4329a5bdc59a600e6047ab7fe0567ee90a",
+    "object_key": "p-b6ade7166e5be1cb6c6f418e.jpg",
+    "sha256": "b6ade7166e5be1cb6c6f418e9da913f0703bc3537827568552d110b1c0cec1cc",
+    "bytes": 377004,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/kyoto-favorite-unagi-day/maisaka-unagi-set.jpg",
+    "source_sha256": "835205a35574b36aa7052242947116037e7d221e9a3a2bc2410c45fa71d687b8",
+    "object_key": "photos-v1/v1-5182b563a3afafebf437b7198d8d90823c52b4eafd0f11d7d392485eb24809f4.jpg",
+    "sha256": "5182b563a3afafebf437b7198d8d90823c52b4eafd0f11d7d392485eb24809f4",
+    "bytes": 367432,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/bread.jpg",
+    "source_sha256": "0cc67e1fe7d02598d6da56fadc232222f5502707b5a10428fef1fcd62bb0ad7b",
+    "object_key": "p-fe2dcf5fc9f724a81847f96f.jpg",
+    "sha256": "fe2dcf5fc9f724a81847f96f5c081cbbc00fc78abd56468e5fe103d78d40b51f",
+    "bytes": 534617,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/breakfast.jpg",
+    "source_sha256": "dafc7aeff3eb073708f1ec2292f6f2a90aeb655a0c4346f906029945c6ed4762",
+    "object_key": "photos-v1/v1-a9f5efdb46c681481e62248e537be8bf6dcc788e00f0ea13d5f2e55171373170.jpg",
+    "sha256": "a9f5efdb46c681481e62248e537be8bf6dcc788e00f0ea13d5f2e55171373170",
+    "bytes": 609909,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/buffet.jpg",
+    "source_sha256": "c7e4f9e591fb6548b04efb74dd0a54dda6ac69b172141abc9b1f2b588facfd7c",
+    "object_key": "p-0fca1d30de996f2408a237dd.jpg",
+    "sha256": "0fca1d30de996f2408a237dd953649cb0cb02add9fdde084b6cdd3b607844029",
+    "bytes": 604816,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/cereal.jpg",
+    "source_sha256": "296941ffbfd78e7c33c7a0a117c35c2c84c5e54987e3d93d0b55b3990ae8228f",
+    "object_key": "p-b9f4aa559e281eec4c58e3be.jpg",
+    "sha256": "b9f4aa559e281eec4c58e3be1705e00958301600b89ad14338e598a3f24e7f60",
+    "bytes": 575789,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/coffee.jpg",
+    "source_sha256": "12db7f4c88d011c4a675ce31e3689b634c1ab4b01fa244b4fc1d30138cf4e393",
+    "object_key": "p-3e28a40f1e0b9646e80401a1.jpg",
+    "sha256": "3e28a40f1e0b9646e80401a1c3312a95027b910444a94094f0136c1b6599289d",
+    "bytes": 649507,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/donut.jpg",
+    "source_sha256": "5ee23552055dd5b8551cdcfce9f71c915cdc6fb0a89b9211af04e04f44623864",
+    "object_key": "photos-v1/v1-743a0cfd85281326d5bad5add3302533063857722cf4283e27d8fa4f68e7cc08.jpg",
+    "sha256": "743a0cfd85281326d5bad5add3302533063857722cf4283e27d8fa4f68e7cc08",
+    "bytes": 332847,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/rice.jpg",
+    "source_sha256": "3b28ea557b2b0f1bac8c98bb82062bece7f2a293d98b8dcb62f86ef4841b1dd2",
+    "object_key": "p-32cda8cb835ddc06e08cc34f.jpg",
+    "sha256": "32cda8cb835ddc06e08cc34f808f1b35a43ab41a4cd9b46412dbaa2f872f3b70",
+    "bytes": 588709,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/room-reference.jpg",
+    "source_sha256": "dc285930d15675a0aa2c976c85a91c7dd27f05a15bedbb095d3fffc5afa5133d",
+    "object_key": "p-6f2f82989756a88a1ea8285f.jpg",
+    "sha256": "6f2f82989756a88a1ea8285f9ebf3dba08e3e508f6eb5086874d2292051843a1",
+    "bytes": 385931,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/salad.jpg",
+    "source_sha256": "42b0b6d82d4867475081d8c2723a95fa16dadb1e1ba14ea0bbfe9e7222b97eb5",
+    "object_key": "p-a6fe6b4fe83e9fcca6476db1.jpg",
+    "sha256": "a6fe6b4fe83e9fcca6476db15c1c8f7209e7c4f666b5cac6a682cfa3201ded89",
+    "bytes": 260870,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/moxy-umeda/shower-reference.jpg",
+    "source_sha256": "2c56586388dafe742d7a0770ee5955bcf71e6e407b8db14a55c818af7b0f3484",
+    "object_key": "p-b549a9777e95a0b30587792e.jpg",
+    "sha256": "b549a9777e95a0b30587792eced36883de2e260db7e1af3e5b9ac0224a58ee0f",
+    "bytes": 183534,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/bowl-one.jpg",
+    "source_sha256": "8c162f5c22bdae3415e455606aa704544312f4c1f7e0accc929644197273f1b3",
+    "object_key": "photos-v1/v1-0b002138d299852c2cd7ac694838b4330059ca3228737d389bf5787b8ba03962.jpg",
+    "sha256": "0b002138d299852c2cd7ac694838b4330059ca3228737d389bf5787b8ba03962",
+    "bytes": 172786,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/bowl-two.jpg",
+    "source_sha256": "237edf374e6a41bd69da63e3c6f88c9fb286a8cc10fd898e229b5fa938945c9c",
+    "object_key": "photos-v1/v1-e2c6363ee0893d9893dfb7f72c6f587ff25da53e749d3039316266067e4ec763.jpg",
+    "sha256": "e2c6363ee0893d9893dfb7f72c6f587ff25da53e749d3039316266067e4ec763",
+    "bytes": 159390,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/bridge.jpg",
+    "source_sha256": "41c2455bc8a20ef0b5ed4da1282d8e04825da0085a45e517d7c32d72f8f62f9f",
+    "object_key": "photos-v1/v1-e2614640c708439e73afda3ec060efeb74de007bbb8f90619d773e60091ee3b7.jpg",
+    "sha256": "e2614640c708439e73afda3ec060efeb74de007bbb8f90619d773e60091ee3b7",
+    "bytes": 263802,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/cave-wide.jpg",
+    "source_sha256": "7313683aef54dbc0861b695bd3d94232256354ec73f06d61afece5a8ad1f6aa7",
+    "object_key": "photos-v1/v1-9d38895c351fc0476cd4caa50e2816550e86e3aaf20acadd1ae21b954137972f.jpg",
+    "sha256": "9d38895c351fc0476cd4caa50e2816550e86e3aaf20acadd1ae21b954137972f",
+    "bytes": 324442,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/eggs.jpg",
+    "source_sha256": "be7b8cd2e353f69aec01a316b4538b30ef43d9ab057e246104f4e70339915547",
+    "object_key": "photos-v1/v1-c443bc04d178a748073c343a30388cff9f740762e96aaace83f3120149ba6c60.jpg",
+    "sha256": "c443bc04d178a748073c343a30388cff9f740762e96aaace83f3120149ba6c60",
+    "bytes": 231982,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/formations.jpg",
+    "source_sha256": "aa834132e108d1d52b2dd24d4efd2c3853a8db15cbdaa37685c870e9e401815e",
+    "object_key": "photos-v1/v1-df482265a907bf512589db938ba746f00ce46581ab42bfcb89df30de316c3ec9.jpg",
+    "sha256": "df482265a907bf512589db938ba746f00ce46581ab42bfcb89df30de316c3ec9",
+    "bytes": 311680,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/meal.jpg",
+    "source_sha256": "d1e5e824cea53fd18ff60a09238e0bc2ad198a01ac2b870b48a2c6c0a06860c4",
+    "object_key": "photos-v1/v1-c1ed2b19b8fe25b2fbed4c07f3ac9d9a081b837d84d8b231383a025ec2f6c403.jpg",
+    "sha256": "c1ed2b19b8fe25b2fbed4c07f3ac9d9a081b837d84d8b231383a025ec2f6c403",
+    "bytes": 199740,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/office.jpg",
+    "source_sha256": "7d957aed395b4df0aa59e56416738c85fef4af78d2706aec43e56eec4d6fdafe",
+    "object_key": "v1-0fb97fba769caf56ee6b5848942f5f43dc17e6266210f0953e40f1f40b0ed17c.jpg",
+    "sha256": "0fb97fba769caf56ee6b5848942f5f43dc17e6266210f0953e40f1f40b0ed17c",
+    "bytes": 457224,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/restaurant.jpg",
+    "source_sha256": "40aeccfe97c07c5d5809b52a30d1820bace8f73894f4a7d3dc7b37dc95b46e9a",
+    "object_key": "p-f92bd27487ab95045080d043.jpg",
+    "sha256": "f92bd27487ab95045080d0432f9f491579068c7a33a8742b506ed457f8e530af",
+    "bytes": 324744,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/rice-egg.jpg",
+    "source_sha256": "0139c24a60ace5f0f56dbdf16ed2abefcfe314678e5fc867a226af3b9efdaf4b",
+    "object_key": "v1-e273a28263137b7cf927920aa4ede7aed726b5830f361d453ecca919244980d4.jpg",
+    "sha256": "e273a28263137b7cf927920aa4ede7aed726b5830f361d453ecca919244980d4",
+    "bytes": 216998,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/stairs.jpg",
+    "source_sha256": "2c0906c5f17e75b15dde0c16017530f4ef392adcd0a07265e14540b1130875ac",
+    "object_key": "photos-v1/v1-0249f2725e439b4b607a7901eb5e285347b958ade8f005b7b1697d5b6cbe7b42.jpg",
+    "sha256": "0249f2725e439b4b607a7901eb5e285347b958ade8f005b7b1697d5b6cbe7b42",
+    "bytes": 252375,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/shizushi-drive/udon.jpg",
+    "source_sha256": "e76473939fe33723af372fd703a05625c2e4178d497917c5ce8a8340643ae89f",
+    "object_key": "photos-v1/v1-f03544ff8e0357f37c065e134e591a5e021eb7359c4ecc297e41b9f2a519a864.jpg",
+    "sha256": "f03544ff8e0357f37c065e134e591a5e021eb7359c4ecc297e41b9f2a519a864",
+    "bytes": 199607,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/soufuren-kyoto-shichijo-omiya/soufuren-noodles-on-griddle.jpg",
+    "source_sha256": "3d833b6056a76dbf0a2f4e3b7358d1b24a8e23233c49729a0c45a50647370b08",
+    "object_key": "p-de634af37c9726307c3e1d00.jpg",
+    "sha256": "de634af37c9726307c3e1d00f64b71b140bee305aeb8d7b87f75fdaa051efb6b",
+    "bytes": 334620,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/soufuren-kyoto-shichijo-omiya/soufuren-storefront.jpg",
+    "source_sha256": "7432e47534deca71a5703833b325585d6ac9a48bd652e5f5b10132d3060a646e",
+    "object_key": "p-5180ab2cebf1e0b9c96eaa4a.jpg",
+    "sha256": "5180ab2cebf1e0b9c96eaa4a94ad2df1ac392f61b7741f162d154dc9fad62475",
+    "bytes": 1569073,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/soufuren-kyoto-shichijo-omiya/soufuren-takeout-yakisoba.jpg",
+    "source_sha256": "6b8355c0de43c7a3dda6364ba2356291f91cc1324fe538a9b205cd0e8a88b7da",
+    "object_key": "photos-v1/v1-32d76300601db309bc398fe5d290e6752efcdd1a1920790421b35c40e235c7b7.jpg",
+    "sha256": "32d76300601db309bc398fe5d290e6752efcdd1a1920790421b35c40e235c7b7",
+    "bytes": 1870652,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/soufuren-kyoto-shichijo-omiya/soufuren-yakisoba-finishing.jpg",
+    "source_sha256": "54be345fb3c5e19b77bd5aa5e5f661e9b9d94e84389d03462565b359923967be",
+    "object_key": "p-4e819cd90aa167a8f90ed64d.jpg",
+    "sha256": "4e819cd90aa167a8f90ed64ddfd4db7af256a0bc5834c7bd5c2a2310255496f7",
+    "bytes": 2878950,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/tsubame-hutte-tamba-sasayama/IMG_20260719_153218.jpg",
+    "source_sha256": "1af99e0a4e730ce076823ab2dcdf33c739d43d1bca7b004b01fdabe9c0f685ff",
+    "object_key": "p-a8bb607de15c9403d70bb66b.jpg",
+    "sha256": "a8bb607de15c9403d70bb66b86cb385068bf9b5c7f9dfd5bf3f2278bfa458fee",
+    "bytes": 1777816,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/tsubame-hutte-tamba-sasayama/IMG_20260719_155536.jpg",
+    "source_sha256": "68f116cdb2033a70516ae71e0e9b15ac1f5506fc9875df41058b6ff5e28fdda2",
+    "object_key": "photos-v1/v1-a3814e16b5585783ed53ced1b24f811eeeaa945450ae31e097561dc033292dba.jpg",
+    "sha256": "a3814e16b5585783ed53ced1b24f811eeeaa945450ae31e097561dc033292dba",
+    "bytes": 803025,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "articles/tsubame-hutte-tamba-sasayama/IMG_20260719_155641.jpg",
+    "source_sha256": "5c3fb66301f8aaf11e95f3b98f74860d355772d927d9cf80e5126d05b7683c52",
+    "object_key": "photos-v1/v1-cc5894dd0c83f87a9c28b5a4507e6bb2c843fceb7cc3de206bcc8a8488f96262.jpg",
+    "sha256": "cc5894dd0c83f87a9c28b5a4507e6bb2c843fceb7cc3de206bcc8a8488f96262",
+    "bytes": 1318172,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/anker-nano-power-bank-review/IMG_20260924_171226.jpg",
+    "source_sha256": "ce77b312455702f108d38716bbc6fc16b593c7082db89947014311de356f104a",
+    "object_key": "p-3103b553c94078cc0853711c.jpg",
+    "sha256": "3103b553c94078cc0853711ce57efab6d3aacdde1a473d6873c58ce24a2a4345",
+    "bytes": 122060,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/anker-nano-power-bank-review/IMG_20260924_171259.jpg",
+    "source_sha256": "829a982ebd431b235e17c38d6a3bb24101cb889a5279d2500dc61a945ff41988",
+    "object_key": "p-7c71b864b1cf76caeb66b535.jpg",
+    "sha256": "7c71b864b1cf76caeb66b53593e469cf4b2fa1a42043d5a58cb0baa9244c2552",
+    "bytes": 127381,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/anker-powerport-iii-65w-pod-review/IMG_20261010_152137.jpg",
+    "source_sha256": "b339a9dc8bbb3a7ea9a0e8da9fdba7cea69cb91cc78d8b376a828699e3b2c02f",
+    "object_key": "p-36c13b75841b6b951368a6ac.jpg",
+    "sha256": "36c13b75841b6b951368a6ac4f29dac18b842716ebc60bbb13e5ac401feb3b1e",
+    "bytes": 245763,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/anker-powerport-iii-65w-pod-review/IMG_20261010_152151.jpg",
+    "source_sha256": "defa0012ff4c2255415d28b7b9a9b187126c91fd65aadec461530ce1941e8ba0",
+    "object_key": "p-a21ee4bf3d0ad750b3f53090.jpg",
+    "sha256": "a21ee4bf3d0ad750b3f5309041de41e00e12b7c0100b749156f3ddc6ee343a66",
+    "bytes": 356816,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/anker-right-angle-usb-c-cable-review/IMG_20261010_153413.jpg",
+    "source_sha256": "67426d060bb8edecf4866d331ffe80a963c6881884b9aaf2275b0278abb8acd3",
+    "object_key": "p-b831be443eb8328713b20d5f.jpg",
+    "sha256": "b831be443eb8328713b20d5f8ccc9100d718ab4a34279d848769fcc1f0a8cb33",
+    "bytes": 328395,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/anker-right-angle-usb-c-cable-review/IMG_20261010_154841.jpg",
+    "source_sha256": "e62f2709c31106f025ad36373dd93bf97180794b09eb9efef9cb7bd19c545988",
+    "object_key": "p-ae8c5bdfc89794f0f0cc4740.jpg",
+    "sha256": "ae8c5bdfc89794f0f0cc4740a7b3ec679ce04ad75dde7db47b0b88eef776e862",
+    "bytes": 235556,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/fairfield-by-marriott-kyoto-kyotamba-stay/IMG_20260926_161741.jpg",
+    "source_sha256": "0840bdafc5111f030c2ea7c693e8e9bb3d8da1c649f3063e47ec3b7dcd9a04fb",
+    "object_key": "p-014e2c91b29a9298a5547e98.jpg",
+    "sha256": "014e2c91b29a9298a5547e988431de084c40934c2e3afb5d8b8fa3f0c045fe8d",
+    "bytes": 243360,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/fairfield-by-marriott-kyoto-kyotamba-stay/IMG_20260926_191544.jpg",
+    "source_sha256": "364832617ad370045607fcffb7de66de781f464081e314380404c8435eb1467d",
+    "object_key": "photos-v1/v1-0d21c4562e3659ca141cb77f8f7c41b3993718c4db8fc0a2093496013b9ac0a5.jpg",
+    "sha256": "0d21c4562e3659ca141cb77f8f7c41b3993718c4db8fc0a2093496013b9ac0a5",
+    "bytes": 818502,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/fairfield-by-marriott-kyoto-kyotamba-stay/IMG_20260926_203500.jpg",
+    "source_sha256": "cfe6eb196d0cc63d484976bcddd4a9914e35e4608ff15ebbc1111e6dcbcb4bea",
+    "object_key": "p-81186900d705a72d8278382e.jpg",
+    "sha256": "81186900d705a72d8278382e3f6c946b788c6f56ca09d53a8f4a3adb8b76c6c8",
+    "bytes": 735703,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/fairfield-by-marriott-kyoto-kyotamba-stay/IMG_20260927_111945.jpg",
+    "source_sha256": "e2fcf5409ab8b6f8f931a1d27573c6ebf516ec871e6facd7d97ea6f97638fb3f",
+    "object_key": "p-c6bb0104239a703826c05136.jpg",
+    "sha256": "c6bb0104239a703826c051361485a961ed2e60924791d81c037594779736e149",
+    "bytes": 731276,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/fairfield-by-marriott-kyoto-kyotamba-stay/IMG_20260927_125451.jpg",
+    "source_sha256": "305aed363ddae1460d0b233669761c1d6f06b291b465a1c818e2ffd5b41a9520",
+    "object_key": "p-9dba6ac7af744e37c6c30070.jpg",
+    "sha256": "9dba6ac7af744e37c6c300702d979beea361861329bd7c02eb0b8c5f2a8fe4df",
+    "bytes": 292716,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/fairfield-wakayama-susami-stay/mehari-breakfast.jpg",
+    "source_sha256": "b512698d4e85fb1918d458e048907d945749b7403858af775b8d5b919d9594d4",
+    "object_key": "photos-v1/v1-2e6624d34492d7b35d87de5611f30cb90aba1e3e53e88aa9fd978dc0d8d11ec9.jpg",
+    "sha256": "2e6624d34492d7b35d87de5611f30cb90aba1e3e53e88aa9fd978dc0d8d11ec9",
+    "bytes": 630227,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/fairfield-wakayama-susami-stay/room-sunset.jpg",
+    "source_sha256": "31c166d6cee7cdf1ad6450688b8b313fc3f75a5ecdeebd0aa6a25a53933afad1",
+    "object_key": "photos-v1/v1-1694b7d858ea6513b00d7ede33dae06008bb27361b36721ff596aee27c4c2043.jpg",
+    "sha256": "1694b7d858ea6513b00d7ede33dae06008bb27361b36721ff596aee27c4c2043",
+    "bytes": 819787,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/fairfield-wakayama-susami-stay/susami-night-sky.jpg",
+    "source_sha256": "0681e950157b774ee947284b7fdecf0f7767c175c294eb77eb18f2ecd240d7a9",
+    "object_key": "p-4c73a1dca553b6baab855a07.jpg",
+    "sha256": "4c73a1dca553b6baab855a07b0d18cc65eb783dd218cf5a1b72dbb0cb820e38f",
+    "bytes": 128720,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hanafuu-inami-lunch/hanafuu-exterior.jpg",
+    "source_sha256": "8c53d468d08ace0df1a9b9d0d302151766e086868b75f195209ab639515d82a0",
+    "object_key": "p-d530ed1d055149366caf3141.jpg",
+    "sha256": "d530ed1d055149366caf31412088ee4affd548c41ab592f924be5d90f3c69931",
+    "bytes": 437350,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hanafuu-inami-lunch/inami-coast.jpg",
+    "source_sha256": "1bf9da66277e1f76abfe54b4840b34453fee959c18fdd1a796f96ab6324b657b",
+    "object_key": "photos-v1/v1-b29d1d349e69bcb7ec17fe9d4d45ee1aa7c53254b38d024a99837d554203b28c.jpg",
+    "sha256": "b29d1d349e69bcb7ec17fe9d4d45ee1aa7c53254b38d024a99837d554203b28c",
+    "bytes": 1208146,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hanafuu-inami-lunch/sashimi-tempura-set.jpg",
+    "source_sha256": "255ad350df9cbf8f809c505d253beb2dc355f87d8d0ce835c5b0bf0190417087",
+    "object_key": "photos-v1/v1-95dbf94affd88f3d9f00a1cd3eaa71e57e0487d15e309a2b9c802365afe8e597.jpg",
+    "sha256": "95dbf94affd88f3d9f00a1cd3eaa71e57e0487d15e309a2b9c802365afe8e597",
+    "bytes": 607039,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hanafuu-inami-lunch/shrimp-sashimi.jpg",
+    "source_sha256": "dd9ff09c3f3cb0c03ea891eb1cd22a80cc851ae5394e419cba61d7dc6e777619",
+    "object_key": "photos-v1/v1-a774ed1ea889b9a3daa7be8412c3235771f30b6fa3ae44fe4f8885d5f1ef4270.jpg",
+    "sha256": "a774ed1ea889b9a3daa7be8412c3235771f30b6fa3ae44fe4f8885d5f1ef4270",
+    "bytes": 435193,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_135912.jpg",
+    "source_sha256": "f6be425a454379464f6cc2ba7bd5e10bf924850ac8e13952b14991a30b6afbbb",
+    "object_key": "photos-v1/v1-8c666a9fa2b980978d60890a3d22782455f26c1bb6e8966bd025e08b39781b13.jpg",
+    "sha256": "8c666a9fa2b980978d60890a3d22782455f26c1bb6e8966bd025e08b39781b13",
+    "bytes": 753290,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_140412.jpg",
+    "source_sha256": "6b1059ca96ea9e74c99155e4e177ecf72a11b74a7c149b6e9c46d4a16606e526",
+    "object_key": "photos-v1/v1-9706ef73b43c9a1bf31668a773d114ddef7b732dedcaa5884b0c7ec338b2287b.jpg",
+    "sha256": "9706ef73b43c9a1bf31668a773d114ddef7b732dedcaa5884b0c7ec338b2287b",
+    "bytes": 822692,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_140503.jpg",
+    "source_sha256": "745561c09e402809fb022c2fdd793766183244714795c5533421b20ee3455809",
+    "object_key": "photos-v1/v1-1d9b88ae60ebbfd5969baf60d3909eefb30904fc0f808c187b7f5ed6d0eaaa08.jpg",
+    "sha256": "1d9b88ae60ebbfd5969baf60d3909eefb30904fc0f808c187b7f5ed6d0eaaa08",
+    "bytes": 923419,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_140724.jpg",
+    "source_sha256": "32822fb1515637afbae24e2285a41468e54ae8be4a1c2da145db5c4b8bdb47b6",
+    "object_key": "photos-v1/v1-229226dce2ba4f66aeb715b7bd83a2a611aa37a8aa15cd25bdcc733dff370009.jpg",
+    "sha256": "229226dce2ba4f66aeb715b7bd83a2a611aa37a8aa15cd25bdcc733dff370009",
+    "bytes": 1108799,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_140755.jpg",
+    "source_sha256": "25225bde8909cf891742d08b79038c794b955d71f8bfd19c71f4f5cf23302b88",
+    "object_key": "photos-v1/v1-15a96bed69a537e61d2ce19b58a6f213ab04ee138777032633819d18b9627506.jpg",
+    "sha256": "15a96bed69a537e61d2ce19b58a6f213ab04ee138777032633819d18b9627506",
+    "bytes": 992549,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_141351.jpg",
+    "source_sha256": "b8d2ec1c90edbe3bb3ef518db8e69a6de2e36cb0008bf76aecccab510377ce15",
+    "object_key": "photos-v1/v1-eb39a6c2bef61cd96e49eb0c8214107b2245d29e3834db4b1c4e1f2a68f4cb8b.jpg",
+    "sha256": "eb39a6c2bef61cd96e49eb0c8214107b2245d29e3834db4b1c4e1f2a68f4cb8b",
+    "bytes": 707435,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_141928.jpg",
+    "source_sha256": "b04d8b09f8225e87ac8deaf6538979a6aef9c79d30e5972c30ecd4f61b2eee88",
+    "object_key": "photos-v1/v1-d827b45802bd94bc889f759f91c791966a6794279f87d9bddbb7a5f803df327f.jpg",
+    "sha256": "d827b45802bd94bc889f759f91c791966a6794279f87d9bddbb7a5f803df327f",
+    "bytes": 749317,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_143321.jpg",
+    "source_sha256": "a80aea6423bfef2a5428e2f000aa991de2257fbd0d07e1d3b1c12940aaf4c0f6",
+    "object_key": "p-6f9c9b041f1fc7fe9904eca9.jpg",
+    "sha256": "6f9c9b041f1fc7fe9904eca9ed9e3bd7fc16cae5c8ff6a2c35e90082b12a2103",
+    "bytes": 306179,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_14えび.jpg",
+    "source_sha256": "3b14996c10b7ec477866726bcdca2dec4eb2314c99aee41006b9411d197cfeb9",
+    "object_key": "photos-v1/v1-273346ef6630b244b88c635ef6eb5fd51705aab28e03d45fb9061aa79b9c6139.jpg",
+    "sha256": "273346ef6630b244b88c635ef6eb5fd51705aab28e03d45fb9061aa79b9c6139",
+    "bytes": 738817,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/kainan-sakuas-fig-parfait-tuna-mikan/IMG_20261011_110511.jpg",
+    "source_sha256": "61c2af948957e03cd481b7ce451cd7a8519f2ff17e95ac84da38a98c0c6f4de6",
+    "object_key": "p-27c69370e0ec47a35a007653.jpg",
+    "sha256": "27c69370e0ec47a35a007653f3e444535dd276a8d9f70aa1623df4b53b19a51e",
+    "bytes": 838829,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/kainan-sakuas-fig-parfait-tuna-mikan/IMG_20261011_111905.jpg",
+    "source_sha256": "13ccbe501544fa2e79f7c44e61f9436a33bc31c3c250191869cd21b8d313378d",
+    "object_key": "p-798ba0d8e79819001e4ec235.jpg",
+    "sha256": "798ba0d8e79819001e4ec23551a1c53d44967315801922e1014baa821ad5e68c",
+    "bytes": 258153,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/kitano-tenmangu-momiji-toyouke-chaya/kitano-ginkgo.jpg",
+    "source_sha256": "7058874a910534008f8b16e38f163f442651a6e3bed016ef5cd297b10729f2a3",
+    "object_key": "photos-v1/v1-aa7200c820528c4be797234e30c71bb5db945d32f0e05d2b578a017ffdaedf79.jpg",
+    "sha256": "aa7200c820528c4be797234e30c71bb5db945d32f0e05d2b578a017ffdaedf79",
+    "bytes": 638772,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/kitano-tenmangu-momiji-toyouke-chaya/kitano-momiji.jpg",
+    "source_sha256": "9ecf67a5f1c4a189c161434fa9e1cc0322594a2cf969f4c8ff4c1c905b833225",
+    "object_key": "photos-v1/v1-6809ee437c3326301f9c4baacf0c7d109c80c26caa5195c968ed125e9ba5b695.jpg",
+    "sha256": "6809ee437c3326301f9c4baacf0c7d109c80c26caa5195c968ed125e9ba5b695",
+    "bytes": 295337,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/kitano-tenmangu-momiji-toyouke-chaya/kitano-shrine-gate.webp",
+    "source_sha256": "821eb87992b9162d8c4da50c2a71fed470b5d86613dfdda8cbf14df74a4a8449",
+    "object_key": "p-821eb87992b9162d8c4da50c.webp",
+    "sha256": "821eb87992b9162d8c4da50c2a71fed470b5d86613dfdda8cbf14df74a4a8449",
+    "bytes": 436164,
+    "type": "image/webp"
+  },
+  {
+    "src": "assets/images/articles/kitano-tenmangu-momiji-toyouke-chaya/kitano-tea-and-sweets.jpg",
+    "source_sha256": "5536d59849861792fdc4f06bee14299201c347747e0d661c9f1f15d8e9ce889d",
+    "object_key": "p-64c7e86b613c4b62a36f3a86.jpg",
+    "sha256": "64c7e86b613c4b62a36f3a8643a7b005a646e023f46adeb9fa0a0ef31412fc83",
+    "bytes": 304993,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/moxy-kyoto-stay/moxy-kyoto-bread.jpg",
+    "source_sha256": "012520050cbca736be6d61ae0d6ba72a6cfe81cd9e71b1eec19b410c32a579a7",
+    "object_key": "p-44848b30a0791012db38a2fd.jpg",
+    "sha256": "44848b30a0791012db38a2fdb985402d1d5edc6374eefe8ba9da2ab1d1ab8d12",
+    "bytes": 444235,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/moxy-kyoto-stay/moxy-kyoto-breakfast.jpg",
+    "source_sha256": "7ddd0a5511cd9c3eae512f712096ba324e19b4e086247b5f156719c60d00af95",
+    "object_key": "photos-v1/v1-bd4c78e748a92e440c2a52c9fb23b1ce23a2c038272140206b3a858330b6f023.jpg",
+    "sha256": "bd4c78e748a92e440c2a52c9fb23b1ce23a2c038272140206b3a858330b6f023",
+    "bytes": 614798,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/moxy-kyoto-stay/moxy-kyoto-buffet.jpg",
+    "source_sha256": "7b63750fa68ad3d140701d08146220d965c4bd45e6023cb3e0a752c3db7167b5",
+    "object_key": "p-2caaf87da623dcd9849a1f78.jpg",
+    "sha256": "2caaf87da623dcd9849a1f783c5901bd4c96589ae97329a8236ffbc3c8bd370f",
+    "bytes": 691682,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/moxy-kyoto-stay/moxy-kyoto-fruit-and-sides.jpg",
+    "source_sha256": "a23680e5c05cf47a7b33149bc99c86beba664e807bcf9d4bfc3131762562779e",
+    "object_key": "p-0768a58b9b053a27b36cf726.jpg",
+    "sha256": "0768a58b9b053a27b36cf726cf7eeb25fdb0adeaf98e5bf6da39d93984b42f04",
+    "bytes": 256377,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/moxy-kyoto-stay/moxy-kyoto-lobby-bar.jpg",
+    "source_sha256": "9e6f321cad44038db4fd1b52855952df6675656fe0bc71aca741394aa64c9016",
+    "object_key": "p-e8536557a33799101329ea6d.jpg",
+    "sha256": "e8536557a33799101329ea6d92e05e8e9c221388e14755ea4ef2a01c8d1c8af3",
+    "bytes": 334366,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/moxy-kyoto-stay/moxy-kyoto-salad.jpg",
+    "source_sha256": "8dd5a1b2265cb59ab744e7428cd036011a65e01e9d62a51c2fad870259c20944",
+    "object_key": "p-292aaffc0d6680db76a85da5.jpg",
+    "sha256": "292aaffc0d6680db76a85da5b713c716fb0f7c802c8455903ce25743d94d1b22",
+    "bytes": 314052,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/moxy-kyoto-stay/moxy-kyoto-water-dispenser.jpg",
+    "source_sha256": "7778163f0e84da996caa6f3bb84d85ce09cf77165ea9afc17172bee7a8031d06",
+    "object_key": "p-e744d74d8f6def06c8b1b93e.jpg",
+    "sha256": "e744d74d8f6def06c8b1b93e26b6d82a38399aaa7b67b63158c1c7117fd4dda6",
+    "bytes": 166355,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/naniwa-yodogawa-fireworks-2026-exciting-seat/IMG_20261017_164209.jpg",
+    "source_sha256": "8da85c7fb73221b1de9bf587d06226c89a20ec3490debafaf029ed8f0b13be13",
+    "object_key": "photos-v1/v1-9dc62e6da5b9c669ce399548f2692429718f297f396c09ed74a4728523c6e30a.jpg",
+    "sha256": "9dc62e6da5b9c669ce399548f2692429718f297f396c09ed74a4728523c6e30a",
+    "bytes": 1165929,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/naniwa-yodogawa-fireworks-2026-exciting-seat/img-exciting-01.jpg",
+    "source_sha256": "382f6f2b1a7e15a8277f3cd20706e37ddef6b91c41ba48be367c8b3abf38b16b",
+    "object_key": "p-900528686076345701bda2d7.jpg",
+    "sha256": "900528686076345701bda2d761ec116842441c95ad81729c781448f0df245096",
+    "bytes": 1097124,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/soundcore-space-one-pro-review/IMG_20260924_164404.jpg",
+    "source_sha256": "edc1179bf638a5643f9b2d4f5a4487c72d5ed830f76f1998bca6df758616b0e1",
+    "object_key": "p-18cf5166b96a34eee0aa8328.jpg",
+    "sha256": "18cf5166b96a34eee0aa83286c4acc753cea1f4c787afd349a4f2cc31175b2eb",
+    "bytes": 138496,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/soundcore-space-one-pro-review/IMG_20260924_164419.jpg",
+    "source_sha256": "17013d60079f71f7256966e0c5f8220cee7eb472f7a11303c85de7a6e4364f33",
+    "object_key": "p-bc923576659b5bf752491faf.jpg",
+    "sha256": "bc923576659b5bf752491fafa8840bf4e48bc91fb7946b4ea8106642f11dc826",
+    "bytes": 120352,
+    "type": "image/jpeg"
+  },
+  {
+    "src": "assets/images/articles/why-glestain-dimples/glestain-knife.jpg",
+    "source_sha256": "a1101fb1ea364478ea8f196ab173ced6d247dc73a351f9a9e8e8e51fe6322f7a",
+    "object_key": "p-a1101fb1ea364478ea8f196a.jpg",
+    "sha256": "a1101fb1ea364478ea8f196ab173ced6d247dc73a351f9a9e8e8e51fe6322f7a",
+    "bytes": 408753,
+    "type": "image/jpeg"
+  }
+]

@@ -47,10 +47,12 @@ ARCHIVED_ARTWORK = frozenset({
 
 
 def copy_site(root, out):
+    from .r2_photos import exclusions
+    offloaded = exclusions(root)
     excluded = {".git", ".github", ".openai", ".social", "scripts", "tests", "docs", "records", "social", "_social_media", "wordpress-published"}
     names = subprocess.check_output(["git", "ls-files", "-z"], cwd=root).decode().split("\0")
     for name in names:
-        if name in ARCHIVED_ARTWORK:
+        if name in ARCHIVED_ARTWORK or name in offloaded:
             continue
         # Keep the original in Git for rollback, but serve this clip through YouTube.
         if name == "articles/soufuren-kyoto-shichijo-omiya/soufuren-yakisoba-cooking.mp4":

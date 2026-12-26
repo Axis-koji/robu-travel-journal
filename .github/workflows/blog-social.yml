@@ -133,11 +133,13 @@ jobs:
           env.SOCIAL_PUBLISH_ENABLED == 'true'
         run: python -m scripts.social build --ledger
         env:
+          ROBU_R2_MODE: ${{ vars.ROBU_R2_MODE }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Build site and one approved social article
         if: github.event_name == 'workflow_dispatch' && inputs.mode == 'publish-one'
         run: python -m scripts.social build --ledger --only-article "$PUBLISH_ARTICLE"
         env:
+          ROBU_R2_MODE: ${{ vars.ROBU_R2_MODE }}
           PUBLISH_ARTICLE: ${{ inputs.publish_article }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Build site without social media
@@ -160,6 +162,7 @@ jobs:
           export_instagram_landing(out, catalog(root, config), config, state=state)
           PY
         env:
+          ROBU_R2_MODE: ${{ vars.ROBU_R2_MODE }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/upload-artifact@v4
         if: >-
