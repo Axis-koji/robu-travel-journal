@@ -8,7 +8,9 @@
     B0DNFM8MBW: 'hamburg',
     B0DMV7L1Q1: 'amaou',
     B0DKWYYK87: 'peach',
-    B0FNW7JSW5: 'tissue'
+    B0FNW7JSW5: 'tissue',
+    B0C23Z912K: 'packrice',
+    B0DP7H7TRT: 'porkcurry'
   };
 
   function recordGiftClick(event) {
