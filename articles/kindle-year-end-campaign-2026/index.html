@@ -42,11 +42,11 @@
 <section class="purchase-panel" aria-label="Amazonで対象本と登録条件を確認する">
 <h2>Amazonで対象本と登録条件を確認する</h2>
 <div class="purchase-buttons">
-<a class="purchase-button amazon" rel="nofollow sponsored noopener noreferrer" href="https://www.amazon.co.jp/amz-books/book-deals/?node=225537748051&amp;navNode=225537748051&amp;tag=womaster-22">AmazonでKindle本の対象作品を見る</a>
-<a class="purchase-button official" rel="noopener noreferrer" href="https://www.aboutamazon.jp/news/guide/how-to-buy-kindle-books">Amazon公式ガイドでKindle+を確認する</a>
+<a class="purchase-button amazon" data-kindle-offer="book_fair" rel="nofollow sponsored noopener noreferrer" href="https://www.amazon.co.jp/amz-books/book-deals/?node=225537748051&amp;navNode=225537748051&amp;tag=womaster-22">AmazonでKindle本の対象作品を見る</a>
+<a class="purchase-button amazon" data-kindle-offer="kindle_plus" rel="nofollow sponsored noopener noreferrer" href="https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=womaster-22">AmazonでKindle+の対象プランと料金を見る</a>
 </div>
 <p class="purchase-note">対象本のポイントと、Kindle+の料金はAmazonの各画面で確認してください。99円特典は対象アカウントに表示され、終了後は通常月額980円で自動更新されます。</p>
-<p class="disclosure" data-purchase-disclosure>対象作品へのリンクはアフィリエイト広告です。Amazonのアソシエイトとして、ろぶーの気になる事は適格販売により収入を得ています。</p>
+<p class="disclosure" data-purchase-disclosure>上の2つのリンクはアフィリエイト広告です。Amazonのアソシエイトとして、ろぶーの気になる事は適格販売により収入を得ています。</p>
 </section>
 <h2>ろぶーのまとめ</h2>
 <p>まず読みたい本を検索して、Kindle+の対象かを確認する。それから、買うか読み放題にするかを決める。僕ならこの順番にします。Kindle+を続けるつもりがなければ、更新日を確認し、その前に解約手続きをしましょう。</p>
@@ -57,4 +57,17 @@
 <li><a href="https://www.aboutamazon.jp/news/guide/how-to-buy-kindle-books">Amazon公式のKindle本購入ガイド</a></li>
 <li><a href="https://comictoku.com/stores/kindle/">年末年始ポイントフェアの開催期間と対象</a></li>
 <li><a href="https://www.phileweb.com/sp/news/hobby/202612/25/8854.html">Kindle+年末年始キャンペーンの対象と料金</a></li>
-</ul></div></article></main></body></html>
+</ul></div></article></main><script>
+document.querySelectorAll('[data-kindle-offer]').forEach(function (link) {
+  link.addEventListener('click', function () {
+    try {
+      if (localStorage.getItem('robu_google_consent_v1') !== 'granted' || typeof window.gtag !== 'function') return;
+    } catch (error) { return; }
+    window.gtag('event', 'kindle_offer_click', {
+      offer: link.dataset.kindleOffer,
+      language: document.documentElement.lang
+    });
+  });
+});
+</script>
+</body></html>
