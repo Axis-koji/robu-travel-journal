@@ -42,11 +42,11 @@
 <section class="purchase-panel" aria-label="Check eligible books and subscription terms on Amazon">
 <h2>Check eligible books and subscription terms on Amazon</h2>
 <div class="purchase-buttons">
-<a class="purchase-button amazon" rel="nofollow sponsored noopener noreferrer" href="https://www.amazon.co.jp/amz-books/book-deals/?node=225537748051&amp;navNode=225537748051&amp;tag=womaster-22">See eligible Kindle books on Amazon</a>
-<a class="purchase-button official" rel="noopener noreferrer" href="https://www.aboutamazon.jp/news/guide/how-to-buy-kindle-books">Read the official Amazon guide to Kindle+</a>
+<a class="purchase-button amazon" data-kindle-offer="book_fair" rel="nofollow sponsored noopener noreferrer" href="https://www.amazon.co.jp/amz-books/book-deals/?node=225537748051&amp;navNode=225537748051&amp;tag=womaster-22">See eligible Kindle books on Amazon</a>
+<a class="purchase-button amazon" data-kindle-offer="kindle_plus" rel="nofollow sponsored noopener noreferrer" href="https://www.amazon.co.jp/kindle-dbs/hz/signup?tag=womaster-22">Check Kindle+ plans and prices on Amazon Japan</a>
 </div>
 <p class="purchase-note">Check the points on the book listing and the subscription terms on Amazon. The 99-yen offer appears for eligible accounts and renews at the regular monthly rate of 980 yen.</p>
-<p class="disclosure" data-purchase-disclosure>The Kindle book points fair link is an affiliate link. As an Amazon Associate, Roboo earns from qualifying purchases.</p>
+<p class="disclosure" data-purchase-disclosure>Both Amazon links above are affiliate links. As an Amazon Associate, Roboo earns from qualifying purchases.</p>
 </section>
 <h2>Robu's Wrap-Up</h2>
 <p>Search for your book, check whether it is included in Kindle+, and then choose between buying and subscribing. That is the order I would follow. If you do not plan to continue Kindle+, check the renewal date and cancel before then.</p>
@@ -57,4 +57,17 @@
 <li><a href="https://www.aboutamazon.jp/news/guide/how-to-buy-kindle-books">Amazon’s guide to buying Kindle books</a></li>
 <li><a href="https://comictoku.com/stores/kindle/">Dates and eligible books for the year-end points fair</a></li>
 <li><a href="https://www.phileweb.com/sp/news/hobby/202612/25/8854.html">Kindle+ year-end offer, eligibility and pricing</a></li>
-</ul></div></article></main></body></html>
+</ul></div></article></main><script>
+document.querySelectorAll('[data-kindle-offer]').forEach(function (link) {
+  link.addEventListener('click', function () {
+    try {
+      if (localStorage.getItem('robu_google_consent_v1') !== 'granted' || typeof window.gtag !== 'function') return;
+    } catch (error) { return; }
+    window.gtag('event', 'kindle_offer_click', {
+      offer: link.dataset.kindleOffer,
+      language: document.documentElement.lang
+    });
+  });
+});
+</script>
+</body></html>
