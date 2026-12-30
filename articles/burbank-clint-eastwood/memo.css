@@ -1,0 +1,27 @@
+.trail,.browse,.date,.credit,.era,article figcaption,.destination{font-size:14px;font-weight:600;line-height:1.8;color:#5c5850}
+.trail{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:0 0 13px;border-bottom:1px solid #cbb79a}
+.trail span{color:#8f3b25;font-size:13px}
+article a{text-underline-offset:4px}article a:hover{text-decoration-thickness:2px}
+.cover,.hero{margin:30px 0 22px}.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:32px;padding-bottom:20px;border-bottom:1px solid #d9c7aa}
+.date{color:#006771;letter-spacing:.04em;font-variant-numeric:tabular-nums}
+article h1.article-title{margin:.36em 0;line-height:1.45;font-size:clamp(27px,2.6vw,40px);text-wrap:balance}
+.cover h1.article-title{font-size:clamp(29px,3vw,46px);letter-spacing:.035em}
+article h2{margin:45px 0 18px;padding-bottom:8px;border-bottom:1px solid #c9b490;line-height:1.55;font-size:clamp(22px,2vw,28px);scroll-margin-top:110px}
+article p{margin:.9em 0}article figure{margin:0;min-width:0;text-align:center}
+article figure img{max-width:100%;width:auto;height:auto;max-height:500px;object-fit:contain;vertical-align:middle;border-radius:6px}
+.hero figure img{max-height:315px}article figcaption{font-weight:500;padding:6px 0}
+
+article .memo-head{margin:10px 0 30px; border-bottom:1px solid #bc9d76;padding-bottom:18px}
+article .memo-head h1.article-title{font-size:clamp(26px,3.3vw,42px);font-family:'Yu Mincho','Hiragino Mincho ProN',serif;line-height:1.5;letter-spacing:.015em;word-break:normal;text-wrap:balance}
+article .memo-head .date{color:#754b32;font-size:13px;font-weight:600;letter-spacing:.07em}
+article figure{margin:26px 0 32px}
+article figure img{width:100%;max-height:none;border-radius:3px}
+article figcaption{font-size:13px;text-align:left;line-height:1.65;padding-top:9px}
+article p{font-size:clamp(16px,1.3vw,18px);line-height:2.06;letter-spacing:.02em;margin:1.1em 0}
+:lang(en) article p{line-height:1.8;letter-spacing:0}
+article p.note,article .refs,article h2.refs{font-size:15px;line-height:1.8}
+article h2.refs{font-size:19px}
+article p.simple{font-family:'Yu Mincho',serif;font-size:1.32em;color:#783d23;font-weight:bold}
+article .line{display:inline-block;white-space:nowrap}html[lang=ja] article .memo-head h1.article-title{font-size:clamp(18px, min(5.45vw,3.35rem), 40px);letter-spacing:0} @media(min-width:501px) and (max-width:1280px){html[lang=ja] article .memo-head h1.article-title{font-size:clamp(22px,4.85vw,33px)}}
+article{overflow-wrap:anywhere}
+@media(max-width:500px){article p{line-height:1.9}article .memo-head h1.article-title{font-size:clamp(20px,5.8vw,27px)}}
