@@ -32,7 +32,7 @@
     wait_for_update: 500
   });
 
-  var cssHref = '/assets/css/shared-shell.css?v=20261207-why-v2';
+  var cssHref = '/assets/css/shared-shell.css?v=20261228-journal';
   var selectionCssHref = '/assets/css/robus-selection-theme.css?v=20261025-related-readable-1';
   var homePath = window.location.pathname === '/' || window.location.pathname === '/index.html';
   var articlePath = /^\/(?:en\/)?articles\//.test(window.location.pathname);
@@ -291,6 +291,7 @@
 
   function currentNavigationKey(shellTheme) {
     if (shellTheme === 'selection') return 'selection';
+    if (/^\/(?:en\/)?articles\/(?:travel-journal|2018-fukuoka-[a-z0-9-]+)\/?$/.test(currentPath)) return 'journal';
     if (/^\/about\/?$/.test(currentPath)) return 'about';
     if (/^\/(?:en\/)?(?:why\/?|articles\/(?:ryokan-hiroen|cup-noodle)\/?)$/.test(currentPath)) return 'why';
     return regularArticleNavigation[currentPath] || 'home';
@@ -336,6 +337,7 @@
       ['travel', '/#travel', '旅行'],
       ['hotel', '/#hotel', 'ホテル'],
       ['selection', '/#selection', 'Robu’s Selection'],
+      ['journal', isEnglish ? '/en/articles/travel-journal/' : '/articles/travel-journal/', isEnglish ? "Roboo’s Travel Journal" : 'ろぶーの旅の記録'],
       ['why', isEnglish ? '/en/why/' : '/why/', isEnglish ? 'Why Is That?' : 'これ、なんで？'],
       ['social-products', isEnglish ? '/en/social/products/' : '/social/products/',
         isEnglish ? 'Products from social posts' : 'SNSで紹介した商品'],
@@ -428,7 +430,7 @@
       toggle.focus();
     });
 
-    var desktopQuery = window.matchMedia('(min-width: 981px)');
+    var desktopQuery = window.matchMedia('(min-width: 1101px)');
     function closeDesktopMenu(event) {
       if (event.matches) setMenuOpen(false);
     }

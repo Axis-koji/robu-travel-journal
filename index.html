@@ -3,6 +3,13 @@
 <html lang="ja" data-runtime="production">
 <head>
   <meta charset="utf-8">
+  <script>
+    (() => {
+      const entries = {"299": "/articles/2018-fukuoka-osaka/", "329": "/articles/2018-fukuoka-walk/", "394": "/articles/2018-fukuoka-yatai/", "402": "/articles/2018-fukuoka-walk-2/"};
+      const id = new URLSearchParams(location.search).get('p');
+      if (Object.hasOwn(entries, id)) location.replace(entries[id] + location.hash);
+    })();
+  </script>
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>ろぶーの気になる事</title>
   <meta name="description" content="ろぶーの気になる事｜旅と暮らしのブログ">
@@ -164,6 +171,7 @@
     .nav a:nth-child(4) { background-image: linear-gradient(#060e2a77,#060e2a77), url("assets/images/category-travel.jpg");}
     .nav a:nth-child(5) { background-image: linear-gradient(#18233277,#18233277), url("assets/images/category-hotel-marriott-izu-shuzenji.jpg");}
     .nav a:nth-child(6) { background-image: linear-gradient(#25182d77,#25182d77), url("assets/images/category-selection.jpg");}
+    .nav a[data-journal-link],
     .nav a[data-why-link] { background-image: linear-gradient(#102c2388,#102c2388), url("/assets/images/category-travel.jpg"); }
 
     .hero-copy {
@@ -362,7 +370,7 @@
       .coming-soon { min-height: 430px; background-position: center bottom; }
     }
   </style>
-<script defer src="/assets/js/shared-shell.js?v=20261207-why-v2"></script></head>
+<script defer src="/assets/js/shared-shell.js?v=20261228-journal"></script></head>
 <body>
   <div id="apiConsentBanner" class="api-consent" role="dialog" aria-live="polite">
     <small>外部APIを利用する前に確認します。この操作を許可しますか？</small>
@@ -389,6 +397,7 @@
           <a href="/#travel" data-filter="travel">旅行</a>
           <a href="/#hotel" data-filter="hotel">ホテル</a>
           <a href="/#selection" data-filter="selection">Robu’s Selection</a>
+          <a href="/articles/travel-journal/" data-journal-link>ろぶーの旅の記録</a>
           <a href="/why/" data-why-link>これ、なんで？</a>
           <a href="/social/products/" data-social-products-link>SNSで紹介した商品</a>
           <a href="/about/">運営者</a>
@@ -1462,6 +1471,9 @@
         productsLink.href = locale.code === 'en' ? '/en/social/products/' : '/social/products/';
         productsLink.textContent = locale.code === 'en' ? 'Products from social posts' : 'SNSで紹介した商品';
       }
+      const journal = document.querySelector('[data-journal-link]');
+      journal.href = locale.code === 'en' ? '/en/articles/travel-journal/' : '/articles/travel-journal/';
+      journal.textContent = locale.code === 'en' ? "Roboo's Travel Journal" : 'ろぶーの旅の記録';
       const whyLink = document.querySelector('[data-why-link]');
       whyLink.href = locale.code === 'en' ? '/en/why/' : '/why/';
       whyLink.textContent = locale.code === 'en' ? 'Why Is That?' : 'これ、なんで？';
