@@ -1,0 +1,12 @@
+#jal-flights .purchase-buttons{display:flex;gap:14px 22px;justify-content:flex-start;flex-wrap:wrap}
+#jal-flights .purchase-button{display:grid;grid-template-columns:minmax(0,1fr);padding:0;border:0;border-radius:6px;overflow:hidden;width:234px;max-width:100%;background:white;transform:none;box-shadow:0 0 0 1px #d7cfc7}
+#jal-flights .flight-title{display:block;font-size:16px;padding:5px 4px;background:#c31120;color:white;font-weight:700}
+#jal-flights .flight-banner{position:relative;display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:234/60;line-height:1}
+#jal-flights .flight-banner a{display:block;width:100%}
+#jal-flights .flight-banner img{margin:0;max-width:100%;height:auto;display:block}
+#jal-flights .flight-banner img[width="1"]{position:absolute;bottom:0;right:0;width:1px!important;height:1px!important}
+#jal-flights .flight-banner a:focus-visible{outline:3px solid #017e88;outline-offset:-3px}
+@media(max-width:640px){#jal-flights .purchase-buttons{justify-content:center}}
+#jal-flights .flight-banner a{min-height:60px;display:flex;align-items:center;justify-content:center}
+#jal-flights .flight-banner a.flight-text img{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#jal-flights .flight-banner a.flight-text::after{content:attr(data-label);font-size:15px;color:#115961;text-decoration:underline;line-height:1.4}
