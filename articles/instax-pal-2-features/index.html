@@ -239,7 +239,7 @@
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"instax Pal 2はどんなカメラ？特徴・注意点・向いている人を整理","description":"2026年10月9日に日本発売されたinstax Pal 2を公式情報から解説します。","datePublished":"2026-09-15","dateModified":"2026-10-09","inLanguage":"ja-JP","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.axis-jp.net/articles/instax-pal-2-features/"},"image":["https://www.axis-jp.net/articles/instax-pal-2-features/instax-pal-2-top-angle-concept.png"],"author":{"@type":"Organization","name":"ろぶーの気になる事"},"publisher":{"@type":"Organization","name":"ろぶーの気になる事","url":"https://www.axis-jp.net/"}}</script>
     <script defer src="/assets/js/shared-shell.js?v=20261003-desktop-left-toc-1"></script>
-  </head>
+  <link rel="stylesheet" href="/assets/css/reader-next.css?v=20261231-1"></head>
   <body>
     <main class="wrap">
       <div class="toolbar">
@@ -370,7 +370,7 @@
           <p>
           向いているのは、小さな専用カメラで気軽に撮りたい人や、すでにinstaxの印刷環境を持つ人。日本では2026年10月9日に発売されました。本体だけでは印刷できないため、必要に応じてプリンターやフィルムを含めた総額を確認するとよさそうです。
           </p>
-          <section class="notice" aria-labelledby="affiliate-heading">
+          <div class="reader-next" data-reader-language="ja"><h2 class="next-heading" id="read-next-ja">次に読む</h2><nav class="next-trip" aria-labelledby="read-next-ja"><a class="trip-story" href="/articles/instax-mini-evo-2-share-memories/">instax mini Evo 2は、撮った一枚を誰かに手渡したくなるカメラ</a><p>撮った一枚をその場でプリントして渡したいときの使い方がわかります。</p><a class="trip-more" href="/?reading=ja#selection" hreflang="ja">Robu’s Selectionをもっと見る<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></nav></div><section class="notice" aria-labelledby="affiliate-heading">
             <h2 id="affiliate-heading">関連商品（広告／PR）</h2>
             <p>以下はアフィリエイトリンクです。リンク経由の購入で当サイトに報酬が発生する場合があります。</p>
             <div class="affiliate-card">
@@ -614,7 +614,7 @@
               >
             </p>
           </section>
-          <h2>Sources</h2>
+          <div class="reader-next" data-reader-language="en"><h2 class="next-heading" id="read-next-en">Read next</h2><nav class="next-trip" aria-labelledby="read-next-en"><a class="trip-story" href="/en/articles/instax-mini-evo-2-share-memories/">instax mini Evo 2 Is a Camera That Makes You Want to Hand Someone a Print</a><p>See how to print a photo on the spot and give it to someone.</p><a class="trip-more" href="/?reading=en#selection" hreflang="en">Browse Robu’s Selection<svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></nav></div><h2>Sources</h2>
           <p>
             <a
               href="https://www.fujifilm.com/de/en/news/fujifilm-introduces-instax-Pal-2-digital-camera"
@@ -670,7 +670,8 @@
           data[lang].title;
         document.querySelector('meta[property="og:description"]').content =
           data[lang].description;
-        document.getElementById("status").textContent = data[lang].status;
+        const status = document.getElementById("status");
+        if (status) status.textContent = data[lang].status;
         document
           .querySelectorAll("#" + lang + " figcaption")
           .forEach((x) => (x.textContent = data[lang].caption));
