@@ -1352,7 +1352,10 @@
         // Storage may be unavailable in strict privacy modes; language switching still works for this page view.
       }
     }
-    const savedLanguage = loadLanguagePreference();
+    // A reading link selects the catalogue language for this visit only.
+    const readingLanguage = new URLSearchParams(location.search).get('reading');
+    const savedLanguage = ['ja', 'en'].includes(readingLanguage)
+      ? readingLanguage : loadLanguagePreference();
 
     function browserLanguage() {
       const languages = navigator.languages?.length
@@ -1405,9 +1408,126 @@
       };
     }
 
+    // Additional collections for articles without a matching header tab.
+    const readingTopics = {
+      "ai": {
+        "ja": "AI・ロボット",
+        "en": "AI and robotics",
+        "urls": [
+          "/articles/ai-recommendation-link-safety/",
+          "/articles/ai-robot-insurance-coverage-guide/",
+          "/articles/alexa-for-shopping-human-checks/",
+          "/articles/alexa-plus-japan/",
+          "/articles/cesa2026-generative-ai/",
+          "/articles/digital-ad-supply-chain-transparency/",
+          "/articles/elyza-rsi-research-ai-improves-ai/",
+          "/articles/gemini-agent-enterprise-work/",
+          "/articles/generative-ai-team-responsibilities-2026/",
+          "/articles/generative-ai-wellbeing-purpose-sompo/",
+          "/articles/hal-3-evolution-2026/",
+          "/articles/jinshari-bonsai-ai-cultural-knowledge/",
+          "/articles/plamo-3-prime-microsoft-foundry/",
+          "/articles/sarashina-service-six-models-beta/",
+          "/articles/segt-ai-evaluation-pct-explainer/",
+          "/articles/generative-ai-search-2026/",
+          "/articles/hp-dimension-google-beam-review/",
+          "/articles/jr-east-midori-no-madoguchi-ai/",
+          "/articles/meta-glasses/",
+          "/articles/nasa-coffies-solar-ai/",
+          "/articles/nikkei-kai-pr-media-analysis-agent/",
+          "/articles/notta-memo-pro-buying-guide/",
+          "/articles/openai-jalapeno-ai-chip/",
+          "/articles/sharp-niah-ai-home/",
+          "/articles/soracame-pro-seven-checks/"
+        ]
+      },
+      "devices": {
+        "ja": "パソコン・ガジェット",
+        "en": "Computers and gadgets",
+        "urls": [
+          "/articles/amazon-japan-black-friday-2026-best-selling-laptops/",
+          "/articles/anker-nano-power-bank-review/",
+          "/articles/anker-power-bank-25000mah-review/",
+          "/articles/anker-powerport-iii-65w-pod-review/",
+          "/articles/anker-right-angle-usb-c-cable-review/",
+          "/articles/rog-xbox-ally-x20-seven-checks/",
+          "/articles/arrows-alpha2-durability-ai-healthcare/",
+          "/articles/google-pixel-watch-5/",
+          "/articles/jal-power-bank-100wh-2027/",
+          "/articles/kindle-2026-model-comparison/",
+          "/articles/meta-glasses/",
+          "/articles/notta-memo-pro-buying-guide/",
+          "/articles/owl-mw08-review/",
+          "/articles/sanwa-700-tap093bk/"
+        ]
+      },
+      "home": {
+        "ja": "家電・暮らし",
+        "en": "Home and appliances",
+        "urls": [
+          "/articles/amazon-black-friday-2026-7-picks/",
+          "/articles/cosori-turboblaze-6l-air-fryer/",
+          "/articles/furusato-year-end-2026/",
+          "/articles/recolte-auto-cooking-pot-rsy2/",
+          "/articles/shark-evopower-system-std-plus/",
+          "/articles/aladdin-dry-circulator-buying-guide/",
+          "/articles/docchimo-pillow-seven-checks/",
+          "/articles/dyson-camerajet-seven-checks/",
+          "/articles/panasonic-eh-nb70-buying-guide/",
+          "/articles/panasonic-er-sc6a-hair-clipper/",
+          "/articles/peacock-wha-40-steam-humidifier/",
+          "/articles/rede-kettle-06l-buying-guide/",
+          "/articles/sharp-niah-ai-home/",
+          "/articles/tiger-hybrid-brew-adg-a060/",
+          "/articles/why-cheese-melts/",
+          "/articles/why-japan-year-end-cleaning-susuharai/",
+          "/articles/why-window-condensation/"
+        ]
+      },
+      "science": {
+        "ja": "科学・自然",
+        "en": "Science and nature",
+        "urls": [
+          "/articles/gecko-planthopper-honeydew-madagascar/",
+          "/articles/nemuri-antimicrobial-peptide/",
+          "/articles/2026-08-09-spain-eclipse/",
+          "/articles/nasa-coffies-solar-ai/",
+          "/articles/shunkai-neutral-atom-quantum-computer/",
+          "/articles/why-cheese-melts/",
+          "/articles/why-milk-pasteurization/",
+          "/articles/why-planes-avoid-thunderstorm-clouds/",
+          "/articles/why-plaster-humidity/",
+          "/articles/why-window-condensation/"
+        ]
+      },
+      "sound": {
+        "ja": "音楽・オーディオ",
+        "en": "Music and audio",
+        "urls": [
+          "/articles/homepod-mini-2-buying-guide/",
+          "/articles/radio-five-stations-next-generation-broadcast-system/",
+          "/articles/sony-berlin-philharmonic-partnership-2026/",
+          "/articles/soundcore-space-one-pro-review/",
+          "/articles/sony-ult-tower-7/",
+          "/articles/sony-wh-ch730n-noise-canceling-headphones/"
+        ]
+      },
+      "books": {
+        "ja": "本・読書",
+        "en": "Books and reading",
+        "urls": [
+          "/articles/kindle-2026-model-comparison/",
+          "/articles/kindle-year-end-campaign-2026/",
+          "/articles/momoi-nurse-kokoro-book-guide/"
+        ]
+      }
+    };
+
     function visibleArticles() {
+      const topic = Object.hasOwn(readingTopics, activeFilter) ? readingTopics[activeFilter] : null;
       return [...articles].filter(article =>
-        activeFilter === 'all' || (articleFilters[articleKey(article)] || []).includes(activeFilter)
+        topic ? topic.urls.includes(article.url)
+          : activeFilter === 'all' || (articleFilters[articleKey(article)] || []).includes(activeFilter)
       ).sort((a,b)=>b.date.localeCompare(a.date));
     }
 
@@ -1417,10 +1537,11 @@
         .find((link) => link.dataset.filter === filterFromHash)
         || document.querySelector('.nav a[data-filter="all"]');
 
-      activeFilter = categoryLink?.dataset.filter || 'all';
+      const isTopic = Object.hasOwn(readingTopics, filterFromHash);
+      activeFilter = isTopic ? filterFromHash : (categoryLink?.dataset.filter || 'all');
       selectedDigestDate = '';
       document.querySelectorAll('.nav a[data-filter]').forEach((link) => {
-        if (link === categoryLink) link.setAttribute('aria-current', 'page');
+        if (!isTopic && link === categoryLink) link.setAttribute('aria-current', 'page');
         else link.removeAttribute('aria-current');
       });
       applyLanguage(currentLanguage);
@@ -1469,7 +1590,16 @@
       currentLanguage = localeText[language] ? language : 'ja';
       const locale = localeText[currentLanguage];
       document.documentElement.lang = locale.code;
-      document.querySelectorAll('.nav a[data-filter]').forEach((item, index) => item.textContent = locale.nav[index]);
+      const catalogueURL = new URL(location.href);
+      const readingVisit = ['ja', 'en'].includes(catalogueURL.searchParams.get('reading'));
+      if (readingVisit && catalogueURL.searchParams.get('reading') !== currentLanguage) {
+        catalogueURL.searchParams.set('reading', currentLanguage);
+        history.replaceState(history.state, '', catalogueURL);
+      }
+      document.querySelectorAll('.nav a[data-filter]').forEach((item, index) => {
+        item.textContent = locale.nav[index];
+        if (readingVisit) item.href = catalogueURL.pathname + catalogueURL.search + item.hash;
+      });
       const operatorLink = document.querySelector('.nav a[href="/about/"]');
       if (operatorLink) operatorLink.textContent = locale.code === 'en' ? 'About' : locale.operator;
       const giftsLink = document.querySelector('.video-gift-link');
@@ -1487,7 +1617,8 @@
       whyLink.href = locale.code === 'en' ? '/en/why/' : '/why/';
       whyLink.textContent = locale.code === 'en' ? 'Why Is That?' : 'これ、なんで？';
       document.querySelector('.lead').innerHTML = locale.lead;
-      document.querySelector('.section h2').textContent = locale.section;
+      document.querySelector('.section h2').textContent = Object.hasOwn(readingTopics, activeFilter)
+        ? readingTopics[activeFilter][currentLanguage] : locale.section;
       button.textContent = digest.classList.contains('open') ? locale.close : locale.latest;
       const legacyFooterBrand = document.querySelector('footer:not([data-robu-common-footer]) > strong');
       const legacyFooterPrivacy = document.querySelector('footer:not([data-robu-common-footer]) > a');
