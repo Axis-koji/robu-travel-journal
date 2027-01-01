@@ -291,7 +291,7 @@
 
   function currentNavigationKey(shellTheme) {
     if (shellTheme === 'selection') return 'selection';
-    if (/^\/(?:en\/)?articles\/(?:travel-journal|2018-fukuoka-[a-z0-9-]+)\/?$/.test(currentPath)) return 'journal';
+    if (/^\/(?:en\/)?articles\/(?:travel-journal|2018-kansai-hong-kong|2018-hong-kong-jade-garden|2018-hong-kong-skycity|2018-fukuoka-[a-z0-9-]+)\/?$/.test(currentPath)) return 'journal';
     if (/^\/about\/?$/.test(currentPath)) return 'about';
     if (/^\/(?:en\/)?(?:why\/?|articles\/(?:ryokan-hiroen|cup-noodle)\/?)$/.test(currentPath)) return 'why';
     return regularArticleNavigation[currentPath] || 'home';
@@ -380,7 +380,7 @@
       '<a class="social-link social-reddit" href="https://www.reddit.com/user/No-Dinner-6194/" target="_blank" rel="noopener noreferrer" aria-label="Redditを開く">Reddit</a>' +
       '<a class="social-link social-tiktok" href="https://www.tiktok.com/@user7868731611087" target="_blank" rel="noopener noreferrer" aria-label="TikTokを開く">TikTok</a>' +
       '</div>' +
-      '<small>© 2026 ろぶーの気になる事. All rights reserved.</small>' +
+      '<small>© ' + (document.documentElement.hasAttribute('data-hk-journal') ? '2017–2027' : '2026') + ' ろぶーの気になる事. All rights reserved.</small>' +
       '</footer>';
   }
 
