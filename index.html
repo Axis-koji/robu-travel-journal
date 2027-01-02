@@ -14,7 +14,7 @@
   <title>ろぶーの気になる事</title>
   <meta name="description" content="ろぶーの気になる事｜旅と暮らしのブログ">
   <meta name="robots" content="index,follow,max-image-preview:large">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://www.axis-jp.net https://media.axis-jp.net https://www.google-analytics.com data:; media-src 'self'; style-src 'self' https://www.axis-jp.net https://www.gstatic.com https://fonts.googleapis.com 'unsafe-inline'; script-src 'self' https://www.axis-jp.net https://www.gstatic.com https://translate.googleapis.com https://www.googletagmanager.com 'unsafe-inline'; frame-src 'self'; connect-src https://translate.googleapis.com https://translate-pa.googleapis.com https://www.google-analytics.com https://region1.google-analytics.com; object-src 'none'; base-uri 'self' https://www.axis-jp.net; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://www.axis-jp.net https://media.axis-jp.net https://www.google-analytics.com data:; media-src 'self'; style-src 'self' https://www.axis-jp.net https://www.gstatic.com https://fonts.googleapis.com 'unsafe-inline'; script-src 'self' https://www.axis-jp.net https://www.gstatic.com https://translate.googleapis.com https://www.googletagmanager.com 'unsafe-inline'; frame-src 'self'; connect-src 'self' https://translate.googleapis.com https://translate-pa.googleapis.com https://www.google-analytics.com https://region1.google-analytics.com; object-src 'none'; base-uri 'self' https://www.axis-jp.net; form-action 'self'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <link rel="canonical" href="https://www.axis-jp.net/">
   <meta property="og:type" content="website">
@@ -71,7 +71,7 @@
       color: white;
       background-image:
         linear-gradient(100deg, rgba(0,20,31,.18), rgba(0,53,69,.04)),
-        url("assets/images/hero-user-photo-2026-08-09.jpg");
+        url("/assets/home/hero-user-photo-2026-08-09.webp");
       background-size: cover;
       background-position: center;
     }
@@ -165,14 +165,14 @@
       border-color: #fff;
       box-shadow: 0 0 0 2px #ef765c, 0 5px 18px rgba(0,18,26,.42);
     }
-    .nav a:nth-child(1) { background-image: linear-gradient(#031d2777,#031d2777), url("assets/images/category-home.jpg");}
-    .nav a:nth-child(2) { background-image: linear-gradient(#2c160a77,#2c160a77), url("assets/images/category-gourmet.jpg");}
-    .nav a:nth-child(3) { background-image: linear-gradient(#03203477,#03203477), url("assets/images/category-vehicles.jpg");}
-    .nav a:nth-child(4) { background-image: linear-gradient(#060e2a77,#060e2a77), url("assets/images/category-travel.jpg");}
-    .nav a:nth-child(5) { background-image: linear-gradient(#18233277,#18233277), url("assets/images/category-hotel-marriott-izu-shuzenji.jpg");}
-    .nav a:nth-child(6) { background-image: linear-gradient(#25182d77,#25182d77), url("assets/images/category-selection.jpg");}
+    .nav a:nth-child(1) { background-image: linear-gradient(#031d2777,#031d2777), url("/assets/home/category-home.webp");}
+    .nav a:nth-child(2) { background-image: linear-gradient(#2c160a77,#2c160a77), url("/assets/home/category-gourmet.webp");}
+    .nav a:nth-child(3) { background-image: linear-gradient(#03203477,#03203477), url("/assets/home/category-vehicles.webp");}
+    .nav a:nth-child(4) { background-image: linear-gradient(#060e2a77,#060e2a77), url("/assets/home/category-travel.webp");}
+    .nav a:nth-child(5) { background-image: linear-gradient(#18233277,#18233277), url("/assets/home/category-hotel-marriott-izu-shuzenji.webp");}
+    .nav a:nth-child(6) { background-image: linear-gradient(#25182d77,#25182d77), url("/assets/home/category-selection.webp");}
     .nav a[data-journal-link],
-    .nav a[data-why-link] { background-image: linear-gradient(#102c2388,#102c2388), url("/assets/images/category-travel.jpg"); }
+    .nav a[data-why-link] { background-image: linear-gradient(#102c2388,#102c2388), url("/assets/home/category-travel.webp"); }
 
     .hero-copy {
       max-width: 720px;
@@ -369,6 +369,25 @@
       .cards { grid-template-columns: 1fr; }
       .coming-soon { min-height: 430px; background-position: center bottom; }
     }
+    .section {padding-top:32px}
+    #picks {margin-bottom:38px;border-block:1px solid #ad9971;padding:16px 0 20px;color:#133f46}
+    #picks strong {font-size:14px;letter-spacing:.09em}
+    #picks div {display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:10px}
+    #picks a {padding-left:14px;border-left:3px solid #b58138;font-weight:700;line-height:1.6;overflow-wrap:anywhere}
+    #picks a:hover {text-decoration:underline}
+    .pager {display:grid;justify-items:center;gap:14px;margin-top:32px;font-size:14px}
+    #more {background:#0d5056;color:white;border:0;border-radius:28px;font:inherit;font-weight:bold;padding:14px 52px;cursor:pointer}
+    #more:hover {background:#073840}
+    .card {min-width:0;overflow-wrap:anywhere}
+    @media(max-width:800px){#picks div{grid-template-columns:1fr;gap:12px}#picks a{font-size:14px}}
+    .hero {padding-top:0}
+    .topbar {position:relative;margin-inline:calc(-1 * clamp(30px,8vw,105px));min-height:0}
+    .hero-copy {opacity:1;transform:none;animation:none;will-change:auto;padding-top:18px}
+    @media(max-width:800px){
+      .nav,.header-tools {max-width:100%}
+      .topbar {padding-inline:16px}
+      h1 {font-size:clamp(36px,10vw,50px)}
+    }
   </style>
 <script defer src="/assets/js/shared-shell.js?v=20261228-journal"></script></head>
 <body>
@@ -416,8 +435,9 @@
 
   <main>
     <section class="section" id="articles">
-      <h2>最新記事</h2>
+      <aside id="picks" hidden><strong></strong><div></div></aside><h2>最新記事</h2>
       <div class="cards" id="articleCards"></div>
+      <div class="pager"><span id="count" role="status"></span><button type="button" id="more" aria-controls="articleCards" hidden>もっと見る</button><a href="/sitemap/">サイトマップ</a></div>
     </section>
   </main>
 
@@ -429,784 +449,8 @@
       en:{ code:'en', label:'English', aliases:'english', nav:['Home','Gourmet','Cars','Travel','Hotel','Robu’s Selection'], lead:'Life, travel and practical notes from everyday moments, arranged so you can read quickly.', section:'Latest posts', read:'Read article', latest:'Read latest digest', close:'Close digest', operator:'Editor', privacy:'Privacy policy', search:'Search languages', choose:'Choose a language', soon:'We are getting this section ready. Please check back soon.', site:'Robu’s Curiosities', titleKey:'enTitle', excerptKey:'enExcerpt' },
     };
 
-    const articles = [
-      {"id":"rakuten-new-year-2027-air-purifiers","date":"2027-01-02","dateLabel":"2027.01.02","category":"Robu's Selection / 暮らし・家電","title":"楽天初売り第2弾｜シャープとダイキンの空気清浄機、支払額と還元を比較","digestTitle":"楽天初売り第2弾｜ポイントを使い切ると、安い店が入れ替わる？","digestLead":"シャープ KI-SD50-Wとダイキン MCK707A-Wの税込支払額と還元を比較。ダイキンは同じ白の2店で、先に払う金額が12,677円違いました。","enTitle":"Rakuten New Year Sale 2027, Part 2 | Sharp and Daikin air purifier prices after points","enExcerpt":"Compare upfront prices and rewards for the Sharp KI-SD50-W and Daikin MCK707A-W. The two Daikin offers differ by ¥12,677 at checkout.","image":"/assets/images/articles/rakuten-new-year-2027-air-purifiers/comparison.svg","imageAlt":"ダイキン MCK707A-Wの2店の支払い差額は12,677円、還元利用後の差額は2,207円","url":"/articles/rakuten-new-year-2027-air-purifiers/","excerpt":"シャープ KI-SD50-Wとダイキン MCK707A-Wの税込支払額と還元を比較。ダイキンは同じ白の2店で、先に払う金額が12,677円違いました。"},
-      {"id":"rakuten-new-year-2027-appliances","date":"2027-01-02","dateLabel":"2027.01.02","category":"家電・暮らし","title":"楽天初売り、50%ポイントバックの家電は本当に安い？現金最安と3機種を比べてみた","digestTitle":"楽天初売り、50%ポイントバックの家電は本当に安い？現金最安と3機種を比べてみた","digestLead":"シャープ KI-RX100-Wは50％還元だけだと現金最安より91円高くなります。新春祭と追加還元の上限、先に払う5万円の差、掃除機2機種の試算を比較しました。","excerpt":"シャープ KI-RX100-Wは50％還元だけだと現金最安より91円高くなります。新春祭と追加還元の上限、先に払う5万円の差、掃除機2機種の試算を比較しました。","enTitle":"Rakuten’s New Year sale: Is 50% back in points a good deal? Three appliances compared","enExcerpt":"Sharp’s KI-RX100-W costs ¥91 more after the 50% reward alone. Compare the upfront cost, reward caps and cash prices for an air purifier and two vacuums.","image":"/assets/images/articles/rakuten-new-year-2027-appliances/comparison.svg","imageAlt":"シャープ KI-RX100-Wの基本還元後の試算と現金最安の差は91円","url":"/articles/rakuten-new-year-2027-appliances/"},
-      {"id":"why-planes-avoid-thunderstorm-clouds","date":"2026-12-31","dateLabel":"2026.12.31","category":"ろぶーの気になる事 / 乗り物","title":"綿菓子みたいな雲。飛ぶ側から見ると、ちょっと怖い。","digestTitle":"綿菓子みたいな雲。飛ぶ側から見ると、ちょっと怖い。","digestLead":"もくもくした白い雲は、飛ぶ側から見るとちょっと怖い。積雲が上に育つ仕組み、積乱雲のまわりの空気の動き、雲が白や黒に見える理由をやさしく紹介します。","excerpt":"もくもくした白い雲は、飛ぶ側から見るとちょっと怖い。積雲が上に育つ仕組み、積乱雲のまわりの空気の動き、雲が白や黒に見える理由をやさしく紹介します。","enTitle":"Clouds Like Cotton Candy Look a Little Scary When You’re the One Flying","enExcerpt":"Puffy white clouds look like cotton candy, but a little scary when you're the one flying. See how cumulus clouds grow and how air moves around thunderstorms.","image":"/assets/images/articles/why-planes-avoid-thunderstorm-clouds/clouds-hero.jpg","imageAlt":"機窓の向こうに広がる小さな積雲と遠くで縦に発達した雲のイラスト","url":"/articles/why-planes-avoid-thunderstorm-clouds/"},
-      {"id":"jal-domestic-lost-item-find-chat-guide","date":"2026-12-30","dateLabel":"2026.12.30","category":"ろぶーの気になる事 / 旅行","title":"JAL国内線の忘れ物、どう探す？「find chat」を使う前に知りたい5つのこと","digestTitle":"JAL国内線の忘れ物、どう探す？「find chat」を使う前に知りたい5つのこと","digestLead":"JAL国内線の機内・ラウンジで忘れ物をしたときのfind chat対象範囲、受付時間、受け取り、国際線や空港ビルとの違いを公式情報で整理します。","excerpt":"JAL国内線の機内・ラウンジで忘れ物をしたときのfind chat対象範囲、受付時間、受け取り、国際線や空港ビルとの違いを公式情報で整理します。","enTitle":"How to Find a Lost Item on JAL Domestic Flights: Five Things to Know Before Using find chat","enExcerpt":"An official-source guide to JAL domestic lost items, covering find chat eligibility, response hours, collection, and the separate channels for terminals and international flights.","image":"/assets/images/articles/jal-domestic-lost-item-find-chat-guide/jal-find-chat-travel-editorial-v2.png","imageAlt":"搭乗口でろぶー、ミオ、リナがスマホをのぞき込み、窓の外にJAL機の尾翼が見えるAI生成イメージ","url":"/articles/jal-domestic-lost-item-find-chat-guide/"},
-      {"id":"burbank-clint-eastwood","date":"2026-12-30","dateLabel":"2026.12.30","category":"乗り物","title":"二十歳の僕と、クリント・イーストウッドさん","digestTitle":"二十歳の僕と、クリント・イーストウッドさん","digestLead":"1992年、バーバンク空港でヘリコプターの操縦を学んでいた二十歳の僕。クリント・イーストウッドさんと交わした「ハイ」と、今も大事にしている一枚の写真の話です。","excerpt":"1992年、バーバンク空港でヘリコプターの操縦を学んでいた二十歳の僕。クリント・イーストウッドさんと交わした「ハイ」と、今も大事にしている一枚の写真の話です。","enTitle":"Meeting Clint Eastwood When I Was Twenty","enExcerpt":"I was twenty and learning to fly helicopters at Burbank in 1992. Remembering a few hellos with Clint Eastwood, a conversation about flying and a photo I treasure.","image":"/articles/burbank-clint-eastwood/images/hello.webp","imageAlt":"バーバンク空港で挨拶を交わす二人の水彩画（AI生成イメージ）","url":"/articles/burbank-clint-eastwood/"},
-      {"id":"why-sasanishiki-rice-declined","date":"2026-12-28","dateLabel":"2026.12.28","category":"グルメ","title":"コシヒカリはよく見るのに、ササニシキはどこへ行った？","digestTitle":"コシヒカリはよく見るのに、ササニシキはどこへ行った？","digestLead":"かつて全国2位だったササニシキ。1993年の冷害を機に宮城で起きた主力品種の交代、現在の作付割合、すしのシャリとしての特徴をたどります。","excerpt":"かつて全国2位だったササニシキ。1993年の冷害を機に宮城で起きた主力品種の交代、現在の作付割合、すしのシャリとしての特徴をたどります。","enTitle":"Koshihikari Is a Familiar Name, So Where Did Sasanishiki Go?","enExcerpt":"Sasanishiki once ranked second in Japan. Explore the 1993 cold damage, Miyagi’s shift to Hitomebore, current planting shares, and its place in sushi.","image":"/assets/images/articles/why-sasanishiki-rice-declined/sasanishiki-sushi-ai.jpg","imageAlt":"藍色の皿に置いた握りずし。シャリの粒が見える","url":"/articles/why-sasanishiki-rice-declined/"},
-      {"id":"why-nengajo-new-year-postcards","date":"2026-12-27","dateLabel":"2026.12.27","category":"暮らし","title":"年賀状は、なぜ元日に届くの？","digestTitle":"年賀状は、なぜ元日に届くの？","digestLead":"12月27日、三枚だけ年賀状を書こうと思ったら。年賀郵便の始まり、半銭から85円までの料金、発行枚数の変化、初回のミシンと2027年用の賞品をたどります。","excerpt":"12月27日、三枚だけ年賀状を書こうと思ったら。年賀郵便の始まり、半銭から85円までの料金、発行枚数の変化、初回のミシンと2027年用の賞品をたどります。","enTitle":"Why Do Japanese New Year Cards Arrive on New Year's Day?","enExcerpt":"Why Japan sorts New Year mail in December, how a sewing machine became a grand prize, and what three handwritten cards can say in 2027.","image":"/assets/images/articles/why-nengajo-new-year-postcards/nengajo-trio.png","imageAlt":"雪の朝、赤い丸ポストに年賀状を投函するろぶーと、見守るミオとリナ","url":"/articles/why-nengajo-new-year-postcards/"},
-      {"id":"kindle-year-end-campaign-2026","date":"2026-12-27","dateLabel":"2026.12.27","category":"読書・ガジェット","title":"Kindleはスマホで読める。年末は本を買う？ Kindle+で読む？","digestTitle":"Kindleはスマホで読める。年末は本を買う？ Kindle+で読む？","digestLead":"Kindleをスマホで読む方法、本の購入とKindle+の違い、12月31日のポイント還元と1月4日までの読み放題キャンペーン。","excerpt":"Kindleをスマホで読む方法、本の購入とKindle+の違い、12月31日のポイント還元と1月4日までの読み放題キャンペーン。","enTitle":"Read Kindle on Your Phone: Buy Books or Try Kindle+ This Winter?","enExcerpt":"Learn how to read Kindle books on your phone and compare Japan’s year-end book points fair with the Kindle+ subscription offer.","image":"/assets/images/articles/kindle-year-end-campaign-2026/kindle-hero.webp","imageAlt":"冬のリビングで紙の本とスマートフォンを手に取るろぶーたち","url":"/articles/kindle-year-end-campaign-2026/"},
-      {"id":"why-japan-year-end-cleaning-susuharai","date":"2026-12-27","dateLabel":"2026.12.27","category":"暮らし","title":"ただでさえ忙しい年末に、なぜ大掃除をするの？ 煤払いから見えた理由","digestTitle":"ただでさえ忙しい年末に、なぜ大掃除をするの？ 煤払いから見えた理由","digestLead":"忙しい年末になぜ大掃除をするのか。煤払い、歳神様、地域ごとの時期の違いを一次情報で確かめ、現代は一か所だけ整える考え方まで紹介します。","excerpt":"忙しい年末になぜ大掃除をするのか。煤払い、歳神様、地域ごとの時期の違いを一次情報で確かめ、現代は一か所だけ整える考え方まで紹介します。","enTitle":"Why Do We Deep-Clean at the Busiest Time of Year? The Meaning Behind Susuharai","enExcerpt":"Why does Japan deep-clean at year-end? Primary sources on susuharai, Toshigami and regional timing lead to a lighter modern approach.","image":"/assets/images/articles/why-japan-year-end-cleaning-susuharai/year-end-cleaning-trio-v2.png","imageAlt":"玄関でろぶーが落ち葉を掃き、ミオが上がりかまちを、リナが靴箱を拭く様子を描いたAI生成イラスト","url":"/articles/why-japan-year-end-cleaning-susuharai/"},
-      {"id":"why-plaster-humidity","date":"2026-12-21","dateLabel":"2026.12.21","category":"暮らし","title":"漆喰の壁が吸った湿気は、どこへいく？","digestTitle":"漆喰の壁が吸った湿気は、どこへいく？","digestLead":"漆喰は湿気が多いときに水分を取り込み、空気が乾くと水蒸気として放します。壁が湿気を預かる仕組みと、CO₂で固まる理由を調べました。","excerpt":"漆喰は湿気が多いときに水分を取り込み、空気が乾くと水蒸気として放します。壁が湿気を預かる仕組みと、CO₂で固まる理由を調べました。","enTitle":"Where Does the Moisture a Plaster Wall Absorbs Go?","enExcerpt":"Lime plaster can take up moisture when the air is humid and release it when the air dries. I looked into how that works and why carbon dioxide makes the plaster harden.","image":"/assets/images/articles/why-plaster-humidity/shikkui-wall-ai.png","imageAlt":"窓からの光が当たる室内の漆喰壁。AI生成イメージ。","url":"/articles/why-plaster-humidity/"},
-      {"id":"why-ramune-marble","date":"2026-12-20","dateLabel":"2026.12.20","category":"グルメ","title":"ラムネの瓶には、なぜビー玉が入っている？","digestTitle":"ラムネの瓶には、なぜビー玉が入っている？","digestLead":"ラムネのふたを開けると、ガラス玉が下へ落ちて音がします。飲むときに瓶の中で転がるあの玉は、開ける前には何をしていたのでしょう。","excerpt":"ラムネのふたを開けると、ガラス玉が下へ落ちて音がします。飲むときに瓶の中で転がるあの玉は、開ける前には何をしていたのでしょう。","enTitle":"Why Does a Ramune Bottle Have a Glass Marble Inside?","enExcerpt":"When you open a bottle of ramune, the glass marble falls with a clink. What was that marble doing before it started rattling around inside?","image":"/assets/images/articles/why-ramune-marble/ramune-sealed-closeup.png","imageAlt":"ラムネ瓶の口にあるパッキンの内側に押し付けられたガラス玉","url":"/articles/why-ramune-marble/"},
-      {"id":"furusato-year-end-2026","date":"2026-12-19","dateLabel":"2026.12.19","category":"暮らし","title":"年末のふるさと納税、何から選ぶ？ 一人暮らしなら冷蔵庫の空きもヒントに","digestTitle":"年末のふるさと納税、何から選ぶ？ 一人暮らしなら冷蔵庫の空きもヒントに","digestLead":"一人暮らしで返礼品が多すぎないか迷ったら。冷蔵庫や受け取り時期から考える選び方と、年内の決済、控除上限、ワンストップ特例を僕の体験と一緒に紹介します。","excerpt":"一人暮らしで返礼品が多すぎないか迷ったら。冷蔵庫や受け取り時期から考える選び方と、年内の決済、控除上限、ワンストップ特例を僕の体験と一緒に紹介します。","enTitle":"Choosing a Furusato Nozei Gift at Year’s End? Check Your Fridge First","enExcerpt":"How I choose thank-you gifts that fit my kitchen, with a worked example of Japan’s hometown tax program and the deadlines for 2026 donations.","image":"/assets/images/articles/furusato-year-end-2026/winter-delivery.svg","imageAlt":"冬の窓辺でお米などが入った箱を開け、スマホに配達通知が届く様子","url":"/articles/furusato-year-end-2026/"},
-      {"id":"why-window-condensation","date":"2026-12-19","dateLabel":"2026.12.19","category":"暮らし","title":"冬の窓は、なぜ部屋の内側が濡れる？","digestTitle":"冬の窓は、なぜ部屋の内側が濡れる？","digestLead":"冬の朝にカーテンを開けると、部屋の側の窓ガラスに水滴が付いていることがあります。窓を閉めていても濡れるのは、その水が室内の空気から来るためです。","excerpt":"冬の朝にカーテンを開けると、部屋の側の窓ガラスに水滴が付いていることがあります。窓を閉めていても濡れるのは、その水が室内の空気から来るためです。","enTitle":"Why Does the Inside of a Window Get Wet in Winter?","enExcerpt":"Open the curtains on a winter morning and you may find droplets on the room side of the glass. Even with the window closed, water can collect there be","image":"/assets/images/articles/why-window-condensation/condensation-window-ai.png","imageAlt":"冬の朝、部屋側に結露がついた窓。","url":"/articles/why-window-condensation/"},
-      {"id":"hanafuu-inami-lunch-2026-12-19","date":"2026-12-19","dateLabel":"2026.12.19","category":"ろぶーの気になる事 / グルメ・旅行","title":"和歌山・印南の花風で海を眺めるランチ｜お造りと天ぷら、海老刺身の定食","digestTitle":"和歌山・印南の花風で海を眺めるランチ｜お造りと天ぷら、海老刺身の定食","digestLead":"海南サクアスからすさみへ向かう途中、国道42号沿いの食事処 花風へ。窓の外の海と、お造りと天ぷらの定食、海老刺身定食を訪問時の写真と価格で紹介します。","excerpt":"海南サクアスからすさみへ向かう途中、国道42号沿いの食事処 花風へ。窓の外の海と、お造りと天ぷらの定食、海老刺身定食を訪問時の写真と価格で紹介します。","enTitle":"Lunch with a Sea View at Hanafuu in Inami, Wakayama","enExcerpt":"A lunch stop on Route 42 between Kainan and Susami, with a sea view, sashimi and tempura, and a shrimp sashimi set. Photos and prices from our visit to Hanafuu.","image":"assets/images/articles/hanafuu-inami-lunch/sashimi-tempura-set.jpg","url":"/articles/hanafuu-inami-lunch/","imageAlt":"花風のお造りと天ぷらの定食"},
-      {"id":"changi-airport-cyber-incident-traveler-checks-2026-12-17","date":"2026-12-17","dateLabel":"2026.12.17","category":"ろぶーの気になる事 / 旅行","title":"チャンギ空港のサイバー事故、旅行者は何を確認する？約170万人の予約関連データ流出を5項目で整理","digestTitle":"チャンギ空港のサイバー事故、旅行者は何を確認する？約170万人の予約関連データ流出を5項目で整理","digestLead":"チャンギ空港が予約関連データの流出を発表。約170万人分の旅券情報、影響を受けなかった情報、旅行者が確認したい点を一次情報で整理します。","excerpt":"チャンギ空港が予約関連データの流出を発表。約170万人分の旅券情報、影響を受けなかった情報、旅行者が確認したい点を一次情報で整理します。","enTitle":"Changi Airport Cyber Incident: Five Checks After Booking Data for About 1.7 Million Passengers Was Taken","enExcerpt":"Which flights were affected by the Changi Airport data breach? How to check with your airline, contact the airport and spot suspicious messages.","image":"assets/images/articles/changi-airport-cyber-incident-traveler-checks/changi-travel-data-alert-editorial-v1.png","url":"/articles/changi-airport-cyber-incident-traveler-checks/","imageAlt":"空港ターミナルと旅券、クラウドデータ、警告アイコンで旅行データ保護を表した横長AI生成編集用画像"},
-      {"id":"why-cheese-melts","date":"2026-12-17","dateLabel":"2026.12.17","category":"グルメ","title":"チーズは、なぜ溶け方が違う？","digestTitle":"チーズは、なぜ溶け方が違う？","digestLead":"じゃがいもにとろけるラクレットと、焼いても形が残るハルーミ。たんぱく質、酸度、カルシウムと製法から、チーズの溶け方の違いをひもときます。","excerpt":"じゃがいもにとろけるラクレットと、焼いても形が残るハルーミ。たんぱく質、酸度、カルシウムと製法から、チーズの溶け方の違いをひもときます。","enTitle":"Why Do Some Cheeses Melt Better Than Others?","enExcerpt":"Raclette flows over warm potatoes, while halloumi keeps its shape in a hot pan. See how proteins, acidity, calcium and cheesemaking affect how cheese melts.","image":"/assets/images/articles/why-cheese-melts/raclette-potatoes-ai.png","imageAlt":"じゃがいもにとろりとかかるラクレット","url":"/articles/why-cheese-melts/"},
-      {"id":"kyoto-national-museum-year-of-sheep-2027-2026-12-16","date":"2026-12-16","dateLabel":"2026.12.16","category":"Robu's Selection / 日本文化","title":"羊は日本美術でどう描かれた？京都国立博物館「ひつじづくし」を5つの視点で見る","digestTitle":"羊は日本美術でどう描かれた？京都国立博物館「ひつじづくし」を5つの視点で見る","digestLead":"京都国立博物館の新春特集展示「ひつじづくし」を、十二支、羊と山羊、工芸の素材、雪舟作品、関連講座の5視点で公式情報から案内します。","excerpt":"京都国立博物館の新春特集展示「ひつじづくし」を、十二支、羊と山羊、工芸の素材、雪舟作品、関連講座の5視点で公式情報から案内します。","enTitle":"How Has the Sheep Appeared in Japanese Art? Five Ways to See Kyoto National Museum's Hitsuji-zukushi","enExcerpt":"An official-source guide to Kyoto National Museum's Hitsuji-zukushi exhibition through five viewpoints: zodiac imagery, sheep and goats, craft materials, Sesshu, and a related lecture.","image":"assets/images/articles/kyoto-national-museum-year-of-sheep-2027/sheep-japanese-art-materials-editorial-v1.png","url":"/articles/kyoto-national-museum-year-of-sheep-2027/","imageAlt":"絵巻・漆・金工・染織などに広がる羊の意匠を表した横長AI生成編集用画像"},
-      {"id":"fairfield-wakayama-susami-stay-2026-12-16","date":"2026-12-16","dateLabel":"2026.12.16","category":"ろぶーの気になる事 / 旅行・宿泊","title":"フェアフィールドすさみで温泉を楽しむ","digestTitle":"フェアフィールドすさみで温泉を楽しむ","digestLead":"海側の部屋から夕日を見送り、露天風呂で波の音を聞く。フェアフィールド和歌山熊野古道すさみの一泊を、撮ってきた写真と朝食のめはり寿司とともに紹介します。","excerpt":"海側の部屋から夕日を見送り、露天風呂で波の音を聞く。フェアフィールド和歌山熊野古道すさみの一泊を、撮ってきた写真と朝食のめはり寿司とともに紹介します。","enTitle":"Enjoying the Hot Spring at Fairfield Susami","enExcerpt":"A night at Fairfield by Marriott Wakayama Kumano Kodo Susami, from sunset in an ocean-facing room to waves heard from the open-air bath and a boxed breakfast with lettuce-wrapped mehari sushi.","image":"assets/images/articles/fairfield-wakayama-susami-stay/room-sunset.jpg","url":"/articles/fairfield-wakayama-susami-stay/","imageAlt":"海側の客室の窓から、夕日とすさみの海が見える"},
-      {"id":"why-milk-pasteurization","date":"2026-12-15","dateLabel":"2026.12.15","category":"グルメ","title":"牛乳の殺菌に、なぜ2秒と30分がある？","digestTitle":"牛乳の殺菌に、なぜ2秒と30分がある？","digestLead":"牛乳の殺菌は、なぜ2秒の場合と30分の場合があるのでしょう。温度と時間の組み合わせを調べ、北海道・赤井川村の低温殺菌牛乳を使うジェラボの仕事をたどります。","excerpt":"牛乳の殺菌は、なぜ2秒の場合と30分の場合があるのでしょう。温度と時間の組み合わせを調べ、北海道・赤井川村の低温殺菌牛乳を使うジェラボの仕事をたどります。","enTitle":"Why Does Milk Pasteurization Take 2 Seconds or 30 Minutes?","enExcerpt":"Why can milk be treated in seconds or held for half an hour? See how dairies pair time and temperature, and meet a Hokkaido gelato maker who chose low-temperature pasteurized milk.","image":"/assets/images/articles/why-milk-pasteurization/milk-cartons-ai.png","imageAlt":"牛乳パックと牛乳を注いだグラス。AI生成イメージ。","url":"/articles/why-milk-pasteurization/"},
-      {"id":"why-milk-carton-notch","date":"2026-12-14","dateLabel":"2026.12.14","category":"グルメ","title":"牛乳パックの上に、なぜ小さな切り欠きがある？","digestTitle":"牛乳パックの上に、なぜ小さな切り欠きがある？","digestLead":"冷蔵庫にある牛乳パックの上の端に、小さな切り欠きが入っていることがあります。指でなぞると分かるくぼみです。これは何を知らせる印なのでしょう。","excerpt":"冷蔵庫にある牛乳パックの上の端に、小さな切り欠きが入っていることがあります。指でなぞると分かるくぼみです。これは何を知らせる印なのでしょう。","enTitle":"Why Does a Milk Carton Have a Small Notch on Top?","enExcerpt":"Some milk cartons have a tiny notch along the top edge. You can feel it with a fingertip. What does it tell you?","image":"/assets/images/articles/why-milk-carton-notch/milk-notch-closeup.png","imageAlt":"牛乳パックの屋根の左側にある半円形の切り欠き","url":"/articles/why-milk-carton-notch/"},
-      {"id":"why-glestain-dimples","date":"2026-12-13","dateLabel":"2026.12.13","category":"グルメ","title":"包丁の側面に、なぜくぼみがある？","digestTitle":"包丁の側面に、なぜくぼみがある？","digestLead":"10年以上使ってきたグレステンの包丁。側面のくぼみが切った食材を離れやすくする仕組みを、図で紹介します。","excerpt":"10年以上使ってきたグレステンの包丁。側面のくぼみが切った食材を離れやすくする仕組みを、図で紹介します。","enTitle":"Why Does a Kitchen Knife Have Dimples on the Blade?","enExcerpt":"A closer look at the dimples on the Glestain knife Roboo has used for over a decade, with diagrams that show how they help food release.","image":"/assets/images/articles/why-glestain-dimples/glestain-knife.jpg","imageAlt":"ろぶーの左利き用グレステンの刃側面を撮った写真","url":"/articles/why-glestain-dimples/"},
-      {"id": "jal-power-bank-100wh-2027-2026-12-13", "date": "2026-12-13", "dateLabel": "2026.12.13", "category": "ろぶーの気になる事 / 旅行", "title": "JALのモバイルバッテリー上限は100Whへ。2027年1月1日前に確認したい5つのこと", "digestTitle": "JALのモバイルバッテリー上限は100Whへ。2027年1月1日前に確認したい5つのこと", "digestLead": "JALは2027年1月1日搭乗分からモバイルバッテリーの上限を100Wh以下へ変更。預け入れ不可、個数、機内使用、90Wh製品の見方を一次情報で整理します。", "excerpt": "JALは2027年1月1日搭乗分からモバイルバッテリーの上限を100Wh以下へ変更。預け入れ不可、個数、機内使用、90Wh製品の見方を一次情報で整理します。", "enTitle": "JAL's Power Bank Limit Drops to 100Wh: 5 Things to Check Before January 1, 2027", "enExcerpt": "JAL will lower its cabin power-bank limit to 100Wh from January 1, 2027. This primary-source checklist covers checked baggage, on-board use, and how to read a 90Wh label.", "image": "assets/images/articles/jal-power-bank-100wh-2027/jal-power-bank-carry-on-check-editorial-v1.png", "url": "/articles/jal-power-bank-100wh-2027/", "imageAlt": "旅行バッグの横でモバイルバッテリーのWh表示を確認する手元を表した横長AI生成編集用画像"},
-      {"id": "kitano-tenmangu-momiji-toyouke-chaya-2026-12-12", "date": "2026-12-12", "dateLabel": "2026.12.12", "category": "ろぶーの気になる事 / 旅行・グルメ", "title": "北野天満宮の紅葉と、とようけ茶屋の生ゆば丼｜12月の京都・北野を歩く", "digestTitle": "北野天満宮の紅葉と、とようけ茶屋の生ゆば丼｜12月の京都・北野を歩く", "digestLead": "2026年12月5日、京都の北野天満宮でもみじ苑へ。赤いモミジと黄色いイチョウを見たあと、とようけ茶屋で生ゆば丼と湯豆腐をいただいた日の記録です。", "excerpt": "2026年12月5日、京都の北野天満宮でもみじ苑へ。赤いモミジと黄色いイチョウを見たあと、とようけ茶屋で生ゆば丼と湯豆腐をいただいた日の記録です。", "enTitle": "Autumn Leaves at Kitano Tenmangu and a Yuba Bowl at Toyouke Chaya", "enExcerpt": "An afternoon in Kyoto on December 5, 2026, with maple and ginkgo leaves at Kitano Tenmangu and fresh yuba, simmered tofu, and a short video at Toyouke Chaya.", "image": "assets/images/articles/kitano-tenmangu-momiji-toyouke-chaya/kitano-shrine-gate.webp", "url": "/articles/kitano-tenmangu-momiji-toyouke-chaya/", "imageAlt": "北野天満宮の紅葉と、とようけ茶屋の生ゆば丼｜12月の京都・北野を歩く"},
-      {"id": "moxy-kyoto-stay-2026-12-12", "date": "2026-12-12", "dateLabel": "2026.12.12", "category": "ろぶーの気になる事 / 旅行・宿泊", "title": "モクシー京都に泊まってみた｜深夜映画のあと、二条で迎えた朝", "digestTitle": "モクシー京都に泊まってみた｜深夜映画のあと、二条で迎えた朝", "digestLead": "深夜の映画を観るために二条のモクシー京都へ。和食が印象に残った朝食ビュッフェ、ロビーバー、客室のピローミストと浄水器を写真で紹介します。", "excerpt": "深夜の映画を観るために二条のモクシー京都へ。和食が印象に残った朝食ビュッフェ、ロビーバー、客室のピローミストと浄水器を写真で紹介します。", "enTitle": "A Night at Moxy Kyoto in Nijo After a Late Movie", "enExcerpt": "I stayed at Moxy Kyoto in Nijo after a late-night movie. Here’s what stood out at breakfast, in the lobby bar, and in my room.", "image": "assets/images/articles/moxy-kyoto-stay/moxy-kyoto-breakfast.jpg", "url": "/articles/moxy-kyoto-stay/", "imageAlt": "モクシー京都に泊まってみた｜深夜映画のあと、二条で迎えた朝"},
-      {"id":"cup-noodle","date":"2026-12-09","dateLabel":"2026.12.09","category":"グルメ","title":"カップヌードルの麺は、なぜ底から浮いている？","digestLead":"乾燥麺をカップの途中で固定する工夫を、断面から見てみます。","excerpt":"麺と底のすき間、輸送時の破損を抑える仕組み、逆さのカップをかぶせる製造工程。","enTitle":"Why Do the Noodles in Cup Noodle Sit Above the Bottom?","enExcerpt":"A cutaway shows how the cup holds the dried noodles and why the gap matters.","image":"/assets/images/articles/cup-noodle/cup-noodle-cutaway-realistic.png","imageAlt":"麺の下にすき間があるカップヌードルのAI断面イメージ","url":"/articles/cup-noodle/"},
-      {"id":"ryokan-hiroen","date":"2026-12-09","dateLabel":"2026.12.09","category":"ホテル","title":"旅館の窓際に、なぜ椅子とテーブルがある？","digestLead":"畳の先にある広縁を、昔の旅館の登録基準からたどります。","excerpt":"広縁が1952年の改正条文に登場した経緯と、現在の旅館の登録基準をたどります。","enTitle":"Why Do Ryokan Have Chairs and a Table by the Window?","enExcerpt":"What a hiroen is and how it appeared in Japan’s old inn registration standards.","image":"/assets/images/articles/ryokan-hiroen/hiroen-window.jpg","imageAlt":"庭を望む窓際の椅子とテーブルを描いたAI生成イメージ","url":"/articles/ryokan-hiroen/"},
-      {"id":"gecko-planthopper-honeydew-madagascar-2026-12-07","date":"2026-12-07","dateLabel":"2026.12.07","category":"ろぶーの気になる事 / 科学・自然","title":"ヤモリがハゴロモの甘露を待つ？マダガスカルで見つかった不思議な関係","digestTitle":"ヤモリがハゴロモの甘露を待つ？マダガスカルで見つかった不思議な関係","digestLead":"マダガスカルの乾燥林で、ヤモリがハゴロモの甘露を何時間も待つ行動が観察されました。夜間行動と共生の可能性を、京都大学と論文の一次情報から整理します。","excerpt":"マダガスカルの乾燥林で、ヤモリがハゴロモの甘露を何時間も待つ行動が観察されました。夜間行動と共生の可能性を、京都大学と論文の一次情報から整理します。","enTitle":"Why Are Geckos Waiting for Planthopper Honeydew? A Curious Relationship in Madagascar","enExcerpt":"Geckos in a Madagascar dry forest were observed waiting for planthopper honeydew for hours. I explain the nighttime behavior and the still-unproven possibility of symbiosis from primary sources.","image":"assets/images/articles/gecko-planthopper-honeydew-madagascar/gecko-honeydew-editorial-v1.png","url":"/articles/gecko-planthopper-honeydew-madagascar/","imageAlt":"マダガスカルの乾燥林でヤモリがハゴロモの甘露を舐める様子を表したAI生成の横長編集用イラスト"},
-      {"id":"traditional-sake-making-koji-unesco-2026-12-07","date":"2026-12-07","dateLabel":"2026.12.07","category":"Robu's Selection / 日本文化","title":"「伝統的酒造り」はなぜ世界に選ばれた？麹・杜氏・地域をつなぐ日本の技","digestTitle":"「伝統的酒造り」はなぜ世界に選ばれた？麹・杜氏・地域をつなぐ日本の技","digestLead":"ユネスコ無形文化遺産「伝統的酒造り」を、麹、杜氏と蔵人、地域の継承、2026年12月6日の記念行事から紹介。飲酒ではなく日本の技と文化に焦点を当てます。","excerpt":"ユネスコ無形文化遺産「伝統的酒造り」を、麹、杜氏と蔵人、地域の継承、2026年12月6日の記念行事から紹介。飲酒ではなく日本の技と文化に焦点を当てます。","enTitle":"Why Did UNESCO Choose Traditional Sake-Making? The Japanese Craft Linking Koji, Brewers, and Community","enExcerpt":"A guide to UNESCO-listed traditional sake-making through koji, master brewers, community transmission, and the December 6, 2026 commemorative event, focusing on craft rather than drinking.","image":"assets/images/articles/traditional-sake-making-koji-unesco/traditional-sake-koji-craft-editorial-v1.png","url":"/articles/traditional-sake-making-koji-unesco/","imageAlt":"木の麹室で職人が米麹を手入れする様子を表したAI生成の横長編集用イラスト"},
-      {"id":"amazon-japan-black-friday-2026-best-selling-laptops-2026-12-04","date":"2026-12-04","dateLabel":"2026.12.04","category":"ろぶーの気になる事 / AI・テクノロジー","title":"Amazonブラックフライデーで売れているノートPC5選","digestTitle":"Amazonブラックフライデーで売れているノートPC5選","digestLead":"Amazonブラックフライデー対象の売れ筋ノートPC5機種を、2026年12月3日の部門順位とセール価格で紹介。MacBook Air M5から8万円台のVivobookまで、画面やメモリも比べます。","excerpt":"Amazonブラックフライデー対象の売れ筋ノートPC5機種を、2026年12月3日の部門順位とセール価格で紹介。MacBook Air M5から8万円台のVivobookまで、画面やメモリも比べます。","enTitle":"5 Laptops Selling Well in Amazon Japan’s Black Friday","enExcerpt":"Five laptops from Amazon Japan’s best-seller chart with confirmed Black Friday deals on December 3, 2026, including prices, screen sizes and memory.","image":"assets/images/articles/amazon-japan-black-friday-2026-best-selling-laptops/macbook-air-m5-press.jpg","url":"/articles/amazon-japan-black-friday-2026-best-selling-laptops/","imageAlt":"M5 MacBook Air showing Adobe Photoshop in Apple’s press image."},
-      {"id":"amazon-black-friday-2026-7-picks-2026-12-04","date":"2026-12-04","dateLabel":"2026.12.04","category":"ろぶーの気になる事 / AI・テクノロジー","title":"2026年のお得な7商品","digestTitle":"2026年のお得な7商品","digestLead":"価格と値引きを見て、お得だと思った7商品を紹介します。Fire TV Stick HDからデロンギのコーヒーマシン、猫砂まで、使う場面と買う前の確認点をまとめました。価格は12月2日夜の表示です。","excerpt":"価格と値引きを見て、お得だと思った7商品を紹介します。Fire TV Stick HDからデロンギのコーヒーマシン、猫砂まで、使う場面と買う前の確認点をまとめました。価格は12月2日夜の表示です。","enTitle":"7 Good-Value Picks for 2026","enExcerpt":"Seven items I chose for their prices and discounts, from Fire TV Stick HD to a De’Longhi coffee machine. Prices as shown on the night of December 2, 2026.","image":"assets/images/articles/amazon-black-friday-2026-7-picks/delonghi-ecam22062b-black-press-photo-v4.jpg","url":"/articles/amazon-black-friday-2026-7-picks/","imageAlt":"De'Longhi Magnifica Start coffee machine in black, placed in a kitchen"},
-      {"id":"momoi-nurse-kokoro-book-guide-2026-11-26","date":"2026-11-26","dateLabel":"2026.11.26","category":"Robu's Selection","title":"『桃井ナースはこころも看ます』は買い？訪問看護と家族介護を7項目で紹介","digestTitle":"家に現れる、家族の言葉にならない思い","digestLead":"訪問看護師の桃井が見つめる家族の物語。シリーズの読み順や紙の文庫、Kindle版の購入先も紹介します。","excerpt":"秋谷りんこ『桃井ナースはこころも看ます』を7項目で紹介。ISBN、価格、発売日、著者、あらすじ、シリーズ順、購入先を公式情報で確認します。","enTitle":"Momoi Nurse Looks After Hearts Too: 7 Checks Before Buying","enExcerpt":"Seven checks for Akiya Rinko's Japanese bunko novel: ISBN, price, release date, author, premise, series order, formats, and exact purchase links.","image":"assets/images/articles/momoi-nurse-kokoro-book-guide/momoi-nurse-book-editorial-hero-v1.png","url":"/articles/momoi-nurse-kokoro-book-guide/","imageAlt":"訪問看護と家族の時間を静かに想起させる文庫本のAI生成イメージ"},
-      {"id":"panasonic-er-sc6a-hair-clipper-2026-11-22","date":"2026-11-22","dateLabel":"2026.11.22","category":"Robu's Selection / 美容家電","title":"ラムダッシュ バリカン ER-SC6Aは買い？日本製刃・39段階・防水を7項目で確認","digestTitle":"プロ仕様の切れ味を、自宅のセルフカットへ","digestLead":"日本製刃、約9,800ストローク/分、39段階ダイヤル、防水設計。ER-SC6Aの魅力を7項目で紹介します。","excerpt":"パナソニックER-SC6A-Sを7項目で確認。日本製刃、約9,800ストローク/分、公式39段階、IPX7、約120分、価格と購入先を整理します。","enTitle":"Panasonic ER-SC6A: 7 Checks Before Buying","enExcerpt":"Seven checks for the Panasonic ER-SC6A-S: Japan-made blades, 9,800 strokes/min, Panasonic's 39-setting claim, IPX7 cleaning, runtime, price, and exact-model links.","image":"assets/images/articles/panasonic-er-sc6a-hair-clipper/panasonic-er-sc6a-editorial-hero-v2.png","url":"/articles/panasonic-er-sc6a-hair-clipper/","imageAlt":"Panasonic ER-SC6A-Sの形状と配色を参考にしたAI生成の編集用画像"},
-      {"id":"panasonic-eh-nb70-buying-guide-2026-11-21","date":"2026-11-21","dateLabel":"2026.11.21","category":"Robu's Selection / 美容家電","title":"髪・頭皮・肌までうるおいケア。ナノケア EH-NB70の魅力を7項目で紹介","digestTitle":"髪・頭皮・肌を一台でケアする、コンパクトなナノケア","digestLead":"約565gの新フォルムに、速乾、高浸透ナノイー、4つのケアモードを凝縮したEH-NB70を紹介します。","excerpt":"Panasonic ナノケア EH-NB70の魅力を紹介。約565gのコンパクトボディ、従来機比約1.2倍の速乾、高浸透ナノイー、4つのケアモードを公式情報から整理します。","enTitle":"Moisture Care for Hair, Scalp, and Skin: 7 Reasons the Panasonic EH-NB70 Stands Out","enExcerpt":"Discover the Panasonic Nanocare EH-NB70: a compact 565 g body, about 1.2x faster drying than the EH-NA0K, nanoe MOISTURE+, and four care modes.","image":"assets/images/articles/panasonic-eh-nb70-buying-guide/panasonic-eh-nb70-editorial-hero-v3.png","url":"/articles/panasonic-eh-nb70-buying-guide/","imageAlt":"Panasonic EH-NB70の短く丸いヘッドと3色展開を参考にしたAI生成の編集用画像"},
-      {"id":"yukyu-jinrou-tensei-oboro-nari-2026-11-16","date":"2026-11-16","dateLabel":"2026.11.16","category":"Robu's Selection / 日本のものづくり","title":"精密加工、伝統着色、漆、螺鈿。日本の技を選べる美しい両刃カミソリ","digestTitle":"日本の技を手元に置く、悠久刃楼の両刃カミソリ","digestLead":"精密加工と伝統着色を重ねた「天青朧なり」。剃る時間まで美しくする一本を紹介します。","excerpt":"精密加工、伝統着色、漆、螺鈿、鍛金。日本の工業技術と工芸美を一本にした悠久刃楼の両刃カミソリと「天青朧なり」の魅力を紹介します。","enTitle":"Precision Machining, Traditional Coloring, Lacquer and Mother-of-Pearl: A Japanese Double-Edge Razor Made to Be Chosen","enExcerpt":"Why YUKYU JINROU's Tensei Oboro Nari stands out: Japanese precision machining, traditional coloring, a simple double-edge design, affordable blades and the pleasure of choosing a finish.","image":"assets/images/articles/yukyu-jinrou-tensei-oboro-nari/yukyu-jinrou-razor-craft-editorial-v4.png","url":"/articles/yukyu-jinrou-tensei-oboro-nari/","imageAlt":"悠久刃楼「天青朧なり」を公式写真に合わせて表現したAI生成の編集用画像"},
-      {"id":"peacock-wha-40-steam-humidifier-2026-11-15","date":"2026-11-15","dateLabel":"2026.11.15","category":"Robu's Selection / 暮らし・家電","title":"ピーコックWHA-40が気になる理由｜衛生的なスチームと4L・最長約26時間","digestTitle":"衛生的なスチームと4L、WHA-40が気になる","digestLead":"加熱加湿方式、最長約26時間、安全機能。乾燥する季節に気になる一台を見ていきます。","excerpt":"ピーコック魔法瓶のスチーム式加湿器WHA-40を購入前に確認。加熱加湿方式の衛生面、4L、最長約26時間、静音性、安全機能、価格を紹介します。","enTitle":"Why the Peacock WHA-40 Has My Attention: Hygienic Steam, a 4L Tank, and Up to 26 Hours","enExcerpt":"A purchase-focused look at the Peacock WHA-40 steam humidifier, including its hygienic heated-steam method, 4L tank, 26-hour runtime, quiet operation, safety features, and price.","image":"assets/images/articles/peacock-wha-40-steam-humidifier/peacock-wha40-living-room-editorial-v2.png","url":"/articles/peacock-wha-40-steam-humidifier/","imageAlt":"冬の和モダンなリビングで蒸気を出すWHA-40をイメージしたAI生成の編集用画像"},
-      {"id":"cosori-turboblaze-6l-air-fryer-2026-11-14","date":"2026-11-14","dateLabel":"2026.11.14","category":"ろぶーの気になる事 / 家電・キッチン / 売れ筋チェック","title":"唐揚げも惣菜の温め直しも発酵もできるノンフライヤー。COSORI 6Lと4.7Lの違いを比べてみた","digestTitle":"唐揚げも発酵も。COSORI 6Lと4.7Lを比べる","digestLead":"惣菜の温め直し、肉料理、朝食、発酵、ドライまで。使い道と容量、置き場所、電源を具体的に整理します。","excerpt":"COSORI TurboBlaze 6LとPRO LE 4.7Lを比較。唐揚げや惣菜の温め直し、発酵、ドライ、容量、色、置き場所、消費電力の違いを具体的に整理します。","enTitle":"An Air Fryer for Fried Chicken, Reheated Side Dishes, and Fermenting: Comparing the COSORI 6L and 4.7L","enExcerpt":"A practical comparison of the COSORI TurboBlaze 6L and PRO LE 4.7L, including fried food, reheating, fermenting, drying, capacity, colors, counter space, and power use.","image":"assets/images/articles/cosori-turboblaze-6l-air-fryer/cosori-turboblaze-crispy-reheat-editorial-v1.png","url":"/articles/cosori-turboblaze-6l-air-fryer/","imageAlt":"温め直した唐揚げや惣菜が食卓に並ぶ様子を表したAI生成の編集用イメージ"},
-      {"id":"shunkai-neutral-atom-quantum-computer-2026-11-14","date":"2026-11-14","dateLabel":"2026.11.14","category":"Robu's Selection / 量子技術","title":"原子を光で並べて計算する。大がかりな極低温用冷却装置がいらない量子コンピュータ「春海」、まず約50量子ビットから2030年度の1万物理量子ビットへ","digestTitle":"原子を光で並べる、日本発の量子コンピュータ","digestLead":"約50量子ビットから2030年度の1万物理量子ビットへ。仕組みと開発体制を一次情報で確認します。","excerpt":"日本初のフルスタック中性原子量子コンピュータ「春海」を一次情報で確認。仕組み、開発体制、約50量子ビットの現在地と2030年度目標を整理します。","enTitle":"Arranging Atoms with Light to Compute: Quantum Computer Shunkai Needs No Large Cryogenic Cooling System, Starting at About 50 Qubits and Aiming for 10,000 Physical Qubits by FY2030","enExcerpt":"A source-checked look at Shunkai, Japan's first full-stack neutral-atom quantum computer: how it works, who built it, its initial scale and fiscal-2030 goal.","image":"assets/images/articles/shunkai-neutral-atom-quantum-computer/shunkai-neutral-atom-lab-editorial-v1.png","url":"/articles/shunkai-neutral-atom-quantum-computer/","imageAlt":"中性原子量子コンピュータの光学系と原子配列モニターを表したAI生成の編集用イメージ"},
-      {"id":"alexa-for-shopping-human-checks-2026-11-13","date":"2026-11-13","dateLabel":"2026.11.13","category":"ろぶーの気になる事 / AI・テクノロジー","title":"買い物をAIに任せる前に。「Alexa for Shopping」で楽になることと、最後に自分で見たいこと","digestTitle":"買い物AIに任せること、最後に自分で見ること","digestLead":"Rufusから変わったAlexa for Shoppingを、比較、価格履歴、確認したいポイントから整理します。","excerpt":"AmazonのAI買い物支援「Alexa for Shopping」を一次情報で確認。Rufusからの変更点、比較や価格履歴の機能、利用前に自分で確かめたい点を整理します。","enTitle":"Before You Hand Your Shopping to AI: What Alexa for Shopping Could Make Easier, and What I'd Still Check Myself","enExcerpt":"A source-checked guide to Alexa for Shopping, covering its rename from Rufus, comparison and price-history features, and the details worth checking yourself.","image":"assets/images/articles/alexa-for-shopping-human-checks/alexa-for-shopping-human-check-editorial-v1.png","url":"/articles/alexa-for-shopping-human-checks/","imageAlt":"商品比較画面とチェックリストを見ながらAIの提案を確かめるAI生成の編集用イメージ"},
-      {"id":"radio-five-stations-next-generation-broadcast-system-2026-11-12","date":"2026-11-12","dateLabel":"2026.11.12","category":"ろぶーの気になる事 / メディア・放送","title":"ラジオの心臓部を5社で共有へ。番組づくりはどう変わる？","digestTitle":"ラジオ5社が「心臓部」の共同化へ","digestLead":"次世代放送システムの構想と、災害時の放送継続、番組づくりへの意味を一次情報で読み解きます。","excerpt":"在京民放ラジオ5社の次世代放送システム共同検討を一次情報で整理。マスター設備の共同化、IP化、災害時のBCP、2028年度からの段階移行を読み解きます。","enTitle":"Five Tokyo Radio Companies to Share Radio's Heart: How Might Program-Making Change?","enExcerpt":"What five Tokyo radio companies' joint next-generation broadcasting study means for master control, IP networking, disaster continuity and a phased move from fiscal 2028.","image":"assets/images/articles/radio-five-stations-next-generation-broadcast-system/radio-master-control-collaboration-editorial-v1.png","url":"/articles/radio-five-stations-next-generation-broadcast-system/","imageAlt":"放送局のマスター設備を前に複数の技術者が共同運用を検討するAI生成の編集用イメージ"},
-      {"id":"canon-eos-r8-mark-ii-seven-checks-2026-11-11","date":"2026-11-11","dateLabel":"2026.11.11","category":"Robu's Selection / カメラ","title":"EOS R8 Mark IIは買い？約546gの5軸手ブレ補正・高精度AF・4K/60Pを7項目で確認","digestTitle":"約546gに、5軸補正と高精度AFを凝縮","digestLead":"軽さだけではないEOS R8 Mark IIの魅力と、お得な買い方を公式情報で確認します。","excerpt":"EOS R8 Mark IIの約546g、5軸手ブレ補正、人物・動物・乗り物AF、約40コマ/秒、6K由来4K/60Pを公式情報で確認します。","enTitle":"Is the Canon EOS R8 Mark II Worth Buying? 546 g, 5-Axis Stabilization, AF and 4K/60p","enExcerpt":"A seven-point guide to the EOS R8 Mark II, covering its 546 g body, 5-axis stabilization, subject-detection AF, 40 fps burst and 6K-oversampled 4K/60p.","image":"assets/images/articles/canon-eos-r8-mark-ii-seven-checks/canon-eos-r8-mark-ii-travel-editorial-v1.png","url":"/articles/canon-eos-r8-mark-ii-seven-checks/","imageAlt":"小型の黒いミラーレスカメラを旅行バッグと並べたAI生成の編集用イメージ"},
-      {"id":"shark-evopower-system-std-plus-2026-11-10","date":"2026-11-10","dateLabel":"2026.11.10","category":"ろぶーの気になる事 / 家電・掃除 / 売れ筋チェック","title":"掃除のたびのゴミ捨てが減る。Sharkのコードレス掃除機が選ばれる理由","digestTitle":"ゴミ捨ての回数を減らして、掃除をもっと身近に","digestLead":"自動ゴミ収集ドックと髪が絡みにくい設計、楽天公式店の期間限定条件を確認します。","excerpt":"Shark EVOPOWER SYSTEM STD+ CS150JAEの自動ゴミ収集、髪が絡みにくい設計、こまめに使える魅力と、公式楽天店の価格・ポイント・3年保証を確認します。","enTitle":"Less Trash-Emptying After Every Clean: Why Shark's Cordless Vacuum Stands Out","enExcerpt":"A warm, source-based look at the Shark EVOPOWER SYSTEM STD+ CS150JAE, its auto-empty dock, hair-resistant design, quick-cleaning appeal, and current official Rakuten price, points, and warranty.","image":"assets/images/articles/shark-evopower-system-std-plus/shark-std-plus-evening-cleanup-editorial-v1.png","url":"/articles/shark-evopower-system-std-plus/","imageAlt":"夕方の居間で自動ゴミ収集ドックに収まるコードレス掃除機を表したAI生成の編集用イメージ"},
-      {"id":"recolte-auto-cooking-pot-rsy2-2026-11-08","date":"2026-11-08","dateLabel":"2026.11.08","category":"ろぶーの気になる事 / 家電・キッチン / 売れ筋チェック","title":"疲れた夜に、あったか一品をおまかせ。レコルト RSY-2","digestTitle":"疲れた夜に、温かい一品をおまかせ","digestLead":"材料を入れて待つ間に別のことができる、自動調理ポットの魅力と注意点を確認します。","excerpt":"レコルト自動調理ポット RSY-2の魅力を、疲れた夜の食卓という生活目線から確認。自動調理、600ml、RSY-3との違い、手入れ、使用条件を公式情報で整理します。","enTitle":"A Warm Dish for a Tired Evening—Let the recolte RSY-2 Handle It","enExcerpt":"A lifestyle-first look at the recolte Auto Cooking Pot RSY-2, followed by official checks on its automatic modes, 600ml capacity, RSY-3 differences, care rules and limits.","image":"assets/images/articles/recolte-auto-cooking-pot-rsy2/recolte-rsy2-evening-kitchen-editorial-v2.png","url":"/articles/recolte-auto-cooking-pot-rsy2/","imageAlt":"夜の台所で自動調理ポットに調理を任せ、食卓でひと息つく様子を表したAI生成の編集用イメージ"},
-      {"id":"soracame-pro-seven-checks-2026-11-07","date":"2026-11-07","dateLabel":"2026.11.07","category":"Robu's Selection / IoT・業務ツール","title":"ソラカメProは導入候補？LTE・IP65・4倍ズームを7項目で確認","digestTitle":"電源につなぐだけで現場を遠隔確認","digestLead":"LTE、屋外対応、4倍ズーム、録画費用と解約時の注意点を公式情報で整理しました。","excerpt":"法人向けクラウドカメラ『ソラカメPro』を、LTE、電源、録画保存、72時間上限、IP65、保証、解約、SORACOM Fluxまで公式情報から7項目で確認します。","enTitle":"Is Soracame Pro a Good Fit? Seven Checks on LTE, IP65, and 4x Zoom","enExcerpt":"A seven-point guide to Soracame Pro covering LTE, power, retention, the 72-hour export limit, IP65, warranty, cancellation, and Soracom Flux.","image":"assets/images/articles/soracame-pro-seven-checks/soracam-pro-field-camera-editorial-v2.png","url":"/articles/soracame-pro-seven-checks/","imageAlt":"ソラカメProの小型立方体形状とクランプ金具を参考にした建設現場のAI編集画像"},
-      {"id":"docchimo-pillow-seven-checks-2026-11-06","date":"2026-11-06","dateLabel":"2026.11.06","category":"Robu's Selection / 寝具","title":"どっちもピローは買い？5,500円・2つの寝心地を7項目で確認","digestTitle":"裏返すだけで、ふんわりとしっかりを選べる日本製枕","digestLead":"わた面とソフトパイプ面、肩口のカーブ、5,500円の価格を公式情報で確認します。","excerpt":"日本製どっちもピローを、63×43cm、約13〜14cm、わた面とパイプ面、お手入れ、価格5,500円を含む7項目で公式情報から確認します。","enTitle":"Is the Docchimo Pillow Worth It? Seven Checks on Its ¥5,500 Two-Sided Design","enExcerpt":"A seven-point guide to the Japan-made Docchimo Pillow, covering size, height, reversible fill, care and its official ¥5,500 price.","image":"assets/images/articles/docchimo-pillow-seven-checks/docchimo-pillow-layer-concept-editorial-v2.svg","url":"/articles/docchimo-pillow-seven-checks/","imageAlt":"肩口のカーブと二層構造を表したAI生成のリバーシブル枕概念画像"},
-      {"id":"alexa-plus-japan-2026-11-01","date":"2026-11-01","dateLabel":"2026.11.01","category":"ろぶーの気になる事 / AI・テクノロジー","title":"Alexa+は日本の家で何を変える？会話・家事・プライバシーを読み解く","digestTitle":"会話から家事まで、Alexa+が変える家の時間","digestLead":"日本で始まった早期アクセスを、会話、家事、料金、家族利用、プライバシーから整理します。","excerpt":"日本で早期アクセスが始まったAlexa+を、会話、家事、料金、家族利用、プライバシーの観点から公式情報で整理します。","enTitle":"What Will Alexa+ Change in Japanese Homes? Conversation, Chores and Privacy","enExcerpt":"A primary-source guide to Alexa+ in Japan: early access, conversation, household tasks, pricing, family profiles and privacy controls.","image":"assets/images/articles/alexa-plus-japan/alexa-plus-japan-home-concept-v1.png","url":"/articles/alexa-plus-japan/","imageAlt":"日本の住空間で音声アシスタントと家電が連携するAI生成の編集用概念画像"},
-      {"id":"ai-robot-insurance-coverage-guide-2026-10-31","date":"2026-10-31","dateLabel":"2026.10.31","category":"ろぶーの気になる事 / AI・テクノロジー","title":"AIロボット保険は何を変える？故障・賠償・稼働停止を一つの備えで考える","digestTitle":"AIロボット導入を支える、新しい保険のかたち","digestLead":"機体損害、賠償責任、稼働停止の3つを一つの備えとして整理します。","excerpt":"東京海上日動が2026年11月に始めるAIロボット保険を一次情報で確認。機体損害、賠償責任、事業継続費用、サイバー起因除外、導入前の確認点を整理します。","enTitle":"What Does AI Robot Insurance Change? One Framework for Damage, Liability and Downtime","enExcerpt":"A primary-source guide to Tokio Marine & Nichido's AI robot insurance, covering machine damage, liability, continuity costs, the cyber exclusion and deployment checks.","image":"assets/images/articles/ai-robot-insurance-coverage-guide/ai-robot-insurance-hero-v1.png","url":"/articles/ai-robot-insurance-coverage-guide/","imageAlt":"物流施設のAIロボットを保険の保護ドームが包むAI生成の編集用概念画像"},
-      {"id":"nemuri-antimicrobial-peptide-2026-10-31","date":"2026-10-31","dateLabel":"2026.10.31","category":"ろぶーの気になる事 / 科学・健康","title":"眠りのタンパク質から抗菌の手がかり。Nemuriペプチドは何が新しい？","digestTitle":"眠りのタンパク質から、抗菌の新しい手がかり","digestLead":"薬剤耐性菌にも作用したNemuri由来ペプチドの研究を、一次資料から読み解きます。","excerpt":"ショウジョウバエの睡眠関連タンパク質Nemuri由来ペプチドが、薬剤耐性菌を含む微生物で示した新しい抗菌作用を一次資料から読み解きます。","enTitle":"A Sleep-Related Protein Points to a New Antimicrobial Strategy: What Is Different About Nemuri Peptides?","enExcerpt":"A primary-source guide to Nemuri-derived peptides, their ribosome-condensation mechanism, activity against resistant bacteria and the limits of the basic research.","image":"assets/images/articles/nemuri-antimicrobial-peptide/nemuri-peptide-discovery-concept-v1.png","url":"/articles/nemuri-antimicrobial-peptide/","imageAlt":"Nemuri由来ペプチドとリボソーム凝縮を示すAI生成の編集用概念画像"},
-      {"id":"mitsubishi-pajero-2026-buying-guide-2026-10-31","date":"2026-10-31","dateLabel":"2026.10.31","category":"Robu's Selection / クルマ","title":"新型パジェロは買い？619万3000円から・7人乗りを7項目で確認","digestTitle":"7人で出かける、本格クロカンの新しい旗艦","digestLead":"619万3000円からの4グレード、走破性、7人乗り、安全装備を比較します。","excerpt":"2026年12月17日発売の新型パジェロを、価格、4グレード、車体、四駆、7人乗り、安全装備、燃費から購入前に確認します。","enTitle":"Is the All-New Pajero Worth Buying? Seven Checks on Its ¥6.193 Million Starting Price and Seven Seats","enExcerpt":"A seven-point buying guide to the all-new 2026 Mitsubishi Pajero: Japanese pricing, grades, dimensions, diesel 4WD, seven seats, safety and production timing.","image":"assets/images/articles/mitsubishi-pajero-2026-buying-guide/pajero-family-adventure-editorial-v1.png","url":"/articles/mitsubishi-pajero-2026-buying-guide/","imageAlt":"山を背景に家族と大型SUVを描いたAI生成の編集用イメージ"},
-      {"id":"instax-mini-evo-2-share-memories-2026-10-30","date":"2026-10-30","dateLabel":"2026.10.30","category":"Robu's Selection / カメラ","title":"instax mini Evo 2の公式作例6枚を見比べる｜レンズとフィルムの選び方","digestTitle":"instax mini Evo 2の公式作例6枚を見比べる｜レンズとフィルムの選び方","digestLead":"instax mini Evo 2で撮影した富士フイルムの公式作例6枚を、設定と写りの違いから紹介します。100通りの効果の選び方、フィルムとmicroSDの使い分け、本体の購入先もまとめました。","excerpt":"instax mini Evo 2で撮影した富士フイルムの公式作例6枚を、設定と写りの違いから紹介します。100通りの効果の選び方、フィルムとmicroSDの使い分け、本体の購入先もまとめました。","enTitle":"Six official instax mini Evo 2 sample photos and the settings behind them","enExcerpt":"Explore six official instax mini Evo 2 sample photos, their lens and film effects, what to buy for prints and video, and where to find the camera in Japan.","image":"assets/images/articles/instax-mini-evo-2-share-memories/instax-mini-evo-2-hand-off-memory-v2.png","url":"/articles/instax-mini-evo-2-share-memories/","imageAlt":"旅先のカフェで小さな写真を相手へ手渡すAI生成の編集用イメージ"},
-      {"id":"tiger-hybrid-brew-adg-a060-2026-10-29","date":"2026-10-29","dateLabel":"2026.10.29","category":"Robu's Selection / 家電","title":"タイガーHYBRID BREW ADG-A060｜豆を挽く香りから始まる、4つの味わいを選べる全自動コーヒーメーカー","digestTitle":"挽きたての香りと4つの味わい","digestLead":"透過式と浸漬式を組み合わせた抽出、無段階ミル、手入れのしやすさを紹介します。","excerpt":"タイガーHYBRID BREW ADG-A060のハイブリッド抽出、無段階ミル、4つの味わい、手入れのしやすさを、毎日のコーヒー時間が浮かぶように紹介します。","enTitle":"Tiger HYBRID BREW ADG-A060: Four Brews, Starting With Freshly Ground Aroma","enExcerpt":"A positive, source-checked look at Tiger's HYBRID BREW ADG-A060, its hybrid extraction, stepless grinder, four brew menus and everyday care.","image":"assets/images/articles/tiger-hybrid-brew-adg-a060/coffee-grinding-editorial-v2.png","url":"/articles/tiger-hybrid-brew-adg-a060/","imageAlt":"コーヒー豆がコニカル式ミルで挽かれていくAI生成の編集用イメージ"},
-      {"id":"aladdin-dry-circulator-buying-guide-2026-10-28","date":"2026-10-28","dateLabel":"2026.10.28","category":"Robu's Selection / 家電","title":"アラジン ドライサーキュレーターの口コミと弱点｜首振りに必要な設置スペースは？","digestTitle":"アラジン ドライサーキュレーターの口コミと弱点｜首振りに必要な設置スペースは？","digestLead":"アラジン AFH-HC12Aの購入者2人の口コミと実機レビューを読み比べました。厚手の衣類の乾き方、音の条件、首振りに必要な空間とセンサーの限界から、どんな家に向くかを考えます。","excerpt":"アラジン AFH-HC12Aの購入者2人の口コミと実機レビューを読み比べました。厚手の衣類の乾き方、音の条件、首振りに必要な空間とセンサーの限界から、どんな家に向くかを考えます。","enTitle":"Aladdin Dry Circulator reviews and drawbacks: Will it fit under your laundry?","enExcerpt":"Two buyers and a hands-on review shed light on the Aladdin AFH-HC12A. Check drying results, noise settings, clearances and sensor limits before choosing.","image":"assets/images/articles/aladdin-dry-circulator-buying-guide/aladdin-official-hero.png","url":"/articles/aladdin-dry-circulator-buying-guide/","imageAlt":"グリーンとホワイトのアラジン ドライサーキュレーター"},
-      {"id":"rede-kettle-06l-buying-guide-2026-10-27","date":"2026-10-27","dateLabel":"2026.10.27","category":"Robu's Selection / 家電","title":"「機能が、美しさを生む。」Re・De Kettle 0.6Lが気になる理由","digestTitle":"機能から生まれた、美しいケトル","digestLead":"二重構造、注ぎやすいノズル、8段階温度設定を公式写真で紹介します。","excerpt":"新型Re・De Kettle 0.6Lを、機能から生まれた美しいデザイン、二重断熱構造、注ぎを操るノズル、8段階温度設定から読み解きます。約1万9800円の理由を購入者目線で整理しました。","enTitle":"Why the Re・De Kettle 0.6L Tempts Me: When Function Creates Beauty","enExcerpt":"I look at why the new Re・De Kettle 0.6L costs ¥19,800, focusing on its function-led design, double-wall insulation, precise-pour nozzle and eight temperature settings.","image":"assets/images/articles/rede-kettle-06l-buying-guide/rede-kettle-official-1.jpg","url":"/articles/rede-kettle-06l-buying-guide/","imageAlt":"Re・De Kettle 0.6Lの3色を並べた公式メインビジュアル"},
-      {"id":"kainan-sakuas-fig-parfait-tuna-mikan-2026-10-27","date":"2026-10-27","dateLabel":"2026.10.27","category":"ろぶーの気になる事 / 旅行 / 道の駅","title":"海南サクアス立ち寄り記｜いちじくグランパフェ、本マグロ、みかんを満喫","digestTitle":"海南サクアスで味わう、和歌山の旬","digestLead":"いちじくグランパフェ、本マグロ、味見して選べるみかんを本人撮影の写真で紹介します。","excerpt":"すさみ方面への旅の途中で海南サクアスへ。季節のいちじくグランパフェ、本マグロの解体・販売、味見して選べるみかん売り場を本人撮影の写真で紹介します。","enTitle":"A Stop at Kainan Sakuas: Fig Grand Parfait, Bluefin Tuna and Mikan","enExcerpt":"A photo-rich stop at Kainan Sakuas on the way to Susami, featuring a seasonal fig grand parfait, bluefin tuna preparation and sales, and a mikan tasting area.","image":"assets/images/articles/kainan-sakuas-fig-parfait-tuna-mikan/IMG_20261011_114418.jpg","url":"/articles/kainan-sakuas-fig-parfait-tuna-mikan/","imageAlt":"道の駅 海南サクアスの正面入口"},
-      {"id":"naniwa-yodogawa-fireworks-2026-exciting-seat-2026-10-25","date":"2026-10-25","dateLabel":"2026.10.25","category":"ろぶーの気になる事 / 旅行 / 花火大会","title":"なにわ淀川花火大会2026｜エキサイティングシートで体感した目の前の大迫力","digestTitle":"エキサイティングシートで体感した淀川の花火","digestLead":"協賛席6タイプ、会場図、本人撮影の写真と約2分の映像で紹介します。","excerpt":"第38回なにわ淀川花火大会をエキサイティングシートから観覧。料金、自由席、到着時間、弁当・お茶、目の前に迫る花火と音楽の一体感を、本人撮影の写真とともに紹介します。","enTitle":"Naniwa Yodogawa Fireworks 2026: The Up-Close Impact of the Exciting Seat Area","enExcerpt":"A first-hand report from the Exciting Seat area at the 38th Naniwa Yodogawa Fireworks Festival, covering prices, unreserved seating, arrival time, the included bento and tea, and the power of fireworks synchronized with music.","image":"assets/images/articles/naniwa-yodogawa-fireworks-2026-exciting-seat/IMG_20261017_191305.jpg","url":"/articles/naniwa-yodogawa-fireworks-2026-exciting-seat/","imageAlt":"エキサイティングシートの観客席越しに夜空へ広がるなにわ淀川花火大会の花火"},
-      {"id":"generative-ai-team-responsibilities-2026-2026-10-25","date":"2026-10-25","dateLabel":"2026.10.25","category":"ろぶーの気になる事 / AI・テクノロジー","title":"生成AI導入でチームがぎくしゃくする理由—曖昧な役割を見直す5つのポイント","digestTitle":"AI導入で見える、チームの役割のずれ","digestLead":"負担の偏りと手戻りを減らす5つの確認点を整理します。","excerpt":"生成AIを導入すると、なぜチーム内の負担や認識のずれが表面化するのか。最新調査とAI事業者ガイドラインをもとに、役割分担と確認体制を整える方法を解説します。","enTitle":"Why Generative AI Can Create Team Friction—and Five Ways to Clarify Responsibilities","enExcerpt":"Why can generative AI adoption expose hidden workload and disagreements inside a team? This article uses recent research and Japan's AI Guidelines for Business to explain how to define roles and review processes.","image":"assets/images/articles/generative-ai-team-responsibilities-2026/ai-team-misalignment.png","url":"/articles/generative-ai-team-responsibilities-2026/","imageAlt":"生成AIの導入でチーム内の認識のずれが見えてくるAI生成イメージ"},
-      {"id":"nikkei-kai-pr-media-analysis-agent-2026-10-25","date":"2026-10-25","dateLabel":"2026.10.25","category":"Robu's Selection / AI・業務支援","title":"NIKKEI KAIの広報・報道分析Agentとは？特徴と導入前の注意点","digestTitle":"NIKKEI KAIの報道分析Agentを確認","digestLead":"機能、向く企業、導入前の確認点を公式情報から整理します。","excerpt":"日本経済新聞社の法人向け生成AIサービスNIKKEI KAIに追加された広報・報道分析Agentについて、公式情報をもとに、主な機能、向く企業・組織、導入前の注意点を整理します。","enTitle":"What Is NIKKEI KAI's PR & Media Analysis Agent? Features and Checks Before Use","enExcerpt":"A source-based look at the PR & Media Analysis Agent added to Nikkei's enterprise AI service NIKKEI KAI, including its main features, suitable organizations, and points to check before introducing the service.","image":"assets/images/articles/nikkei-kai-pr-media-analysis-agent/nikkei-kai-pr-analysis-hero.png","url":"/articles/nikkei-kai-pr-media-analysis-agent/","imageAlt":"広報担当者が報道件数やテーマ別の傾向を分析するAI生成イメージ"},
-      {"id": "homepod-mini-2-buying-guide-2026-10-19", "date": "2026-10-19", "dateLabel": "2026.10.19", "category": "ろぶーの気になる事 / オーディオ", "title": "HomePod mini 2は買い？2万4800円・S10・4台サラウンドを7項目で確認", "digestTitle": "HomePod mini 2、24,800円の価値は？", "digestLead": "S10、音響、4台サラウンド、Mac連携を7項目で確認します。", "excerpt": "HomePod mini 2をApple公式情報で検証。24,800円、S10、音響構成、4台サラウンド条件、Mac・iPhone連携、スマートホーム機能を購入前に整理します。", "enTitle": "Should You Buy HomePod mini 2? Seven Checks Before Spending ¥24,800", "enExcerpt": "A seven-point buying guide to HomePod mini 2, covering its ¥24,800 price, S10 chip, audio design, four-speaker surround requirements, Mac and iPhone compatibility, and smart-home features.", "image": "assets/images/articles/homepod-mini-2-buying-guide/homepod-mini-2-editorial-hero-v2.png", "url": "/articles/homepod-mini-2-buying-guide/", "imageAlt": "公式形状を参考に球体に近い外観へ整えたHomePod mini 2のAI生成編集画像"},
-      {"id": "rog-xbox-ally-x20-seven-checks-2026-10-16", "date": "2026-10-16", "dateLabel": "2026.10.16", "category": "ろぶーの気になる事 / ガジェット", "title": "ROG XBOX Ally X20は買い？25万8800円・7.4型OLEDを7項目で確認", "digestTitle": "ROG XBOX Ally X20、25万8,800円の価値は？", "digestLead": "OLED、重さ、電池、Windows運用を7項目で確認します。", "excerpt": "ROG XBOX Ally X20を25万8800円、7.4型OLED、Ryzen AI Z2 Extreme、操作系、80Wh、756g、Windows運用の7項目で公式情報から確認します。", "enTitle": "Should You Buy the ROG XBOX Ally X20? Seven Checks Before Spending ¥258,800", "enExcerpt": "A seven-point buying guide to the ROG XBOX Ally X20, covering its ¥258,800 price, 7.4-inch OLED display, Ryzen AI Z2 Extreme, controls, 80Wh battery, 756g weight and Windows experience.", "image": "assets/images/articles/rog-xbox-ally-x20-seven-checks/rog-xbox-ally-x20-editorial-hero-v2.png", "url": "/articles/rog-xbox-ally-x20-seven-checks/", "imageAlt": "ROG XBOX Ally X20の半透明ブラック筐体、ゴールド装飾、緑のXboxボタンを参考にしたAI生成編集画像"},
-      {"id": "sarashina-service-six-models-beta-2026-10-16", "date": "2026-10-16", "dateLabel": "2026.10.16", "category": "ろぶーの気になる事 / AI・テクノロジー", "title": "国産AI『Sarashina』を無料で試せる。6モデル公開で何が変わる？", "digestTitle": "無料の国産AI、6モデルをどう使い分ける？", "digestLead": "生成、検索、順位付け、安全確認、翻訳の役割を具体例で整理します。", "excerpt": "SB Intuitionsの国産生成AI『Sarashinaサービス』無償ベータを、6モデルの役割、APIとチャット、利用データ、レート制限、試す順番から公式情報で整理します。", "enTitle": "Japan's Sarashina AI Is Free to Try: What Six Public Models Change", "enExcerpt": "A primary-source guide to SB Intuitions' free Sarashina Service beta: six Japanese AI models, chat and API access, data-use notice, rate limits, and a practical test plan.", "image": "assets/images/articles/sarashina-service-six-models-beta/sarashina-service-six-models-hero-v1.png", "url": "/articles/sarashina-service-six-models-beta/", "imageAlt": "6つのAI機能を一緒に確認するAI生成編集イメージ"},
-      {"id": "dyson-camerajet-seven-checks-2026-10-14", "date": "2026-10-14", "dateLabel": "2026.10.14", "category": "Robu’s Selection / 生活家電", "title": "Dyson CameraJetは買い？7万9800円のカメラ付き電動歯ブラシを7項目で確認", "digestTitle": "7万9800円のCameraJet、買う前に見る7項目", "digestLead": "カメラ、ジェット、手入れ、アプリ、試験条件まで公式情報で確認します。", "excerpt": "Dyson CameraJetの79,800円、10万画素カメラ、ジェット、3モード、MyDysonアプリ、最大10日バッテリー、試験条件を公式情報で確認します。", "enTitle": "Should You Buy the Dyson CameraJet? Seven Checks for the ¥79,800 Camera Toothbrush", "enExcerpt": "Seven primary-source checks on the Dyson CameraJet's ¥79,800 price, 100k-pixel camera, liquid jet, modes, MyDyson app, battery, privacy, and test conditions.", "image": "assets/images/articles/dyson-camerajet-seven-checks/dyson-camerajet-editorial-hero-v1.png", "url": "/articles/dyson-camerajet-seven-checks/", "imageAlt": "カメラとジェットを備えた電動歯ブラシのAI生成編集イメージ"},
-      {"id": "gemini-agent-enterprise-work-2026-10-11", "date": "2026-10-11", "dateLabel": "2026.10.11", "category": "ろぶーの気になる事 / AI・テクノロジー", "title": "Gemini agentって何？ 調べものから資料作りまで、AIに任せる仕事の話", "excerpt": "企業向けGemini agentで何が便利になる？ 資料作りを例に、作業手順の共有、AIの分担、権限と費用の管理を公式情報から整理。普段のGeminiとの違いや、導入前に確認したい点も紹介します。", "enTitle": "What Is Gemini Agent? From Research to Presentations, Explained Simply", "enExcerpt": "A plain-language look at Google Cloud’s enterprise Gemini agent: research, presentations, reusable skills, agent coordination and controls, with practical questions to ask before adopting it.", "image": "assets/images/articles/gemini-agent-enterprise-work/gemini-agent-workflow-hero-v1.png", "url": "/articles/gemini-agent-enterprise-work/", "imageAlt": "資料作りの流れを表したAI生成イメージ。GoogleやGeminiの実画面ではありません。"},
-      {"id": "owl-mw08-review-2026-10-11", "date": "2026-10-11", "dateLabel": "2026.10.11", "category": "Robu’s Selection", "title": "OWL-MW08は買い？ Apple WatchとUSB-C機器を1本で充電するケーブルを7項目で確認", "excerpt": "オウルテックOWL-MW08を公式情報で検証。3,180円、USB PD最大60W、Apple Watch 2.5W、2m、480Mbps、5万回屈曲試験、充電器別売と高速充電の注意点を7項目で整理します。", "enTitle": "Should You Buy the OWL-MW08? Seven Checks for the Apple Watch and USB-C 2-in-1 Cable", "enExcerpt": "A primary-source buying guide to Owltech's OWL-MW08: ¥3,180 price, up to 60W USB PD, 2.5W Apple Watch charging, two-meter length, 480Mbps data, bend testing, separate power adapter and fast-charge caveats.", "image": "assets/images/articles/owl-mw08-review/owl-mw08-black-official.jpg", "url": "/articles/owl-mw08-review/", "imageAlt": "OWL-MW08 ブラックの公式製品画像（出典：オウルテック）"},
-      {"id":"anker-powerport-iii-65w-pod-review-2026-10-10","date":"2026-10-10","dateLabel":"2026.10.10","category":"ろぶーの気になる事 / ガジェット / 使用記","title":"手元のAnker PowerPort III 3-Port 65W Podを紹介","digestTitle":"大小のバッテリーを充電する、僕に欠かせない一台","digestLead":"USB-C二つとUSB-A一つ。今の僕には65Wで十分な理由を紹介。","excerpt":"Anker PowerPort III 3-Port 65W Podを使った感想。25,000mAhと小型バッテリーの充電、USB-C二つとUSB-A一つの便利さ、今の自分には65Wで十分な理由を写真と動画で紹介します。","enTitle":"A closer look at my Anker PowerPort III 3-Port 65W Pod","enExcerpt":"How I use the Anker PowerPort III 3-Port 65W Pod to recharge my large and small power banks, and why two USB-C ports, one USB-A port and 65W suit my needs.","image":"assets/images/articles/anker-powerport-iii-65w-pod-review/IMG_20261010_152137.jpg","imageAlt":"実際に使っているAnker PowerPort III 3-Port 65W Pod","url":"/articles/anker-powerport-iii-65w-pod-review/"},
-      {"id":"anker-right-angle-usb-c-cable-review-2026-10-10","date":"2026-10-10","dateLabel":"2026.10.10","category":"ろぶーの気になる事 / ガジェット / 使用記","title":"離れた電源から手元まで届く Anker L字USB-Cケーブル使用記","digestTitle":"長さとL字で、手元の充電を使いやすく","digestLead":"約1.8mの取り回しとL字端子の使い心地を実物写真で紹介。","excerpt":"AnkerのL字USB-Cケーブルを実際に使った感想。約1.8mの長さ、スマホで邪魔になりにくい端子、ノートPCでの充電、2本セットの手頃さを実物写真で紹介します。","enTitle":"Anker right-angle USB-C cable review for reaching a distant power source","enExcerpt":"My hands-on review of Anker’s 1.8m right-angle USB-C cable two-pack: reaching a distant power bank, a less intrusive phone connector and laptop charging, with original photos.","image":"assets/images/articles/anker-right-angle-usb-c-cable-review/IMG_20261010_153413.jpg","imageAlt":"実際に使っているAnkerのL字USB-Cケーブル2本","url":"/articles/anker-right-angle-usb-c-cable-review/"},
-      {"id":"anker-nano-power-bank-review-2026-10-10","date":"2026-10-10","dateLabel":"2026.10.10","category":"ろぶーの気になる事 / ガジェット / 使用記","title":"普段のバッグに小さな予備を。Anker Nano Power Bank使用記","digestTitle":"通勤バッグに入れておく、小さなAnker","digestLead":"満充電より、うっかり充電し忘れた日の備えに。","excerpt":"通勤の充電し忘れに備える小さな予備。Anker Nano Power Bank（A1653）の携帯性、USB-C端子、満充電には戻せない実感を実物写真と動画で紹介します。","enTitle":"A small backup for my everyday bag: Anker Nano Power Bank review","enExcerpt":"My hands-on review of the Anker Nano Power Bank A1653: a compact 5,000mAh backup for commuting, with a foldable USB-C connector, original photos and video.","image":"assets/images/articles/anker-nano-power-bank-review/IMG_20260924_171226.jpg","imageAlt":"実際に使っている小型Anker Nano Power Bank","url":"/articles/anker-nano-power-bank-review/"},
-      {"id":"hong-kong-yum-cha-sakuragawa-lunch-2026-10-10","date":"2026-10-10","dateLabel":"2026.10.10","category":"ろぶーの気になる事 / グルメ・外食","title":"難波・桜川で本格飲茶ランチ｜香港飲茶 桜川の2種類の定食を食べ比べ","digestTitle":"桜川で楽しむ、2種類の飲茶ランチ","digestLead":"点心、お粥、焼きそばと単品のマンゴープリンを実食。","excerpt":"大阪・難波と桜川の間にある香港飲茶 桜川で、香港飲茶定食と桜川定食を実食。点心三種、お粥、香港焼きそば、チャーシュー饅頭、大根餅、単品のマンゴープリンを写真と動画で紹介します。","enTitle":"Hong Kong Dim Sum Lunch in Sakuragawa, Osaka: Comparing Two Set Meals","enExcerpt":"A first-hand review of two lunch sets at Hong Kong Yum Cha Sakuragawa near JR Namba, including steamed dim sum, congee, Hong Kong fried noodles, pork buns, turnip cake and an à la carte mango dessert.","image":"assets/images/articles/hong-kong-yum-cha-sakuragawa-lunch/IMG_20260809_140755.jpg","url":"/articles/hong-kong-yum-cha-sakuragawa-lunch/","imageAlt":"香港飲茶 桜川の点心と大根餅"},
-      {"id":"jinshari-bonsai-ai-cultural-knowledge-2026-10-07","date":"2026-10-07","dateLabel":"2026.10.07","category":"ろぶーの気になる事 / AI・文化","title":"AIは盆栽の「美」を説明できる？JinShariが挑む暗黙知の言語化","digestTitle":"AIは盆栽の美を言葉にできる？","digestLead":"JinShariの記録アプリと文化研究を、現在使える機能と今後のAI計画に分けて確認します。","excerpt":"盆栽管理アプリJinShariと、盆栽美学を約300冊の専門誌などから言語化する研究計画を紹介。現在使える記録機能と開発中・今後予定のAI機能を分けて確認します。","enTitle":"Can AI Explain the Beauty of Bonsai? Inside JinShari's Attempt to Turn Tacit Knowledge into Words","enExcerpt":"JinShari combines a bonsai record-keeping app with research on how bonsai aesthetics have been described. We separate available features from planned AI functions.","image":"assets/images/articles/jinshari-bonsai-ai-cultural-knowledge/jinshari-bonsai-ai-hero-v1.png","url":"/articles/jinshari-bonsai-ai-cultural-knowledge/","imageAlt":"盆栽と専門誌と分析画面を結ぶAI生成編集イメージ"},
-      {"id":"hp-dimension-google-beam-review-2026-10-06","date":"2026-10-06","dateLabel":"2026.10.06","category":"Robu's Selection / 法人向けテクノロジー","title":"HP Dimension with Google Beamは導入すべき？659万円からの3D会議を7項目で確認","digestTitle":"659万円からの3D会議、導入価値は？","digestLead":"1対1の3D会議、追加費用、回線条件まで公式情報で確認します。","excerpt":"日本出荷が始まったHP Dimension with Google Beamを公式情報で検証。659万8,900円からの価格、1対1の3D会議、追加費用、ネットワーク要件を整理します。","enTitle":"Should You Deploy HP Dimension with Google Beam? Seven Checks for a 3D Meeting System Starting at ¥6.6 Million","enExcerpt":"HP Dimension with Google Beam is now shipping in Japan. We examine its price, one-to-one 3D limit, extra costs, network needs, and best-fit use cases.","image":"assets/images/articles/hp-dimension-google-beam-review/google-beam-telepresence-hero-v1.png","url":"/articles/hp-dimension-google-beam-review/","imageAlt":"企業向け3D会議室で1対1の遠隔会話をする様子のAI生成編集イメージ"},
-      {"id":"plamo-3-prime-microsoft-foundry-2026-10-06","date":"2026-10-06","dateLabel":"2026.10.06","category":"ろぶーの気になる事 / AI・技術","title":"PLaMo 3.0 PrimeがMicrosoft Foundryに登場――国産LLM導入で変わること、変わらないこと","digestTitle":"国産LLMがMicrosoft Foundryへ","digestLead":"PLaMo 3.0 Primeの256kコンテキスト、推論モデル、料金と導入時の注意点を公式情報で確認します。","excerpt":"PFNの国産LLM「PLaMo 3.0 Prime」がMicrosoft Foundryで提供開始。256kコンテキスト、推論・非推論モデル、料金と導入時の確認点を一次情報で整理します。","enTitle":"PLaMo 3.0 Prime Comes to Microsoft Foundry: What Changes for Japanese Enterprise AI—and What Does Not","enExcerpt":"Preferred Networks has launched PLaMo 3.0 Prime on Microsoft Foundry. Here is what its 256k context, reasoning choices, launch pricing and enterprise route mean in practice.","image":"assets/images/articles/plamo-3-prime-microsoft-foundry/plamo-foundry-enterprise-hero-v1.png","url":"/articles/plamo-3-prime-microsoft-foundry/","imageAlt":"日本企業が国産LLMを評価するAI生成編集イメージ"},
-      {"id":"fairfield-by-marriott-kyoto-kyotamba-stay-2026-10-05","date":"2026-10-05","dateLabel":"2026.10.05","category":"ろぶーの気になる事 / 旅行・宿泊","title":"フェアフィールド京都京丹波宿泊記｜道の駅の食と温泉を楽しむ一泊","digestTitle":"道の駅の食と温泉で楽しむ、京丹波の一泊","digestLead":"実際に泊まり、黒豆うどん、栗おこわ、温泉、緑の景色まで体験しました。","excerpt":"フェアフィールド・バイ・マリオット京都京丹波の実宿泊記。スプリングスひよしの温泉、味夢の里の黒豆うどん、栗おこわなど、道の駅と地域の食を楽しんだ一泊を紹介します。","enTitle":"A Night at Fairfield by Marriott Kyoto Kyotamba: Local Food, Hot Springs and a Roadside-Station Breakfast","enExcerpt":"A firsthand stay at Fairfield by Marriott Kyoto Kyotamba, including Springs Hiyoshi, black soybean udon, local snacks and an outdoor roadside-station breakfast.","image":"assets/images/articles/fairfield-by-marriott-kyoto-kyotamba-stay/IMG_20260927_111945.jpg","url":"/articles/fairfield-by-marriott-kyoto-kyotamba-stay/","imageAlt":"フェアフィールド京都京丹波で楽しんだ京丹波の朝食"},
-      {"id":"elyza-rsi-research-ai-improves-ai-2026-10-04","date":"2026-10-04","dateLabel":"2026.10.04","category":"ろぶーの気になる事 / AI・技術","title":"AIがAIを作る時代は来た？ELYZA RSI Researchの3成果と限界","digestTitle":"AIがAIを作る時代は来た？","digestLead":"ELYZAの三つの成果と、まだ実現していない自己改善AIの境界を公式情報で確認します。","excerpt":"AIが次のAIを開発する時代は本当に始まったのか。ELYZA RSI Researchの国産LLM、評価基準、ハーネス改善という3成果と、未実現のRSI、安全性の課題を公式情報で検証します。","enTitle":"Has AI Started Building AI? Three ELYZA Results—and the Limits","enExcerpt":"Has AI really started developing the next AI? A source-checked look at three ELYZA RSI Research results, their limits and why recursive self-improvement has not yet been achieved.","image":"assets/images/articles/elyza-rsi-research-ai-improves-ai/elyza-rsi-human-oversight-hero-v1.png","url":"/articles/elyza-rsi-research-ai-improves-ai/","imageAlt":"人間がAIの開発と評価を監督するAI生成編集イメージ"},
-      {"id":"plarail-air-ana-passenger-plane-set-2026-10-04","date":"2026-10-04","dateLabel":"2026.10.04","category":"Robu's Selection / おもちゃ","title":"プラレールエアー ANA旅客機セットは買い？離着陸と旋回ギミックを解説","digestTitle":"プラレールエアー ANA旅客機セットは買い？離着陸と旋回ギミックを解説","digestLead":"プラレールエアー ANA旅客機セットの価格、車輪収納、カーブでの旋回、専用レール、アジア版との違いを公式情報で確認します。","excerpt":"プラレールエアー ANA旅客機セットの価格、車輪収納、カーブでの旋回、専用レール、アジア版との違いを公式情報で確認します。","enTitle":"Is the Plarail Air ANA Passenger Plane Set Worth ¥8,800? Takeoff and Banking Explained","enExcerpt":"An official-source guide to the Plarail Air ANA set: price, wheel retraction, banking motion, specialized track and the separate red Asian edition.","image":"assets/images/articles/plarail-air-ana-passenger-plane-set/plarail-air-banking-balanced-review-candidate-v4.png","url":"/articles/plarail-air-ana-passenger-plane-set/","imageAlt":"青い曲線レール上で約50度の自然なバンク旋回をする旅客機玩具のAI生成イメージ"},
-      {"id":"tsubame-hutte-tamba-sasayama-2026-10-03","date":"2026-10-03","dateLabel":"2026.10.03","category":"ろぶーの気になる事 / グルメ・兵庫 / 旅行","title":"丹波篠山のツバメヒュッテへ｜窓辺の緑と看板犬ミントくん","digestTitle":"ツバメヒュッテで、木と緑とミントくんに出会う","digestLead":"閉店前の短い時間に、ホットチャイとアフォガード、木の作品を楽しんだ訪問記です。","excerpt":"兵庫県丹波篠山市のギャラリー＆カフェを訪問。窓辺の景色、木の作品、看板犬ミントくんとの時間を写真で紹介します。","enTitle":"A Quiet Stop at Tsubame Hutte in Tamba-Sasayama","enExcerpt":"A firsthand visit for leafy views, woodcraft, hot chai, affogato and Mint the Labrador.","image":"articles/tsubame-hutte-tamba-sasayama/IMG_20260719_153218.jpg","url":"/articles/tsubame-hutte-tamba-sasayama/","imageAlt":"ツバメヒュッテの窓から見える里山の緑を撮影した写真"},
-      {"id":"kindle-2026-model-comparison-2026-10-03","date":"2026-10-03","dateLabel":"2026.10.03","category":"ろぶーの気になる事 / 読書・ガジェット","title":"新Kindleはどれを選ぶ？2万9980円からの4系列を用途別比較","digestTitle":"新Kindleはどれを選ぶ？2万9980円からの4系列を用途別比較","digestLead":"2026年の新Kindleを公式発表の価格、表示、防水、電池、出荷予定で比較。読書スタイル別に4系列の選び方を整理します。","excerpt":"2026年の新Kindleを公式発表の価格、表示、防水、電池、出荷予定で比較。読書スタイル別に4系列の選び方を整理します。","enTitle":"Which New Kindle Fits Your Reading? Four 2026 Model Families Compared","enExcerpt":"Compare Amazon’s 2026 Kindle families using official launch prices, displays, water resistance, battery estimates and shipping plans.","image":"assets/images/articles/kindle-2026-model-comparison/kindle-lineup-editorial-hero-v1.png","url":"/articles/kindle-2026-model-comparison/","imageAlt":"4台の電子書籍リーダーを並べたAI生成の比較イメージ。実製品の写真ではありません"},{"id":"sony-berlin-philharmonic-partnership-2026-2026-10-03","date":"2026-10-03","dateLabel":"2026.10.03","category":"ろぶーの気になる事 / 音楽・技術","title":"クラシック配信は「保存」から「再創造」へ？ソニー×ベルリン・フィル共創の4領域","digestTitle":"クラシック配信は「保存」から「再創造」へ？ソニー×ベルリン・フィル共創の4領域","digestLead":"ソニーとベルリン・フィル・メディア社の共創を公式発表で確認。収録、アーカイブ、空間体験、演奏者支援の4領域と未発表事項を整理します。","excerpt":"ソニーとベルリン・フィル・メディア社の共創を公式発表で確認。収録、アーカイブ、空間体験、演奏者支援の4領域と未発表事項を整理します。","enTitle":"Beyond Recording: Four Areas in Sony and the Berliner Philharmoniker’s Partnership","enExcerpt":"What Sony and Berliner Philharmoniker Media have announced across capture, archives, immersive access and musician support—and what remains unknown.","image":"assets/images/articles/sony-berlin-philharmonic-partnership-2026/concert-capture-hero-v1.png","url":"/articles/sony-berlin-philharmonic-partnership-2026/","imageAlt":"オーケストラの撮影と収音をイメージしたAI生成画像"},{"id":"ai-recommendation-link-safety-2026-09-30","date":"2026-09-30","dateLabel":"2026.09.30","category":"ろぶーの気になる事 / AI・安全","title":"AIのおすすめリンクは安全？偽サイトへ誘導されないための5つの確認","digestTitle":"AIのおすすめリンクは安全？偽サイトへ誘導されないための5つの確認","digestLead":"AIのおすすめリンクを開く前に、公式ドメイン、複数情報源、決済前の再確認など5つの安全確認を整理します。","excerpt":"AIのおすすめリンクを開く前に、公式ドメイン、複数情報源、決済前の再確認など5つの安全確認を整理します。","enTitle":"Are AI-Recommended Links Safe? Five Checks That Help You Avoid Scam Sites","enExcerpt":"Five practical checks for safer use of links recommended by AI search and chat tools.","image":"assets/images/articles/ai-recommendation-link-safety/ai-link-risk-hero.png","url":"/articles/ai-recommendation-link-safety/","imageAlt":"AIのおすすめリンクを開く前に安全性を確認するAI生成イメージ"},
-      {"id":"notta-memo-pro-buying-guide-2026-09-30","date":"2026-09-30","dateLabel":"2026.09.30","category":"Robu's Selection / AIボイスレコーダー","title":"Notta Memo Proは買い？2万9700円のAIボイスレコーダーを7項目で確認","digestTitle":"Notta Memo Proは買い？2万9700円のAIボイスレコーダーを7項目で確認","digestLead":"価格、発売日、自動同期、文字起こし枠、クラウド運用、録音同意を公式情報から確認します。","excerpt":"価格、発売日、自動同期、文字起こし枠、クラウド運用、録音同意を公式情報から確認します。","enTitle":"Should You Buy the Notta Memo Pro? Seven Checks Before Spending ¥29,700","enExcerpt":"A source-based guide to price, release timing, automatic sync, transcription allowance, cloud use and consent.","image":"assets/images/articles/notta-memo-pro-buying-guide/notta-memo-pro-official-reference-hero-v4.png","url":"/articles/notta-memo-pro-buying-guide/","imageAlt":"Notta Memo Proの公式製品画像を基にした編集用イメージ"},
-      {"id":"jnto-baki-smart-travel-tips-2026-09-30","date":"2026-09-30","dateLabel":"2026.09.30","category":"ろぶーの気になる事 / 旅行・訪日観光","title":"訪日旅行のマナーを漫画で伝えると届く？JNTO「刃牙」旅行Tipsを読み解く","digestTitle":"訪日旅行のマナーを漫画で伝えると届く？JNTO「刃牙」旅行Tipsを読み解く","digestLead":"JNTOと秋田書店の旅行Tipsを、観光庁調査と照らして企画の狙いと未確認の効果に分けて整理します。","excerpt":"JNTOと秋田書店の旅行Tipsを、観光庁調査と照らして企画の狙いと未確認の効果に分けて整理します。","enTitle":"Can Manga Make Travel Etiquette Easier to Notice? Reading JNTO's Baki Travel Tips","enExcerpt":"A source-based look at JNTO's Baki travel tips and the practical problems visitors report.","image":"assets/images/articles/jnto-baki-smart-travel-tips/japan-smart-travel-hero.png","url":"/articles/jnto-baki-smart-travel-tips/","imageAlt":"日本旅行のマナーを漫画風の構図で伝えるAI生成イメージ"},
-      {"id":"wakoh-signatures-watch-2026-09-30","date":"2026-09-30","dateLabel":"2026.09.30","category":"Robu's Selection / 腕時計","title":"国産ムーブメントと国内最終工程に注目――和工の新ブランド「SIGNATURE(S)」を選ぶ前の確認点","digestTitle":"国産ムーブメントと国内最終工程に注目――和工の新ブランド「SIGNATURE(S)」を選ぶ前の確認点","digestLead":"和工の新ブランドSIGNATURE(S)のダイバーズとクロノグラフを、仕様、価格、生産工程から確認します。","excerpt":"和工の新ブランドSIGNATURE(S)のダイバーズとクロノグラフを、仕様、価格、生産工程から確認します。","enTitle":"Before Choosing Wakoh's SIGNATURE(S): Japanese Movements and Domestic Final Assembly","enExcerpt":"A source-based guide to Wakoh's SIGNATURE(S) diver and chronograph watches, pricing and production split.","image":"assets/images/articles/wakoh-signatures-watch/signatures-diver-faithful-generated-v3.png","url":"/articles/wakoh-signatures-watch/","imageAlt":"SIGNATURE(S)のダイバーズを公式発表写真に基づいて再現したAI生成イメージ"},
-      {"id":"ricoh-gr-iv-30th-anniversary-2026-09-30","date":"2026-09-30","dateLabel":"2026.09.30","category":"Robu's Selection / カメラ","title":"RICOH GR IV 30周年記念モデルは何が特別？限定6,000台を選ぶ前の確認点","digestTitle":"RICOH GR IV 30周年記念モデルは何が特別？限定6,000台を選ぶ前の確認点","digestLead":"限定6,000台の30周年記念モデルについて、通常モデルとの違い、価格、抽選条件を公式情報で確認します。","excerpt":"限定6,000台の30周年記念モデルについて、通常モデルとの違い、価格、抽選条件を公式情報で確認します。","enTitle":"What Makes the RICOH GR IV 30th Anniversary Edition Special?","enExcerpt":"A source-based guide to the limited RICOH GR IV 30th Anniversary Edition, its differences, price and lottery sale.","image":"assets/images/articles/ricoh-gr-iv-30th-anniversary/gr-iv-30th-editorial-hero.png","url":"/articles/ricoh-gr-iv-30th-anniversary/","imageAlt":"RICOH GR IV 30周年記念モデルをイメージしたAI生成編集画像"},
-      {"id":"digital-ad-supply-chain-transparency-2026-09-30","date":"2026-09-30","dateLabel":"2026.09.30","category":"ろぶーの気になる事 / デジタル広告","title":"AI時代、ブログの広告は誰が売っている？METIセミナーから考える「見える取引」","digestTitle":"AI時代、ブログの広告は誰が売っている？METIセミナーから考える「見える取引」","digestLead":"METIとIAB Tech Labの情報から、広告販売経路、ads.txt、媒体収益の透明性を整理します。","excerpt":"METIとIAB Tech Labの情報から、広告販売経路、ads.txt、媒体収益の透明性を整理します。","enTitle":"Who Sells a Blog's Advertising in the AI Era? Making the Supply Chain Visible","enExcerpt":"A source-based guide to digital-ad supply chains, ads.txt and publisher revenue transparency.","image":"assets/images/articles/digital-ad-supply-chain-transparency/ad-supply-chain-hero.png","url":"/articles/digital-ad-supply-chain-transparency/","imageAlt":"デジタル広告の取引経路を可視化したAI生成イメージ"},
-      {"id":"oceanus-ocw-p3000-2026-09-26","date":"2026-09-26","dateLabel":"2026.09.26","category":"Robu’s Selection / 腕時計","title":"カシオ OCEANUS OCW-P3000｜世界の時刻を一望する新作カシャロ","digestTitle":"世界の時刻を一望するOCEANUS OCW-P3000","digestLead":"タイムゾーンナビゲーターを搭載した新作カシャロを公式情報で確認します。","excerpt":"カシオの新作OCEANUS OCW-P3000の機能、素材、サイズ、価格、発売日を公式情報に基づいて解説します。","enTitle":"Casio OCEANUS OCW-P3000: A World-Time CACHALOT Built for Global Travel","enExcerpt":"A clear guide to the Casio OCEANUS OCW-P3000, including functions, materials, dimensions, Japan pricing and release timing.","image":"assets/images/articles/oceanus-ocw-p3000/hero-v3.png","url":"/articles/oceanus-ocw-p3000/","imageAlt":"深い青の文字板と24時間ベゼルを備えたOCEANUS OCW-P3000のAI生成イメージ"},
-      {"id":"anker-power-bank-25000mah-review-2026-09-26","date":"2026-09-26","dateLabel":"2026.09.26","category":"ろぶーの気になる事 / ガジェット / 使用記","title":"7台目のAnkerで、いちばん気に入ったかも。25000mAhモバイルバッテリー使用記","digestTitle":"ケーブル2本内蔵、25000mAhのAnkerを実際に使ってみた","digestLead":"残量表示、スマホの充電回数、約595gの重さ、機内持ち込みの注意を写真と動画で紹介します。","excerpt":"Anker Power Bank（25000mAh, Built-In & 巻取り式USB-Cケーブル）を実際に使って分かった便利さと注意点。","enTitle":"My Seventh Anker Power Bank May Be My Favorite Yet","enExcerpt":"A hands-on review of Anker's 25,000mAh power bank with two built-in USB-C cables.","image":"articles/anker-power-bank-25000mah-review/IMG_20260926_072143.jpg","url":"/articles/anker-power-bank-25000mah-review/","imageAlt":"残量66％を表示したAnker Power Bankの実物写真"},
-      {"id":"generative-ai-wellbeing-purpose-sompo-2026-09-25","date":"2026-09-25","dateLabel":"2026.09.25","category":"ろぶーの気になる事 / AI / 暮らし","title":"生成AIは生きがいを支えるか？SOMPO幸福度研究会の問いを読む","digestTitle":"生成AIは生きがいを支えられる？","digestLead":"SOMPOの公式報告から、人とのつながり、期待と注意点を整理します。","excerpt":"生成AIは人の生きがいや幸福度を高めるのか。SOMPO幸福度研究会の公式報告から、期待とリスク、今後見るべき論点を整理します。","enTitle":"Can Generative AI Support a Sense of Purpose?","enExcerpt":"A primary-source look at purpose, human connection and the questions SOMPO's research still needs to answer.","image":"assets/images/articles/generative-ai-wellbeing-purpose-sompo/ai-wellbeing-reflection-concept-v1.png","url":"/articles/generative-ai-wellbeing-purpose-sompo/","imageAlt":"生成AIと生きがいを考えるAI生成イメージ"},
-      {"id":"soundcore-space-one-pro-review-2026-09-24","date":"2026-12-26","dateLabel":"2026.12.26","category":"ろぶーの気になる事 / ガジェット / オーディオ / 使用記","title":"イヤホンをなくしてきた私が、Soundcore Space One Proを気に入っている理由","digestTitle":"音楽を聴かないときも、Space One Pro","digestLead":"Anker公式で12月26日に税込16,990円。私が電車や休憩室で使ってきた感想です。","excerpt":"電車や休憩室で使う私の実感と、後継機との違い。Anker公式のウィンターセールは12月26日確認で税込16,990円、12月31日17時59分までの予定です。","enTitle":"Why I Like My Soundcore Space One Pro After Losing Earbuds","enExcerpt":"My daily experience and how the two models compare. Anker Japan listed the Space One Pro at ¥16,990 on December 26. The sale ends December 31 at 5:59 p.m. JST.","image":"assets/images/articles/soundcore-space-one-pro-review/IMG_20260924_164419.jpg","url":"/articles/soundcore-space-one-pro-review/","imageAlt":"筆者が使っている黒いSoundcore Space One Pro"},
-      {"enExcerpt":"A plain-language guide to AI scoring criteria, repeatability and fairness.","id":"segt-ai-evaluation-pct-explainer-2026-09-23","enTitle":"Can You Trust an AI Score? A Simple Guide to SEGT","url":"/articles/segt-ai-evaluation-pct-explainer/","date":"2026-09-23","digestLead":"作文の採点を例に、AI評価の基準と公平さを考えます。","digestTitle":"AIの点数をそのまま信じていい？","dateLabel":"2026.09.23","title":"AIの採点、その点数を信じていい？「SEGT」をやさしく解説","excerpt":"同じ作文なのに点数が違うのはなぜ？AI採点を整理する技術SEGTを、身近な例で説明。点数がそろうことと公平さの違いも紹介します。","category":"ろぶーの気になる事 / AI","imageAlt":"AIによる採点を人が確認するAI生成イメージ","image":"assets/images/articles/segt-ai-evaluation-pct-explainer/segt-human-evaluation-workflow-v1.png"},
-      {"url":"/articles/crazy-taxi-world-tour-seven-things/","enTitle":"Should You Buy Crazy Taxi: World Tour? Seven Confirmed Details Before Release","image":"assets/images/articles/crazy-taxi-world-tour-seven-things/crazy-taxi-tokyo-concept-v1.png","dateLabel":"2026.09.23","digestTitle":"クレイジータクシー新作、発売前に分かったこと","id":"crazy-taxi-world-tour-seven-things-2026-09-23","excerpt":"2027年発売予定『クレイジータクシー：ワールドツアー』の対応機種、5都市、物語、最大6人マルチ、未定の価格や仕様をセガ公式情報で整理します。","imageAlt":"黄色いタクシーが街を走る非公式AI生成イメージ","date":"2026-09-23","title":"『クレイジータクシー：ワールドツアー』は買い？発売前にわかった7つのこと","category":"Robu's Selection / ゲーム","enExcerpt":"Officially announced features and what remains unconfirmed before the planned 2027 release.","digestLead":"2027年発売予定。対応機種や遊び方を公式情報で整理します。"},
-      {"id":"moxy-umeda-2026-09-23","date":"2026-09-23","dateLabel":"2026.09.23","category":"ろぶーの気になる事 / 旅行 / グルメ","title":"モクシー大阪新梅田に泊まってみた｜朝食とモクシーらしい部屋の楽しさ","digestTitle":"モクシー大阪新梅田で楽しむ朝食と宿泊体験","digestLead":"種類豊富な朝食と、今回利用したプラチナ会員特典。客室は京都二条の参考写真と区別して紹介します。","excerpt":"ろぶーのモクシー大阪新梅田の宿泊体験。種類豊富な朝食や周辺の便利さを紹介。客室は京都二条の参考写真と区別して掲載。","enTitle":"A stay and breakfast at Moxy Osaka Umeda","enExcerpt":"A firsthand breakfast and stay report, with clearly labeled room reference photos from Moxy Kyoto Nijo.","image":"articles/moxy-umeda/breakfast.jpg","url":"/articles/moxy-umeda/","imageAlt":"モクシー大阪新梅田でいただいた朝食"},
-      {"id":"shizushi-drive-2026-09-23","date":"2026-09-23","dateLabel":"2026.09.23","category":"ろぶーの気になる事 / 旅行 / グルメ","title":"質志鐘乳洞へドライブ｜洞窟探検と古民家きたむらの卵かけご飯","digestTitle":"質志鐘乳洞と、猫のお茶碗で卵かけご飯","digestLead":"ひんやり洞窟探検のあとは、古民家きたむらでランチ。京丹波ドライブの記録です。","excerpt":"京都・京丹波の質志鐘乳洞で夏の洞窟探検。帰りは古民家きたむらで卵かけご飯と猫のお茶碗を楽しんだドライブの記録。冬季休園情報も紹介。","enTitle":"Shizushi Cave and an egg-on-rice lunch in Kyotamba","enExcerpt":"A summer drive to Shizushi Cave and Kominka Kitamura, with firsthand photos and seasonal opening information.","image":"articles/shizushi-drive/cave-wide.jpg","japaneseOnly":true,"url":"/articles/shizushi-drive/","imageAlt":"質志鐘乳洞の岩肌と洞内の階段"},
-      {"id":"izutsu-yatsuhashi-shinkouetsu-2026-09-23","date":"2026-09-23","dateLabel":"2026.09.23","category":"ろぶーの気になる事 / グルメ / 京都","title":"井筒八ッ橋本舗 新光悦店へドライブ｜ランチと抹茶、お土産選びを楽しんできた","digestTitle":"新光悦店でランチと抹茶、お土産選び","digestLead":"京都・南丹へドライブ。カレー、抹茶セット、季節の夕子を写真で紹介します。","excerpt":"京都府南丹市の井筒八ッ橋本舗 新光悦店へ。カレーとハヤシライス、抹茶セット、夕子や鴨サブレのお土産選びを、ろぶーの写真とともに紹介します。","enTitle":"A drive to Izutsu Yatsuhashi Shinkouetsu: lunch, matcha and souvenirs","enExcerpt":"A firsthand photo report from Nantan, Kyoto, with curry, matcha and seasonal Yuko sweets.","image":"articles/izutsu-yatsuhashi-shinkouetsu/matcha.jpg","japaneseOnly":true,"url":"/articles/izutsu-yatsuhashi-shinkouetsu/","imageAlt":"井筒八ッ橋本舗 新光悦店でいただいた抹茶セット"},
-      {"id":"suito-kurawanka-fireworks-2026-report-2026-09-22","date":"2026-09-22","dateLabel":"2026.09.22","category":"ろぶーの気になる事 / 旅行 / 花火大会","title":"水都くらわんか花火大会2026——4,877発とドローンショー","digestTitle":"4,877発とドローンショーを高槻会場で","digestLead":"大空大合唱からフィナーレまで、現地撮影の写真と動画で振り返ります。","excerpt":"第5回 水都くらわんか花火大会を高槻会場で見た現地レポート。4,877発の花火、約1,300機のドローン、大空大合唱を紹介します。","enTitle":"Suito Kurawanka Fireworks 2026: 4,877 fireworks and a drone show","enExcerpt":"A photo and video report from the Takatsuki venue, including the audience singalong and finale.","image":"articles/suito-kurawanka-fireworks-2026-report/suito-kurawanka-drone-show-2026.jpg","japaneseOnly":true,"url":"/articles/suito-kurawanka-fireworks-2026-report/","imageAlt":"水都くらわんか花火大会で夜空に描かれたドローンショー"},
-      {"id":"cesa2026-generative-ai-2026-09-21","date":"2026-09-21","dateLabel":"2026.09.21","category":"ろぶーの気になる事 / AI / ゲーム産業","title":"ゲーム開発者の85.8%が生成AIを業務活用——CESA公式調査が映す「人の監修」という前提","digestTitle":"ゲーム開発者の85.8%が生成AIを業務活用","digestLead":"CESA公式調査から、人による確認・修正・監修という運用実態を読み解きます。","excerpt":"CESAの2026年公式調査で、ゲーム開発者の生成AI業務活用が85.8%と判明。数字の意味と運用実態を整理します。","enTitle":"85.8% of game developers use generative AI at work","enExcerpt":"A look at CESA's 2026 survey and the industry's emphasis on human review and supervision.","image":"assets/images/articles/cesa2026-generative-ai/cesa-ai-human-review-1.png","url":"/articles/cesa2026-generative-ai/","imageAlt":"ゲーム制作チームがAI生成素材を人の目で確認するAI生成イメージ"},
-      {"id":"arrows-alpha2-2026-09-21","date":"2026-09-21","dateLabel":"2026.09.21","category":"Robu's Selection / ガジェット / スマートフォン","title":"arrows Alpha2は「頑丈さ」だけじゃない。独自AI・自律神経測定・2日間使えるバッテリーを解説","digestTitle":"arrows Alpha2の耐久性・AI・電池持ちを確認","digestLead":"4色展開、独自AI、自律神経測定、5,370mAhバッテリーを公式情報から整理します。","excerpt":"arrows Alpha2の耐久性、独自AI、自律神経測定、2日間使えるバッテリー、カメラ、販売形態を公式情報から解説します。","enTitle":"arrows Alpha2: Durability, AI, wellness tracking and two-day battery","enExcerpt":"An official-source guide to FCNT's arrows Alpha2 smartphone, covering durability, AI, wellness tracking and battery life.","image":"assets/images/articles/arrows-alpha2-durability-ai-healthcare/arrows-alpha2-hero-ai.png","japaneseOnly":true,"url":"/articles/arrows-alpha2-durability-ai-healthcare/","imageAlt":"arrows Alpha2をイメージしたAI生成画像"},
-      {"id":"seiko-epson-yn88-yn71-mechanical-watch-guide-2026-09-19","date":"2026-09-19","dateLabel":"2026.09.19","category":"Robu's Selection / 時計","title":"2万円台から楽しめる機械式腕時計——セイコーエプソン製ムーブメント搭載モデルを選ぶポイント","digestTitle":"YN88・YN71搭載の機械式腕時計を比較","digestLead":"価格、ケース径、防水性能、デザインから2本の違いを整理します。","excerpt":"確認時2万9700円の鉄拳8 麗奈モデルと、国内紹介価格8万5800円のGoldsun. アクアライン ヘリテージを公式情報から比較します。","enTitle":"Mechanical watches using Seiko Epson YN88 and YN71 movements","enExcerpt":"A comparison of two mechanical watches by price, case size, water resistance and design.","image":"assets/images/articles/seiko-epson-yn88-yn71-mechanical-watch-guide/angel-clover-reina-ai-v2.png","japaneseOnly":true,"url":"/articles/seiko-epson-yn88-yn71-mechanical-watch-guide/","imageAlt":"鉄拳8 麗奈モデルの配色と構成を参考にしたロゴなしAI生成イメージ"},
-      {"id":"mitz-wakebukuuro-16-2026-09-17","date":"2026-09-17","dateLabel":"2026.09.17","category":"Robu's Selection / 旅行用品・バッグ","title":"濡れ物と着替えを1袋で分ける。DOD「ミッツ・ワケブクーロ(16)」は旅先のお風呂バッグに使える？","digestTitle":"着替えと濡れ物を1袋で3つに仕分け","digestLead":"16L・約140gの3気室バッグを、旅とお風呂目線で確認します。","excerpt":"DODの3気室バッグ『ミッツ・ワケブクーロ(16)』を公式情報から確認。容量、重さ、洗濯方法、購入前の注意点を整理します。","enTitle":"Can DOD's Mitz Wakebukuuro 16 simplify bath and travel packing?","enExcerpt":"An official-source guide to its three compartments, 16-liter capacity, 140-gram weight and buying considerations.","image":"assets/images/articles/mitz-wakebukuuro-16/mitz-wakebukuuro-hero-ai-v1.png","japaneseOnly":true,"url":"/articles/mitz-wakebukuuro-16/","imageAlt":"3つの収納室に着替え、濡れ物、小物を分ける軽量トラベルバッグのAI生成コンセプト画像"},
-      {"id":"hal-3-evolution-2026-09-17","date":"2026-09-17","dateLabel":"2026.09.17","category":"AI・テクノロジー / ロボット","title":"25年前のHAL-3と今のHALは何が違う？未来技術遺産からたどるロボットスーツの進化","digestTitle":"HAL-3から現在のHALへ。25年の進化を確認","digestLead":"研究機から医療・自立・作業支援へ。変わったことと受け継がれた考え方を公式情報で整理します。","excerpt":"未来技術遺産に登録された2001年のHAL-3と、2026年の医療・自立・作業支援用HALの違いを公式情報から整理します。","enTitle":"How HAL evolved from the 2001 HAL-3 research model","enExcerpt":"An official-source guide to 25 years of progress from HAL-3 to today's medical, independence and work-support systems.","image":"assets/images/articles/hal-3-evolution-2026/hal-3-evolution-hero.png","japaneseOnly":true,"url":"/articles/hal-3-evolution-2026/","imageAlt":"研究用の装着型ロボットから現代の支援機器への進化を表現したAI生成イメージ"},
-      {"id":"instax-pal-2-features-2026-09-15","date":"2026-09-15","dateLabel":"2026.09.15","category":"Robu's Selection / カメラ・撮影機材","title":"instax Pal 2はどんなカメラ？特徴・注意点・向いている人を整理","digestTitle":"新型instax Pal 2の特徴を公式情報から確認","digestLead":"光学ファインダー、天面モニター、印刷方法、発売予定日を仕様表で整理します。","excerpt":"2026年10月9日に日本発売予定のinstax Pal 2を公式情報から解説。本体では印刷できない点や主な仕様を確認します。","enTitle":"What Is the instax Pal 2? Features, Limitations, and Who It Suits","enExcerpt":"A guide to the new palm-sized camera, scheduled for release in Japan on October 9, 2026.","image":"articles/instax-pal-2-features/instax-pal-2-top-angle-concept.png","japaneseOnly":true,"url":"/articles/instax-pal-2-features/","imageAlt":"instax Pal 2の光学ファインダーと天面モニターが見える斜め上からのAI生成イメージ"},
-      {"id":"generative-ai-search-2026-09-15","date":"2026-09-15","dateLabel":"2026.09.15","category":"AI / テクノロジー","title":"検索の半分以上がAIへ？生成AIと上手に情報を探す3つのコツ","digestTitle":"検索の半分以上がAIへ？","digestLead":"日付・一次情報・複数ソース。AI検索を安全に使う3つの確認を整理します。","excerpt":"生成AIの検索利用率が52.3%に達した最新調査をもとに、AI検索の広がりと安全な確かめ方を解説します。","enTitle":"More Than Half Now Use AI for Search: Three Ways to Check What You Find","enExcerpt":"A practical guide to checking dates, primary sources, and multiple sources when using AI search.","image":"articles/generative-ai-search-2026/ai-search-shift-hero.png","japaneseOnly":true,"url":"/articles/generative-ai-search-2026/","imageAlt":"従来の検索画面と生成AIの回答を見比べながら情報を確認するAI生成イメージ"},
-      {"id":"azusa-ice-coffee-2026-09-14","date":"2026-09-14","dateLabel":"2026.09.14","category":"グルメ / カフェ","title":"上高地あずさ珈琲 阪急三番街店の「氷珈琲」を実食｜巨大な氷の器と信州ミルクで味変","digestTitle":"氷の器で楽しむ、上高地あずさ珈琲の「氷珈琲」","digestLead":"まずはブラック、最後は信州ミルクで珈琲牛乳へ。夏季限定メニューを写真で振り返ります。","excerpt":"上高地あずさ珈琲 阪急三番街店で2026年夏季限定の氷珈琲を実食。巨大な氷の器と信州ミルクによる味の変化を写真で紹介します。","enTitle":"Azusa Coffee's ice-vessel coffee at Hankyu Sanbangai","enExcerpt":"A photo diary of the 2026 summer-only iced coffee served in a carved ice vessel, finished with Shinshu milk.","image":"articles/azusa-ice-coffee/ice-vessel-and-milk.jpg","japaneseOnly":true,"url":"/articles/azusa-ice-coffee/","imageAlt":"上高地あずさ珈琲の氷の器に入った珈琲と追加の信州ミルク"},
-      {"id":"sony-wh-ch730n-2026-09-13","date":"2026-09-13","dateLabel":"2026.09.13","category":"Robu's Selection / ガジェット / オーディオ","title":"50時間NCと折りたたみ。ソニー WH-CH730Nを選ぶ前に知りたいこと","digestTitle":"50時間NCと折りたたみ。WH-CH730Nを確認","digestLead":"約207g、折りたたみ式。毎日の持ち運びで気になる条件を公式情報から整理します。","excerpt":"ソニー WH-CH730Nは2026年9月18日発売予定。NCオン最大50時間、対応コーデック、購入前の注意点を確認します。","enTitle":"Sony WH-CH730N: 50-hour noise canceling and foldable design","enExcerpt":"An official-source guide to battery life, weight, codecs, connectivity and buying considerations.","image":"assets/images/articles/sony-wh-ch730n/hero-wh-ch730n-ai-v1.png","japaneseOnly":true,"url":"/articles/sony-wh-ch730n-noise-canceling-headphones/","imageAlt":"WH-CH730Nの外観を参照して生成した黒いワイヤレスヘッドホンのAI生成イメージ"},
-      {"id":"sanwa-700-tap093bk-2026-09-13","date":"2026-09-13","dateLabel":"2026.09.13","category":"Robu's Selection / デジタル小物・旅行用品","title":"旅行先のコンセント不足を1台で。サンワダイレクト「700-TAP093BK」は持ち歩ける電源基地になる？","digestTitle":"旅行先のコンセント不足を1台で解決できる？","digestLead":"AC6個口＋USB 3ポートの直挿し型電源タップを、旅行目線で確認します。","excerpt":"最大9台を接続できるサンワダイレクト700-TAP093BK。PD20W、AC合計1400W、海外利用時の注意点まで公式情報から整理します。","enTitle":"Can Sanwa Direct's 700-TAP093BK solve hotel outlet shortages?","enExcerpt":"A traveler-focused look at its nine-device capacity, 20W USB PD, 1400W AC limit and safety conditions.","image":"assets/images/articles/sanwa-700-tap093bk/sanwa-700-tap093bk-eyecatch.png","japaneseOnly":true,"url":"/articles/sanwa-700-tap093bk/","imageAlt":"ホテルの机で複数の旅行用デバイスへ給電する黒い直挿し電源タップのAI生成イメージ"},
-      {"id":"nasa-nikon-d5-2026-09-13","date":"2026-09-13","dateLabel":"2026.09.13","category":"Robu's Selection / カメラ・撮影機材","title":"なぜNASAは約10年前のニコンD5を使った？宇宙撮影で「最新」より大切なこと","digestTitle":"NASAが約10年前のニコンD5を使った理由","digestLead":"暗所性能だけではない、運用実績と確実性を公式資料から読み解きます。","excerpt":"NASAがアルテミスIIで2016年発売のニコンD5を使った背景を公式資料から整理。暗所撮影、運用実績、Z9との併用から、最新だけでは決まらない機材選びを考えます。","enTitle":"Why NASA used the Nikon D5 for Artemis II","enExcerpt":"An official-source guide to the D5's low-light performance, operational history and role alongside newer cameras.","image":"assets/images/articles/nasa-nikon-d5/nasa-nikon-d5-eyecatch.png","japaneseOnly":true,"url":"/articles/nasa-nikon-d5/","imageAlt":"オリオン宇宙船を思わせる船内の窓辺に置かれたプロ向け一眼レフと地球のAI生成イメージ"},
-      {"id":"boso-train-replacement-2026-09-13","date":"2026-09-13","dateLabel":"2026.09.13","category":"乗り物 / 鉄道 / 房総","title":"房総の列車旅はどう変わる？209系からE233系・E131系への置き換えを公式発表から整理","digestTitle":"房総の列車旅はどう変わる？","digestLead":"209系からE233系・E131系への置き換えで、座席や設備、旅の景色がどう変わるのかを整理します。","excerpt":"JR東日本の公式発表をもとに、房総エリアの209系置き換え、E233系・E131系の投入時期、座席やフリースペース、ワンマン運転を旅行者目線で整理します。","enTitle":"How will train travel in Boso change? JR East's 209 Series replacement","enExcerpt":"A traveler-focused guide to the planned E233 and E131 Series rollout, seating, facilities and one-person operation.","image":"assets/images/articles/boso-train-replacement/boso-train-eyecatch.png","japaneseOnly":true,"url":"/articles/boso-train-replacement/","imageAlt":"房総の海と菜の花を思わせる色の普通列車が海沿いを走るAI生成イメージ"},
-      {"id":"kyoto-favorite-unagi-day-2026-09-07","date":"2026-09-07","dateLabel":"2026.09.07","category":"グルメ / 京都","title":"京都「舞坂 本店」へ｜三人で味わうお気に入りの鰻","digestTitle":"京都「舞坂 本店」で味わうお気に入りの鰻","digestLead":"彼女と友人との3人で訪れた一日を、写真と動画で残します。","excerpt":"京都の鰻・すっぽん料理店「舞坂 本店」へ、彼女と友人との3人で出かけた日の記録です。","enTitle":"A return to a favorite unagi restaurant in Kyoto","enExcerpt":"A personal record of a Kyoto visit with my partner and a friend.","image":"articles/kyoto-favorite-unagi-day/maisaka-unagi-set.jpg","japaneseOnly":true,"url":"/articles/kyoto-favorite-unagi-day/","imageAlt":"舞坂 本店で味わった鰻セット"},
-      {"id":"soufuren-kyoto-shichijo-omiya-2026-09-07","date":"2026-09-07","dateLabel":"2026.09.07","category":"グルメ / 京都","title":"【京都グルメ】日田焼きそばの元祖「想夫恋 京都七条大宮店」実食レポート","digestTitle":"パリッと香ばしい、想夫恋の日田焼きそば","digestLead":"鉄板で両面を焼く職人技と、テイクアウトした一皿を紹介します。","excerpt":"想夫恋 京都七条大宮店を訪問。焼きそば一本勝負のメニュー、鉄板で麺を焼き固める調理、テイクアウトした味を写真で紹介します。","enTitle":"Soufuren Kyoto Shichijo Omiya: Hita-style yakisoba","enExcerpt":"A visit to Soufuren in Kyoto, featuring its griddle technique and takeaway yakisoba.","image":"articles/soufuren-kyoto-shichijo-omiya/soufuren-storefront.jpg","japaneseOnly":true,"url":"/articles/soufuren-kyoto-shichijo-omiya/","imageAlt":"想夫恋 京都七条大宮店の外観"},
-      {"id":"seiko-lukia-liberty-limited-2026-2026-09-07","date":"2026-09-07","dateLabel":"2026.09.07","category":"Robu's Selection / 時計","title":"花柄を腕時計の中だけに閉じ込めない。セイコー ルキア「リバティ・ファブリックス」限定3モデル","digestTitle":"リバティの花柄と楽しむ、ルキア限定3モデル","digestLead":"3柄の背景と、ソーラー電波・クオーツ・機械式の違いを整理。","excerpt":"セイコー ルキアのリバティ・ファブリックス限定3モデルを公式情報で比較。英国リバティの背景、3柄の由来、価格、限定数、選び方を整理します。","enTitle":"Seiko LUKIA x Liberty Fabrics: three limited editions","enExcerpt":"A guide to the three designs, prices and planned release date.","image":"articles/seiko-lukia-liberty-limited-2026/lukia-liberty-concept-hero-heg-floral-v8.png","japaneseOnly":true,"url":"/articles/seiko-lukia-liberty-limited-2026/","imageAlt":"公式3モデルを参照し、花柄替えバンドを装着したルキア限定モデルのAI生成イメージ"},
-      {
-        id: 'sony-ult-tower-7-2026-09-05',
-        date: '2026-09-05',
-        dateLabel: '2026.09.05',
-        category: '気になるガジェット / オーディオ',
-        title: '音を持ち出すには、少し本気すぎる。ソニー「ULT TOWER 7」は誰のためのスピーカーか',
-        digestTitle: 'ソニー「ULT TOWER 7」は誰のための一台？',
-        digestLead: '420W、最長30時間再生、豊富な接続端子。22.8kgの大型スピーカーを、具体的な使用場面と注意点から読みました。',
-        excerpt: 'ソニー ULT TOWER 7の発売日、出力、バッテリー、接続端子、価格の目安と、購入前に確認したい重さや防滴条件を公式情報で紹介します。',
-        enTitle: 'Sony ULT TOWER 7: 420W party speaker, battery life and practical cautions',
-        enExcerpt: 'A fact-checked guide to the Sony ULT TOWER 7, covering launch date, output, battery, connectivity, weight and price guidance.',
-        image:'articles/sony-ult-tower-7/sony-ult-tower-7-concept-hero-v5.png',
-        japaneseOnly: true,
-        url:'/articles/sony-ult-tower-7/',
-        imageAlt:'夕暮れのテラスに置かれた大型パーティースピーカーを描いたAI生成イメージ'
-      },
-      {
-        id: 'sharp-niah-ai-home-2026-09-04',
-        date: '2026-09-04',
-        dateLabel: '2026.09.04',
-        category: 'AI・テクノロジー / 気になるガジェット',
-        title: '家電が暮らしを覚える一歩手前。シャープ「NIAH」を料金と注意点から読む',
-        digestTitle: 'シャープ「NIAH」は暮らしをどう支える？',
-        digestLead: '朝の予定、洗濯、エアコン、食材保存をつなぐ具体例と、料金・対応家電・注意点を公式情報で確認しました。',
-        excerpt: 'シャープの統合AIサービスNIAHについて、料金、対応家電52機種、開始日、具体的な利用例と注意点を紹介します。',
-        enTitle: 'Sharp NIAH: pricing, supported appliances and real-life examples',
-        enExcerpt: 'A fact-checked guide to Sharp NIAH, including plans, supported devices, practical examples and cautions.',
-        image:'articles/sharp-niah-ai-home/niah-home-ai-hero-v1.png',
-        japaneseOnly: true,
-        url:'/articles/sharp-niah-ai-home/',
-        imageAlt:'明るい日本のリビングで家電とつながるAIアシスタントを表現したAI生成イメージ'
-      },
-      {
-        id: 'garmin-fenix-9-pro-titanium-inreach-2026-09-04',
-        date: '2026-09-04',
-        dateLabel: '2026.09.04',
-        category: "Robu's Selection / ウェアラブル",
-        title: 'Garmin fēnix 9は148,000円から。チタンケースのProとinReachを、発売前に選び分ける',
-        digestTitle: 'Garmin fēnix 9、ProとinReachをどう選ぶ？',
-        digestLead: '9月3日予約開始、9月10日発売。価格、チタンケース、inReachの契約と通信制限を公式情報で整理しました。',
-        excerpt: 'Garmin fēnix 9シリーズの日本価格と発売日、Proのチタンケース、inReachを選ぶ前に確認したい注意点を紹介します。',
-        enTitle: 'Garmin fēnix 9: choosing between Pro titanium and inReach models',
-        enExcerpt: 'A fact-checked guide to Japan pricing, launch dates, titanium cases and important inReach conditions.',
-        image:'articles/garmin-fenix-9-pro-titanium-inreach/2026-09-02_garmin-fenix9_ai-hero_v2.0.png',
-        japaneseOnly: true,
-        url:'/articles/garmin-fenix-9-pro-titanium-inreach/',
-        imageAlt:'濃紺の岩肌に置かれたチタン調ケースのアウトドアGPSウォッチを描いたAI生成イメージ'
-      },
-      {
-        id: 'android-motion-assist-guided-vision-2026-09-03',
-        date: '2026-09-03',
-        dateLabel: '2026.09.03',
-        category: 'AI / Android / アクセシビリティ',
-        title: '車酔いと「見えにくい」に、Androidはどう寄り添う？ Motion AssistとGuided visionを読む',
-        digestTitle: 'Android 17のMotion AssistとGuided vision',
-        digestLead: '乗り物酔いの軽減を助ける表示と、周囲の理解を音声で支える機能を、安全上の注意とともに確認しました。',
-        excerpt: 'GoogleのSeptember Android Dropから、Motion AssistとGuided visionの対応条件、使い方、限界を公式情報で整理します。',
-        enTitle: 'Android Motion Assist and Guided vision: support, requirements and safety',
-        enExcerpt: 'A fact-checked guide to two Android accessibility features, their requirements and important safety limits.',
-        image:'articles/android-motion-assist-guided-vision/android-motion-assist-passenger-hero-v1.png',
-        japaneseOnly: true,
-        url:'/articles/android-motion-assist-guided-vision/',
-        imageAlt:'走行中の車の後部座席で同乗者がスマートフォンを見る説明用AI生成画像'
-      },
-      {
-        id: 'seiko-prospex-hbc011j-2026-09-01',
-        date: '2026-09-01',
-        dateLabel: '2026.09.01',
-        category: "Robu's Selection / 時計",
-        title: '世界のファンが選んだ青。セイコー プロスペックス HBC011J、10月9日発売へ',
-        digestTitle: '世界のファンが選んだ「Daytime Blue」',
-        digestLead: '税込199,100円、世界4,500本・国内2,000本。40mm、約72時間、300m防水を公式情報で確認しました。',
-        excerpt: '世界のファン投票で選ばれた青をまとう限定ダイバーズ。価格、限定数、発売日、主要仕様を公式情報から紹介します。',
-        enTitle: 'Seiko Prospex HBC011J: the fan-selected Daytime Blue limited diver',
-        enExcerpt: 'An official-information guide to the HBC011J, including price, launch date, limited quantities and specifications.',
-        image:'articles/seiko-prospex-hbc011j/hbc011j-turquoise-coastal-hero-v2.png',
-        japaneseOnly: true,
-        url:'/articles/seiko-prospex-hbc011j/',
-        imageAlt:'HBC011Jの公式写真を参考に、明るいターコイズブルーの波模様文字盤とステンレスブレスレットを表現した編集部生成イメージ'
-      },
-      {
-        id: 'openai-jalapeno-ai-chip-2026-09-01',
-        date: '2026-09-01',
-        dateLabel: '2026.09.01',
-        category: 'AI / テクノロジー',
-        title: 'OpenAI初の独自AIチップ「Jalapeño」――AIは速く、安く、省電力になるのか',
-        digestTitle: 'OpenAI初の独自AIチップ「Jalapeño」',
-        digestLead: 'OpenAI公式の測定結果をもとに、速さ・省電力・ChatGPTの料金への影響を整理しました。',
-        excerpt: 'OpenAI初の独自推論チップJalapeñoとは何か。公式測定で分かったことと、まだ分からないことを分けて解説します。',
-        enTitle: 'OpenAI’s first custom AI chip, Jalapeño: speed, efficiency and cost',
-        enExcerpt: 'A fact-checked guide to OpenAI’s first custom inference chip and what it may mean for AI services.',
-        image:'articles/openai-jalapeno-ai-chip/openai-jalapeno-ai-chip.png',
-        japaneseOnly: true,
-        url:'/articles/openai-jalapeno-ai-chip/',
-        imageAlt:'OpenAIの独自AI推論チップJalapeñoを運用するデータセンターのAI生成イメージ'
-      },
-      {
-        id: 'ai-smartglasses-vietnam-travel-2026-09-01',
-        date: '2026-09-01',
-        dateLabel: '2026.09.01',
-        category: '旅行 / AIガジェット',
-        title: 'ベトナム旅行へAIスマートグラスを持っていく前に。翻訳・ナビ・撮影の実用チェックリスト',
-        digestTitle: 'ベトナム旅行でAIスマートグラスは使える？',
-        digestLead: '翻訳・ナビ・撮影・通信・バッテリー・プライバシーを、出発前の実用チェックリストにしました。',
-        excerpt: 'AIスマートグラスを旅行の補助役として使うために、ベトナムへ持っていく前に確認したい点を整理します。',
-        enTitle: 'AI smart glasses for Vietnam travel: a practical pre-trip checklist',
-        enExcerpt: 'Translation, navigation, recording, battery, connectivity and privacy checks before your trip.',
-        image:'articles/ai-smartglasses-vietnam-travel/ai-smartglasses-vietnam-hero.png',
-        japaneseOnly: true,
-        url:'/articles/ai-smartglasses-vietnam-travel/',
-        imageAlt:'空港でAIスマートグラスを着用する旅行者のAI生成イメージ'
-      },
-      {
-        id: 'aoi-noen-fruit-cafe-2026-08-31',
-        date: '2026-08-31',
-        dateLabel: '2026.08.31',
-        category: 'グルメ / 大阪 / フルーツ',
-        title: 'くだもの王国 アオイ農園へ｜生ジュースと宝石のようなフルーツタルト',
-        digestTitle: '大阪・和泉市で、プレミアムな果物と生ジュースを楽しむ',
-        digestLead: 'アオイ農園、併設カフェ「ぶどうの木」、タルト店「Lumière du ciel」を写真と動画で紹介します。',
-        excerpt: 'メロン・スイカの生ジュース、贈答用の果物、宝石のようなフルーツタルトを、ろぶーの実体験で紹介します。',
-        enTitle: 'A fruit-filled evening at Aoi Farm in Izumi, Osaka',
-        enExcerpt: 'Fresh melon and watermelon juice, premium fruit and jewel-like tarts at Aoi Farm and its adjoining shops.',
-        image:'articles/aoi-noen-fruit-cafe/aoi-noen-exterior.jpg',
-        japaneseOnly: true,
-        url:'/articles/aoi-noen-fruit-cafe/',
-        imageAlt:'夜のくだもの王国 アオイ農園の外観'
-      },
-      {
-        id: 'jr-east-midori-no-madoguchi-ai-2026-08-30',
-        date: '2026-08-30',
-        dateLabel: '2026.08.30',
-        category: '乗り物 / 鉄道 / AI',
-        title: 'みどりの窓口に生成AI、発券は人が担当――JR東日本が発表した実証実験を読み解く',
-        digestTitle: '生成AIが相談内容を整理し、人の係員が発券する実証計画',
-        digestLead: 'JR東日本が2026年7月に立川駅・大宮駅で実施すると発表した内容を、二つの公式資料から整理しました。',
-        excerpt: 'AIは希望条件の聞き取りと整理、人は確認と発券。発表された役割分担と検証項目を分かりやすく解説します。',
-        enTitle: 'JR East’s announced generative-AI trial for Midori-no-Madoguchi ticket counters',
-        enExcerpt: 'A fact-checked guide to the announced division of work between generative AI and station staff.',
-        image:'articles/jr-east-midori-no-madoguchi-ai/hero-ai-ticket-counter.png',
-        japaneseOnly: true,
-        url:'/articles/jr-east-midori-no-madoguchi-ai/',
-        imageAlt:'駅のAI案内端末と人の係員が連携する様子を表現したAI生成イメージ'
-      },
-      {
-        id: 'seiko-presage-bonsai-2026-08-28',
-        date: '2026-08-28',
-        dateLabel: '2026.08.28',
-        category: "Robu's Selection / 時計",
-        title: "盆栽の美しさを腕元に。セイコー プレザージュ×TRADMAN'S BONSAIを公式情報で確認",
-        digestTitle: "国内600本、黒松の盆栽をテーマにしたプレザージュ",
-        digestLead: 'HCC011Jの発売日、価格、限定数、松葉色の文字盤、替えストラップを公式情報で確認しました。',
-        excerpt: "セイコー プレザージュとTRADMAN'S BONSAIの国内600本限定モデルを、価格、発売日、仕様とともに紹介します。",
-        enTitle: "Seiko Presage x TRADMAN'S BONSAI: a 600-piece Japan limited edition",
-        enExcerpt: 'An official-information guide to the HCC011J limited edition, its launch date, price and specifications.',
-        image:'articles/seiko-presage-bonsai/seiko-presage-bonsai-ai-hero.png',
-        japaneseOnly: true,
-        url:'/articles/seiko-presage-bonsai/',
-        imageAlt:'黒松の盆栽と機械式腕時計を表現したAI生成イメージ'
-      },
-      {
-        id: 'vietnam-japan-travel-news-2026-08-28',
-        date: '2026-08-28',
-        dateLabel: '2026.08.28',
-        category: '旅行 / ベトナム / 訪日観光',
-        title: 'ベトナムから日本へ来る人が増えている？ JNTOの2026年訪日データを確認',
-        digestTitle: 'ベトナムからの訪日者、1〜5月は全目的34万88人',
-        digestLead: 'うち観光目的は9万3,700人。全体に占める割合と主要国・地域別順位も、JNTO公式データから確認しました。',
-        excerpt: '2026年1〜5月のベトナムからの訪日者数、観光目的の伸び、全体に占める割合を誇張せず整理します。',
-        enTitle: 'Vietnam-to-Japan visitors in Jan–May 2026: what the JNTO data shows',
-        enExcerpt: 'A measured look at total and tourism-purpose arrivals from Vietnam, based on official JNTO data.',
-        image:'articles/vietnam-japan-travel-news/vietnam-japan-travel-news-ai-hero.png',
-        japaneseOnly: true,
-        url:'/articles/vietnam-japan-travel-news/',
-        imageAlt:'ベトナムから日本へ向かう旅行者を表現したAI生成イメージ'
-      },
-      {
-        id: 'gopro-mission-1-pro-ils-2026-08-27',
-        date: '2026-08-27',
-        dateLabel: '2026.08.27',
-        category: "Robu's Selection / カメラ・映像機器",
-        title: 'GoPro MISSION 1 PRO ILSとは？197g・8K・レンズ交換をやさしく解説',
-        digestTitle: '197gで8K、レンズ交換式のGoProを公式情報から確認',
-        digestLead: '撮影機能、マニュアルフォーカス、寒冷地、ドローン搭載時の注意点を分かりやすく整理しました。',
-        excerpt: 'MISSION 1 PRO ILSの特徴、価格、動作温度、ピント合わせを公式情報だけで紹介します。',
-        enTitle: 'GoPro MISSION 1 PRO ILS: 197g, 8K and interchangeable lenses',
-        enExcerpt: 'A plain-language, fact-checked guide to features, manual focus, cold-weather operation and drone use.',
-        image:'articles/gopro-mission-1-pro-ils/gopro-mission-1-pro-ils-ai-hero.png',
-        japaneseOnly: true,
-        url:'/articles/gopro-mission-1-pro-ils/',
-        imageAlt:'雪山で小型レンズ交換式カメラを使用するAI生成イメージ'
-      },
-      {
-        id: 'google-pixel-watch-5-2026-08-26',
-        date: '2026-08-26',
-        dateLabel: '2026.08.26',
-        category: "Robu's Selection / ウェアラブル",
-        title: '時計が先回りしてくれる。Google Pixel Watch 5は62,800円から――Geminiと新GPSをどう見る？',
-        digestTitle: 'Pixel Watch 5、Geminiと新GPSを腕元へ',
-        digestLead: '日本価格、41mm・45mmの違い、Gemini、新GPS、健康機能の条件をGoogle公式情報で確認しました。',
-        excerpt: '62,800円からのGoogle Pixel Watch 5を、発売日、サイズ、バッテリー、健康機能の利用条件とともに紹介します。',
-        enTitle: 'Google Pixel Watch 5: Gemini and new GPS from ¥62,800',
-        enExcerpt: 'A practical look at Japanese pricing, sizes, battery life, Gemini, GPS and health-feature availability.',
-        image:'articles/google-pixel-watch-5/2026-08-25_google-pixel-watch-5_ai-lifestyle_v1.0.jpg',
-        japaneseOnly: true,
-        url:'/articles/google-pixel-watch-5/',
-        imageAlt:'夜の街で腕に着けた丸型スマートウォッチのAI生成イメージ'
-      },
-      {
-        id: 'news-coffee-plus-20260826',
-        date: '2026-08-26',
-        dateLabel: '2026.08.26',
-        category: 'グルメ / コーヒー',
-        title: 'コーヒーに“プラス”する時代へ',
-        digestTitle: 'ネスプレッソ「コーヒー プラス」3種を公式情報から確認',
-        digestLead: 'ヴァーチュオ専用の数量限定3種について、違い、価格、抽出量、注意点を整理します。',
-        excerpt: 'カフェイン、ビタミンB12、高麗人参エキスをそれぞれ加えた3種を、効能を断定せず公式情報から読み解きます。',
-        enTitle: 'Nespresso Coffee Plus: three limited Vertuo coffees',
-        enExcerpt: 'A fact-checked look at three limited Vertuo coffees, their prices, serving sizes and cautions.',
-        image:'assets/images/news-coffee-plus-eyecatch-user.jpg',
-        japaneseOnly: true,
-        url:'/articles/news-coffee-plus-20260826/',
-        imageAlt:'コーヒーカプセルとコーヒーカップを表現した記事用イメージ'
-      },
-      {
-        id: 'nasa-coffies-solar-ai-2026-08-15',
-        date: '2026-08-15',
-        dateLabel: '2026.08.15',
-        category: '旅行 / 宇宙',
-        title: '太陽の黒点、出る前にわかる？ NASAのAI研究を旅目線で読んでみた',
-        digestTitle: 'NASAは太陽フレア候補の前兆をAIで先取りしようとしている',
-        digestLead: 'COFFIES研究を、旅と運航に効く観点で、実務的に整理して読むための最新ノートです。',
-        excerpt: 'AIが太陽の活動領域を12時間前後で先回り検知する研究を、航空・通信の影響判断の基礎として読解します。',
-        enTitle: 'Can AI spot solar activity before sunspots? A travel-first read of NASA’s COFFIES study',
-        enExcerpt: 'A practical review of NASA COFFIES research and what it means for travel planning and operational readiness.',
-        image:'assets/images/sun-ai-forecast-concept-v1.png',
-        url:'/articles/nasa-coffies-solar-ai/',
-        imageAlt:'NASAのAI研究を表現した太陽のコトハルイメージ'
-      },
-      {
-        id: 'garmin-cirqa-smart-band-2026-08-15',
-        date: '2026-08-15',
-        dateLabel: '2026.08.15',
-        category: "Robu's Selection / ウェアラブル",
-        title: 'お気に入りの時計を外さず健康記録。Garmin CIRQAは32,800円――画面なしバンドを選ぶ理由',
-        digestTitle: '時計を外さず、画面なしバンドで健康記録',
-        digestLead: 'Garmin CIRQAの価格、健康記録機能、バッテリー、任意のサブスクリプションを公式情報で確認しました。',
-        excerpt: 'お気に入りの時計を着けながら健康記録も続けたい人へ、画面のないGarmin CIRQAを紹介します。',
-        enTitle: 'Garmin CIRQA: a screenless health band for watch lovers',
-        enExcerpt: 'A practical look at Garmin CIRQA, including its price, health features, battery and optional subscription.',
-        image:'articles/garmin-cirqa-smart-band/2026-08-15_garmin-cirqa-smart-band_ai-hero_v1.1.png',
-        japaneseOnly: true,
-        url:'/articles/garmin-cirqa-smart-band/',
-        imageAlt:'4色の画面なしスマートバンドを異なる角度から見せたAI生成イメージ'
-      },
-      {
-        id: 'meta-glasses-2026-08-15',
-        date: '2026-08-15',
-        dateLabel: '2026.08.15',
-        category: "Robu's Selection / ウェアラブル",
-        title: '普通の眼鏡にAIが入る。「Meta Glasses」は旅の相棒になるのでしょうか',
-        digestTitle: '普通に見える眼鏡へ、カメラとAIを載せる',
-        digestLead: '画面のないMetaのAIグラスについて、価格、機能、プライバシー、日本での販売状況を確認しました。',
-        excerpt: '写真、音楽、音声AIを普通の眼鏡にまとめたMeta Glassesを、旅で使う目線から紹介します。',
-        enTitle: 'Could Meta Glasses become a natural travel companion?',
-        enExcerpt: 'A practical look at Meta AI glasses, including price, features, privacy and Japan availability.',
-        image:'articles/meta-glasses/2026-08-13_meta-glasses_ai-hero_v1.0.png',
-        url:'/articles/meta-glasses/',
-        imageAlt:'Meta Glassesを題材にしたAI生成イメージ'
-      },
-      {
-        id: 'breitling-navitimer-samurai-japan-2026-08-14',
-        date: '2026-08-14',
-        dateLabel: '2026.08.14',
-        category: "Robu's Selection / 時計",
-        title: 'この藍色、かなり格好いい。ブライトリング「ナビタイマー GMT 41」侍ジャパン限定モデル',
-        digestTitle: '日本限定100本、藍色のナビタイマー GMT 41',
-        digestLead: '藍色文字盤と紅色GMT針、価格、サイズ、2仕様の違いを公式情報で確認しました。',
-        excerpt: '日本限定100本のナビタイマー GMT 41 侍ジャパンを、ろぶーの目線で紹介します。',
-        enTitle: 'Breitling Navitimer GMT 41 Samurai Japan Limited Edition',
-        enExcerpt: 'A practical look at the Japan-exclusive 100-piece Navitimer GMT 41.',
-        image:'articles/breitling-navitimer-samurai-japan/breitling-navitimer-samurai-ai-hero.png',
-        url:'/articles/breitling-navitimer-samurai-japan/',
-        imageAlt:'ブライトリング ナビタイマー GMT 41 侍ジャパンのAI生成説明画像'
-      },
-      {
-        id: 'europe-ees-etias-guide-2026-08-14',
-        date: '2026-08-14',
-        dateLabel: '2026.08.14',
-        category: '旅行 / 海外',
-        title: '欧州旅行の前に知っておきたいEESとETIAS',
-        digestTitle: 'EESは運用中、ETIASはまだ申請前',
-        digestLead: '欧州へ出発する前に混同しやすい二つの制度を、現在の運用状況と一緒に分かりやすく整理します。',
-        excerpt: 'EESとETIASは何が違うのか。欧州旅行の出発前に確認したい現在の状況と注意点を、EU公式情報をもとにまとめました。',
-        enTitle: 'EES and ETIAS: what travellers to Europe need to know',
-        enExcerpt: 'A clear guide to the difference between Europe\'s operating Entry/Exit System and the forthcoming ETIAS travel authorisation.',
-        image:'assets/images/article-europe-ees-etias-ai-v1.png',
-        japaneseOnly: true,
-        url:'/articles/europe-ees-etias-guide/',
-        imageAlt:'欧州旅行の出入国手続きを案内する説明用イメージ'
-      },
-      {
-        id: 'breitling-navitimer-concorde-2026-08-09',
-        date: '2026-08-09',
-        dateLabel: '2026.08.09',
-        category: "Robu's Selection / 時計",
-        title: '593本限定、ブライトリング「ナビタイマー」がコンコルドに捧げるブルーの航空時計',
-        digestTitle: 'ブライトリング、593本限定のコンコルド・ナビタイマー',
-        digestLead: '航空史の物語、価格、仕様、購入前の注意点を公式情報とAI生成360度CGで確認します。',
-        excerpt: 'ナビタイマー B01 クロノグラフ 43 トリビュート トゥ コンコルドを、公式仕様とAI生成360度CGで紹介します。',
-        enTitle: 'Breitling Navitimer Tribute to Concorde, limited to 593 pieces',
-        enExcerpt: 'Official specifications, aviation heritage and buying considerations for the 593-piece limited Navitimer.',
-        image:'articles/breitling-navitimer-concorde/2026-08-09_breitling-navitimer-concorde_turntable-8view_v1.0.png',
-        spritePreview:true,
-        japaneseOnly: true,
-        url:'/articles/breitling-navitimer-concorde/',
-        imageAlt:'ブライトリング ナビタイマー コンコルドのAI生成説明用CG'
-      },
-      {
-        id: 'seiko-astron-hab005j-2026-08-09',
-        date: '2026-08-09',
-        dateLabel: '2026.08.09',
-        category: "Robu's Selection / 時計",
-        title: 'セイコー アストロン HAB005J――GPSソーラーと純チタンを360度で見る限定モデル',
-        digestTitle: 'セイコー アストロン HAB005J、海外移動に強い限定GPSソーラー',
-        digestLead: '世界限定1,200本。GPS時刻修正、純チタン、替えバンドを公式仕様から整理します。',
-        excerpt: 'GPS衛星電波修正、38タイムゾーン、純チタンを備える限定アストロンを、AI生成360度CGとともに紹介します。',
-        enTitle: 'Seiko Astron HAB005J: limited GPS Solar in titanium',
-        enExcerpt: 'A practical look at the limited titanium Astron with GPS time adjustment and dual-time functions.',
-        image:'assets/images/article-seiko-astron-hab005j-sprite-ai.png',
-        spritePreview:true,
-        japaneseOnly: true,
-        url:'/articles/seiko-astron-hab005j/',
-        imageAlt:'セイコー アストロン HAB005JのAI生成説明用CG'
-      },
-      {
-        id: 'casio-gwr-b3000-2026-08-09',
-        date: '2026-08-09',
-        dateLabel: '2026.08.09',
-        category: "Robu's Selection / 時計",
-        title: 'カシオ G-SHOCK GWR-B3000――空の過酷さに向き合う新世代GRAVITYMASTER',
-        digestTitle: 'G-SHOCK GWR-B3000、空のための耐久性と実用精度',
-        digestLead: 'TRIPLE G RESIST、20気圧防水、電波とBluetooth時刻修正を公式仕様で確認します。',
-        excerpt: '航空時計らしい設計と高い耐久性を備えるGWR-B3000を、公式仕様とAI生成360度CGで紹介します。',
-        enTitle: 'Casio G-SHOCK GWR-B3000: a new-generation Gravitymaster',
-        enExcerpt: 'Official specifications and practical considerations for a tough aviation-inspired G-SHOCK.',
-        image:'assets/images/article-casio-gwr-b3000-ai.png',
-        japaneseOnly: true,
-        url:'/articles/casio-gwr-b3000/',
-        imageAlt:'カシオ G-SHOCK GWR-B3000のAI生成説明用CG'
-      },
-      {
-        id: 'spain-eclipse-2026-08-09',
-        date: '2026-08-09',
-        dateLabel: '2026.08.09',
-        category: '旅行 / 宇宙',
-        title: '日没前の宇宙ショーへ――スペイン皆既日食、観測地選びは「西の空」が決め手',
-        digestTitle: 'スペイン皆既日食、観測地選びは「西の空」が決め手',
-        digestLead: 'レン、ミオ、リナの三人と、安全な観測方法や現地情報をもとにしたモデルコースを紹介します。',
-        excerpt: '2026年8月12日の皆既日食を、安全な観測方法、旅行モデルコース、宇宙・磁石などの最新ニュースとともに紹介します。',
-        enTitle: 'Spain eclipse: why a clear western horizon matters',
-        enExcerpt: 'A safety-focused guide and researched travel simulation for the August 2026 total solar eclipse.',
-        image:'assets/images/eclipse-hero-ren-mio-rina-backshot-ai-v2.png',
-        url:'/articles/2026-08-09-spain-eclipse/',
-        imageAlt:'スペインで皆既日食を見上げるレン、ミオ、リナのバックショット（AI生成）'
-      },
-      {
-        id: 'travel-vietnam-digest-2026-08-09',
-        date: '2026-08-09',
-        dateLabel: '2026.08.09',
-        category: '旅行 / ホテル',
-        title: '夏の海外旅行、出発前に確認したい5つの最新ポイント',
-        digestTitle: '夏の海外旅行、出発前に確認したい5つの最新ポイント',
-        digestLead: '入国条件、持込禁止品、航空便、治安、ホテルの開業状況を、出発前にまとめて確認します。',
-        excerpt: 'ベトナムの入国・持込禁止品・治安・新ホテル計画と、中東経由便やロシア・ウクライナ情勢を公式情報から整理しました。',
-        enTitle: 'Five current checks before a summer trip abroad',
-        enExcerpt: 'A practical pre-departure review of entry rules, restricted items, flights, safety notices and hotel openings.',
-        image:'assets/images/category-travel.jpg',
-        video:'assets/videos/2026-08-08-vietnam-travel-digest.mp4',
-        url:'/articles/2026-08-08-travel-vietnam-hotel-digest/',
-        imageAlt:'ユーザー提供の海外旅行動画'
-      },
-      {
-        id: 'suma-seaworld-hotel-2026-08-09',
-        date: '2026-08-09',
-        dateLabel: '2026.08.09',
-        category: '旅行 / ホテル',
-        title: '【宿泊レビュー】須磨シーワールドホテルは高い？料金と満足度を解説',
-        digestTitle: '須磨シーワールドホテル、体験込みの満足度は？',
-        digestLead: '水族館との動線、客室、食事、宿泊者ならではの体験を振り返ります。',
-        excerpt: '実際の宿泊体験をもとに、料金、部屋、食事、水族館との動線、満足度を紹介します。',
-        enTitle: 'Suma Sea World Hotel: price and experience review',
-        enExcerpt: 'A firsthand review of the rooms, meals, aquarium access and overall value.',
-        image:'assets/images/article-suma-seaworld-hotel.jpg',
-        japaneseOnly: true,
-        url:'/articles/suma-seaworld-hotel/',
-        imageAlt:'須磨シーワールドホテルで撮影した写真'
-      },
-      {
-        id: 'hong-kong-dim-sum-shiki-2026-08-09',
-        date: '2026-08-09',
-        dateLabel: '2026.08.09',
-        category: 'グルメ / 旅行',
-        title: '【京都二条】本場香港の味を堪能！「香港点心専門店 四季」で絶品ランチ',
-        digestTitle: '京都二条で味わう、本格香港点心のランチ',
-        digestLead: '三条会商店街で見つけた香港点心専門店「四季」の料理と店内を紹介します。',
-        excerpt: '京都二条・三条会商店街にある「香港点心専門店 四季」で、本格的な香港料理を楽しんだ記録です。',
-        enTitle: 'Authentic Hong Kong dim sum at Shiki in Kyoto Nijo',
-        enExcerpt: 'A lunch visit to Hong Kong Dim Sum Shiki in Kyoto’s Sanjo-kai shopping arcade.',
-        image:'assets/images/article-hong-kong-dim-sum-shiki.jpg',
-        japaneseOnly: true,
-        url:'/articles/hong-kong-dim-sum-shiki/',
-        imageAlt:'香港点心専門店 四季の外観'
-      },
-      {
-        date: '2026-07-12',
-        dateLabel: '2026.07.12',
-        category: '旅行',
-        title: 'コーヒーの香りが導く、ベトナムの朝',
-        digestTitle: 'ベトナムの朝、コーヒーでひと息',
-        digestLead: '甘い香りに包まれながら、ベトナムらしい朝の一杯を楽しみます。',
-        excerpt: '豆の選び方から入れ方まで。ベトナムで飲むコーヒーのコツを短くまとめました。',
-        enTitle: 'Vietnamese-style morning coffee, easy guide',
-        enExcerpt: 'Coffee tips from bean choice to simple brewing, inspired by morning routines in Vietnam.',
-        frTitle: 'Guide rapide du café vietnamien du matin',
-        frExcerpt: 'Des astuces du matin inspirées du Vietnam, du choix des grains à la préparation.',
-        esTitle: 'Guía rápida del café vietnamita por la mañana',
-        esExcerpt: 'Consejos sobre cómo elegir granos y preparar un café al estilo vietnamita.',
-        viTitle: 'Cà phê kiểu Việt Nam vào buổi sáng',
-        viExcerpt: 'Từ chọn hạt đến cách pha, gợi ý nhanh cho một tách cà phê phong vị Việt.',
-        itTitle: 'Guida rapida al caffè vietnamita della mattina',
-        itExcerpt: 'Consigli veloci dal Vietnam: scelta dei chicchi e preparazione.',
-        azTitle: 'Vietnam səhər kahvesi',
-        azExcerpt: 'Dana qovrulma və bişirmə barədə qısa tövsiyələr.',
-        ukTitle: 'В&apos;єтнамська кава зранку',
-        ukExcerpt: 'Короткі поради: вибір зерна та просте приготування ранкового кави.',
-        zhTWTitle: '越南式晨間咖啡入門',
-        zhTWExcerpt: '從豆子選擇到沖煮，快速掌握越南風味咖啡。',
-        zhCNTitle: '越南式晨间咖啡入门',
-        zhCNExcerpt: '从选豆到冲煮，快速掌握越南咖啡的技巧。',
-        image:'assets/images/article-vietnam-coffee.jpg',
-        url:'/articles/vietnam-coffee/',
-        imageAlt:'ベトナム風のコーヒー'
-      },
-      {
-        date: '2026-07-11',
-        dateLabel: '2026.07.11',
-        category: '旅行 / 乗り物',
-        title: 'ベトナムでGrabを使う前に知っておきたいこと',
-        digestTitle: 'ベトナムの移動、Grabで迷わないために',
-        digestLead: '便利に使えるGrabを、乗車場所や料金で迷わず使うためのポイントです。',
-        excerpt: '配車から支払い、乗車場所の確認まで。初めてでも迷わないGrabの使い方と注意点。',
-        enTitle: 'How to use Grab safely in Vietnam',
-        enExcerpt: 'A simple guide to booking, meeting your driver, paying and avoiding common mistakes.',
-        frTitle: 'Bien utiliser Grab au Vietnam',
-        frExcerpt: 'Réservation, point de rendez-vous, paiement et précautions essentielles.',
-        esTitle: 'Cómo usar Grab en Vietnam',
-        esExcerpt: 'Guía práctica para reservar, encontrar al conductor y pagar con seguridad.',
-        viTitle: 'Cách sử dụng Grab an toàn tại Việt Nam',
-        viExcerpt: 'Hướng dẫn đặt xe, gặp tài xế, thanh toán và tránh những nhầm lẫn thường gặp.',
-        itTitle: 'Come usare Grab in sicurezza in Vietnam',
-        itExcerpt: 'Una guida semplice per prenotare, incontrare l’autista, pagare ed evitare gli errori più comuni.',
-        azTitle: 'Vyetnamda Grab-dan təhlükəsiz istifadə',
-        azExcerpt: 'Sifariş, sürücü ilə görüş, ödəniş və ümumi səhvlərdən yayınmaq üçün sadə bələdçi.',
-        ukTitle: 'Як безпечно користуватися Grab у В’єтнамі',
-        ukExcerpt: 'Простий посібник із замовлення, зустрічі з водієм, оплати та уникнення типових помилок.',
-        zhTWTitle: '在越南安全使用 Grab',
-        zhTWExcerpt: '從叫車、確認司機到付款，一次掌握常見注意事項。',
-        zhCNTitle: '在越南安全使用 Grab',
-        zhCNExcerpt: '从叫车、确认司机到付款，掌握常见注意事项。',
-        image:'assets/images/article-vietnam-grab.jpg',
-        url:'/articles/vietnam-grab/',
-        imageAlt:'ベトナムの街を走る配車サービスの車'
-      },
-      {
-        date: '2026-07-10',
-        dateLabel: '2026.07.10',
-        category: '乗り物',
-        title: '週末ドライブの10分チェックリスト',
-        digestTitle: '週末のドライブ、出発前の10分',
-        digestLead: '気持ちよく走り出すために、車と持ち物を短時間で確認します。',
-        excerpt: '出発前に車と心の準備を整える、初心者向けのチェックリストです。',
-        enTitle: '10-minute weekend drive checklist',
-        enExcerpt: 'Prepare your vehicle and route so your weekend drive starts smoothly.',
-        frTitle: 'Checklist de 10 minutes pour un week-end en voiture',
-        frExcerpt: 'Préparez véhicule et itinéraire pour bien démarrer votre weekend.',
-        esTitle: 'Checklist de 10 minutos para un viaje de fin de semana',
-        esExcerpt: 'Prepara tu vehículo y ruta para iniciar sin prisas.',
-        viTitle: 'Danh sách kiểm tra 10 phút cho chuyến đi cuối tuần',
-        viExcerpt: 'Kiểm tra xe và lộ trình để bắt đầu chuyến đi suôn sẻ.',
-        itTitle: 'Checklist di 10 minuti per il weekend in auto',
-        itExcerpt: 'Prepara auto e percorso in modo semplice prima della partenza.',
-        azTitle: 'Həftəsonu sürüş üçün 10 dəqiqəlik siyahı',
-        azExcerpt: 'Yola çıxmazdan əvvəl maşın və marşrutu yoxla.',
-        ukTitle: '10-хвилинний чекліст для виїзду',
-        ukExcerpt: 'Підготуйте авто і маршрут, щоб виїхати спокійно.',
-        zhTWTitle: '週末開車 10 分鐘檢查清單',
-        zhTWExcerpt: '出發前確認車況與路線，讓旅程更順利。',
-        zhCNTitle: '周末开车10分钟清单',
-        zhCNExcerpt: '出发前确认车辆和路线，避免手忙脚乱。',
-        image:'assets/images/article-weekend-drive.jpg',
-        url:'/articles/weekend-drive-preparation/',
-        imageAlt:'週末のドライブ'
-      },
-      {
-        date: '2026-07-08',
-        dateLabel: '2026.07.08',
-        category: '旅行',
-        title: '写真に残らない“記憶”を残す旅ノート',
-        digestTitle: '旅の空気を、短い言葉で残す',
-        digestLead: '写真だけでは残せない音や匂い、その日の気分を旅の言葉にします。',
-        excerpt: '写真では捉えきれない匂い、音、気分を短く残すメモ術。',
-        enTitle: 'Travel notes that keep memories vivid',
-        enExcerpt: 'Capture sounds, smells and moments that photographs cannot hold.',
-        frTitle: 'Un carnet de voyage pour garder les souvenirs',
-        frExcerpt: 'Conserver sons, odeurs et instants qui échappent aux photos.',
-        esTitle: 'Notas de viaje para no perder recuerdos',
-        esExcerpt: 'Anota sonidos, aromas y sensaciones que no quedan en foto.',
-        viTitle: 'Ghi chú chuyến đi để giữ ký ức',
-        viExcerpt: 'Ghi lại âm thanh, mùi hương và cảm giác không vào được ảnh.',
-        itTitle: 'Appunti di viaggio per tenere vivi i ricordi',
-        itExcerpt: 'Registra suoni, odori e sensazioni che le foto non colgono.',
-        azTitle: 'Səfər qeydləri ilə xatirələri qorumaq',
-        azExcerpt: 'Fotoqrafiyada görünməyən şeyləri yaza saxla.',
-        ukTitle: 'Нотатки в подорожі для яскравих спогадів',
-        ukExcerpt: 'Записуйте запахи, звуки та відчуття, яких немає на фото.',
-        zhTWTitle: '保留照片以外的旅行記錄',
-        zhTWExcerpt: '記錄聞到的味道、聽到的聲音與心情。',
-        zhCNTitle: '保存照片之外的旅行记忆',
-        zhCNExcerpt: '记录气味、声音和心情，让回忆更完整。',
-        image:'assets/images/article-travel-note.jpg',
-        japaneseOnly: true,
-        url:'/articles/travel-memory-notes/',
-        imageAlt:'旅行中のノート'
-      }
-    ];
-
-    const articleFilters = {
-      'rakuten-new-year-2027-air-purifiers': ['selection'],
-      'rakuten-new-year-2027-appliances': [],
-      'why-planes-avoid-thunderstorm-clouds': ['vehicles'],
-      'jal-domestic-lost-item-find-chat-guide': ['travel'],
-      'burbank-clint-eastwood': ['vehicles'],
-      'why-sasanishiki-rice-declined': ['gourmet'],
-      'why-nengajo-new-year-postcards': [],
-      'kindle-year-end-campaign-2026': [],
-      'why-japan-year-end-cleaning-susuharai': [],
-      'why-plaster-humidity': [],
-      'why-ramune-marble': ['gourmet'],
-      'furusato-year-end-2026': [],
-      'why-window-condensation': [],
-      'hanafuu-inami-lunch-2026-12-19': ['travel','gourmet'],
-      'changi-airport-cyber-incident-traveler-checks-2026-12-17': ['travel'],
-      'why-cheese-melts': ['gourmet'],
-      'kyoto-national-museum-year-of-sheep-2027-2026-12-16': ['selection'],
-      'fairfield-wakayama-susami-stay-2026-12-16': ['travel','hotel'],
-      'why-milk-pasteurization': ['gourmet'],
-      'why-milk-carton-notch': ['gourmet'],
-      'why-glestain-dimples': ['gourmet'],
-      'jal-power-bank-100wh-2027-2026-12-13': ['travel'],
-      'kitano-tenmangu-momiji-toyouke-chaya-2026-12-12': ["travel", "gourmet"],
-      'moxy-kyoto-stay-2026-12-12': ["travel", "hotel"],
-      'cup-noodle': ['gourmet'],
-      'ryokan-hiroen': ['hotel'],
-      'gecko-planthopper-honeydew-madagascar-2026-12-07': [],
-      'traditional-sake-making-koji-unesco-2026-12-07': ['selection'],
-      'amazon-japan-black-friday-2026-best-selling-laptops-2026-12-04': [],
-      'amazon-black-friday-2026-7-picks-2026-12-04': [],
-      'momoi-nurse-kokoro-book-guide-2026-11-26': ['selection'],
-      'panasonic-er-sc6a-hair-clipper-2026-11-22': ['selection'],
-      'panasonic-eh-nb70-buying-guide-2026-11-21': ['selection'],
-      'yukyu-jinrou-tensei-oboro-nari-2026-11-16': ['selection'],
-      'peacock-wha-40-steam-humidifier-2026-11-15': ['selection'],
-      'cosori-turboblaze-6l-air-fryer-2026-11-14': [],
-      'shunkai-neutral-atom-quantum-computer-2026-11-14': ['selection'],
-      'alexa-for-shopping-human-checks-2026-11-13': [],
-      'radio-five-stations-next-generation-broadcast-system-2026-11-12': [],
-      'canon-eos-r8-mark-ii-seven-checks-2026-11-11': ['selection'],
-      'shark-evopower-system-std-plus-2026-11-10': [],
-      'recolte-auto-cooking-pot-rsy2-2026-11-08': [],
-      'soracame-pro-seven-checks-2026-11-07': ['selection'],
-      'docchimo-pillow-seven-checks-2026-11-06': ['selection'],
-      'alexa-plus-japan-2026-11-01': [],
-      'ai-robot-insurance-coverage-guide-2026-10-31': [],
-      'nemuri-antimicrobial-peptide-2026-10-31': [],
-      'mitsubishi-pajero-2026-buying-guide-2026-10-31': ['selection'],
-      'instax-mini-evo-2-share-memories-2026-10-30': ['selection'],
-      'tiger-hybrid-brew-adg-a060-2026-10-29': ['selection'],
-      'aladdin-dry-circulator-buying-guide-2026-10-28': ['selection'],
-      'rede-kettle-06l-buying-guide-2026-10-27': ['selection'],
-      'kainan-sakuas-fig-parfait-tuna-mikan-2026-10-27': ['travel','gourmet'],
-      'naniwa-yodogawa-fireworks-2026-exciting-seat-2026-10-25': ['travel'],
-      'generative-ai-team-responsibilities-2026-2026-10-25': [],
-      'nikkei-kai-pr-media-analysis-agent-2026-10-25': ['selection'],
-      'homepod-mini-2-buying-guide-2026-10-19': [],
-      'rog-xbox-ally-x20-seven-checks-2026-10-16': [],
-      'sarashina-service-six-models-beta-2026-10-16': [],
-      'dyson-camerajet-seven-checks-2026-10-14': ['selection'],
-      'gemini-agent-enterprise-work-2026-10-11': [],
-      'owl-mw08-review-2026-10-11': ['selection'],
-      'anker-powerport-iii-65w-pod-review-2026-10-10': [],
-      'anker-right-angle-usb-c-cable-review-2026-10-10': [],
-      'anker-nano-power-bank-review-2026-10-10': [],
-      'hong-kong-yum-cha-sakuragawa-lunch-2026-10-10': ['gourmet'],
-      'jinshari-bonsai-ai-cultural-knowledge-2026-10-07': [],
-      'hp-dimension-google-beam-review-2026-10-06': ['selection'],
-      'plamo-3-prime-microsoft-foundry-2026-10-06': [],
-      'fairfield-by-marriott-kyoto-kyotamba-stay-2026-10-05': ['travel','hotel'],
-      'elyza-rsi-research-ai-improves-ai-2026-10-04': [],
-      'plarail-air-ana-passenger-plane-set-2026-10-04': ['selection'],
-      'tsubame-hutte-tamba-sasayama-2026-10-03': ['gourmet', 'travel'],
-      'kindle-2026-model-comparison-2026-10-03': [],'sony-berlin-philharmonic-partnership-2026-2026-10-03': [],'ai-recommendation-link-safety-2026-09-30': [],
-      'notta-memo-pro-buying-guide-2026-09-30': ['selection'],
-      'jnto-baki-smart-travel-tips-2026-09-30': ['travel'],
-      'wakoh-signatures-watch-2026-09-30': ['selection'],
-      'ricoh-gr-iv-30th-anniversary-2026-09-30': ['selection'],
-      'digital-ad-supply-chain-transparency-2026-09-30': [],
-      'oceanus-ocw-p3000-2026-09-26': ["selection"],
-      'anker-power-bank-25000mah-review-2026-09-26': [],
-      'generative-ai-wellbeing-purpose-sompo-2026-09-25': [],
-      'soundcore-space-one-pro-review-2026-09-24': [],
-      'segt-ai-evaluation-pct-explainer-2026-09-23': [],
-      'crazy-taxi-world-tour-seven-things-2026-09-23': ['selection'],
-      'moxy-umeda-2026-09-23': ['travel', 'gourmet', 'hotel'],
-      'shizushi-drive-2026-09-23': ['travel', 'gourmet'],
-      'izutsu-yatsuhashi-shinkouetsu-2026-09-23': ['gourmet', 'travel'],
-      'suito-kurawanka-fireworks-2026-report-2026-09-22': ['travel'],
-      'cesa2026-generative-ai-2026-09-21': [],
-      'arrows-alpha2-2026-09-21': ['selection'],
-      'seiko-epson-yn88-yn71-mechanical-watch-guide-2026-09-19': ['selection'],
-      'mitz-wakebukuuro-16-2026-09-17': ['travel', 'selection'],
-      'hal-3-evolution-2026-09-17': [],
-      'instax-pal-2-features-2026-09-15': ['selection'],
-      'generative-ai-search-2026-09-15': ['selection'],
-      'azusa-ice-coffee-2026-09-14': ['gourmet'],
-      'sony-wh-ch730n-2026-09-13': ['selection'],
-      'sanwa-700-tap093bk-2026-09-13': ['selection'],
-      'nasa-nikon-d5-2026-09-13': ['selection'],
-      'boso-train-replacement-2026-09-13': ['vehicles', 'travel'],
-      'kyoto-favorite-unagi-day-2026-09-07': ['gourmet'],
-      'soufuren-kyoto-shichijo-omiya-2026-09-07': ['gourmet'],
-      'seiko-lukia-liberty-limited-2026-2026-09-07': ['selection'],
-      'sony-ult-tower-7-2026-09-05': ['selection'],
-      'sharp-niah-ai-home-2026-09-04': ['selection'],
-      'garmin-fenix-9-pro-titanium-inreach-2026-09-04': ['selection'],
-      'android-motion-assist-guided-vision-2026-09-03': ['vehicles'],
-      'seiko-prospex-hbc011j-2026-09-01': ['selection'],
-      'openai-jalapeno-ai-chip-2026-09-01': ['selection'],
-      'ai-smartglasses-vietnam-travel-2026-09-01': ['travel', 'selection'],
-      'aoi-noen-fruit-cafe-2026-08-31': ['gourmet', 'travel'],
-      'jr-east-midori-no-madoguchi-ai-2026-08-30': ['vehicles', 'travel'],
-      'seiko-presage-bonsai-2026-08-28': ['selection'],
-      'gopro-mission-1-pro-ils-2026-08-27': ['selection'],
-      'google-pixel-watch-5-2026-08-26': ['selection'],
-      'news-coffee-plus-20260826': ['gourmet'],
-      'vietnam-japan-travel-news-2026-08-28': ['travel'],
-      'nasa-coffies-solar-ai-2026-08-15': ['travel'],
-      'garmin-cirqa-smart-band-2026-08-15': ['selection'],
-      'meta-glasses-2026-08-15': ['selection'],
-      'breitling-navitimer-samurai-japan-2026-08-14': ['selection'],
-      'europe-ees-etias-guide-2026-08-14': ['travel'],
-      'breitling-navitimer-concorde-2026-08-09': ['selection'],
-      'seiko-astron-hab005j-2026-08-09': ['selection'],
-      'casio-gwr-b3000-2026-08-09': ['selection'],
-      'spain-eclipse-2026-08-09': ['travel'],
-      'travel-vietnam-digest-2026-08-09': ['travel'],
-      'suma-seaworld-hotel-2026-08-09': ['travel', 'hotel'],
-      'hong-kong-dim-sum-shiki-2026-08-09': ['gourmet', 'travel'],
-      '2026-07-12': ['travel'],
-      '2026-07-11': ['vehicles', 'travel'],
-      '2026-07-10': ['vehicles'],
-      '2026-07-08': ['travel']
-    };
+    const first = [{"id":"rakuten-new-year-2027-air-purifiers","date":"2027-01-02","dateLabel":"2027.01.02","category":"Robu's Selection / 暮らし・家電","title":"楽天初売り第2弾｜シャープとダイキンの空気清浄機、支払額と還元を比較","digestTitle":"楽天初売り第2弾｜ポイントを使い切ると、安い店が入れ替わる？","digestLead":"シャープ KI-SD50-Wとダイキン MCK707A-Wの税込支払額と還元を比較。ダイキンは同じ白の2店で、先に払う金額が12,677円違いました。","enTitle":"Rakuten New Year Sale 2027, Part 2 | Sharp and Daikin air purifier prices after points","enExcerpt":"Compare upfront prices and rewards for the Sharp KI-SD50-W and Daikin MCK707A-W. The two Daikin offers differ by ¥12,677 at checkout.","image":"/assets/home/e6fb7ca445dee8af.webp","imageAlt":"ダイキン MCK707A-Wの2店の支払い差額は12,677円、還元利用後の差額は2,207円","url":"/articles/rakuten-new-year-2027-air-purifiers/","excerpt":"シャープ KI-SD50-Wとダイキン MCK707A-Wの税込支払額と還元を比較。ダイキンは同じ白の2店で、先に払う金額が12,677円違いました。","alt":"ダイキン MCK707A-Wの2店の支払い差額は12,677円、還元利用後の差額は2,207円"},{"id":"rakuten-new-year-2027-appliances","date":"2027-01-02","dateLabel":"2027.01.02","category":"家電・暮らし","title":"楽天初売り、50%ポイントバックの家電は本当に安い？現金最安と3機種を比べてみた","digestTitle":"楽天初売り、50%ポイントバックの家電は本当に安い？現金最安と3機種を比べてみた","digestLead":"シャープ KI-RX100-Wは50％還元だけだと現金最安より91円高くなります。新春祭と追加還元の上限、先に払う5万円の差、掃除機2機種の試算を比較しました。","excerpt":"シャープ KI-RX100-Wは50％還元だけだと現金最安より91円高くなります。新春祭と追加還元の上限、先に払う5万円の差、掃除機2機種の試算を比較しました。","enTitle":"Rakuten’s New Year sale: Is 50% back in points a good deal? Three appliances compared","enExcerpt":"Sharp’s KI-RX100-W costs ¥91 more after the 50% reward alone. Compare the upfront cost, reward caps and cash prices for an air purifier and two vacuums.","image":"/assets/home/afbc345273fc6d1f.webp","imageAlt":"シャープ KI-RX100-Wの基本還元後の試算と現金最安の差は91円","url":"/articles/rakuten-new-year-2027-appliances/","alt":"シャープ KI-RX100-Wの基本還元後の試算と現金最安の差は91円"},{"id":"why-planes-avoid-thunderstorm-clouds","date":"2026-12-31","dateLabel":"2026.12.31","category":"ろぶーの気になる事 / 乗り物","title":"綿菓子みたいな雲。飛ぶ側から見ると、ちょっと怖い。","digestTitle":"綿菓子みたいな雲。飛ぶ側から見ると、ちょっと怖い。","digestLead":"もくもくした白い雲は、飛ぶ側から見るとちょっと怖い。積雲が上に育つ仕組み、積乱雲のまわりの空気の動き、雲が白や黒に見える理由をやさしく紹介します。","excerpt":"もくもくした白い雲は、飛ぶ側から見るとちょっと怖い。積雲が上に育つ仕組み、積乱雲のまわりの空気の動き、雲が白や黒に見える理由をやさしく紹介します。","enTitle":"Clouds Like Cotton Candy Look a Little Scary When You’re the One Flying","enExcerpt":"Puffy white clouds look like cotton candy, but a little scary when you're the one flying. See how cumulus clouds grow and how air moves around thunderstorms.","image":"/assets/home/d7792039adabba16.webp","imageAlt":"機窓の向こうに広がる小さな積雲と遠くで縦に発達した雲のイラスト","url":"/articles/why-planes-avoid-thunderstorm-clouds/","alt":"機窓の向こうに広がる小さな積雲と遠くで縦に発達した雲のイラスト"},{"id":"jal-domestic-lost-item-find-chat-guide","date":"2026-12-30","dateLabel":"2026.12.30","category":"ろぶーの気になる事 / 旅行","title":"JAL国内線の忘れ物、どう探す？「find chat」を使う前に知りたい5つのこと","digestTitle":"JAL国内線の忘れ物、どう探す？「find chat」を使う前に知りたい5つのこと","digestLead":"JAL国内線の機内・ラウンジで忘れ物をしたときのfind chat対象範囲、受付時間、受け取り、国際線や空港ビルとの違いを公式情報で整理します。","excerpt":"JAL国内線の機内・ラウンジで忘れ物をしたときのfind chat対象範囲、受付時間、受け取り、国際線や空港ビルとの違いを公式情報で整理します。","enTitle":"How to Find a Lost Item on JAL Domestic Flights: Five Things to Know Before Using find chat","enExcerpt":"An official-source guide to JAL domestic lost items, covering find chat eligibility, response hours, collection, and the separate channels for terminals and international flights.","image":"/assets/home/c430760ab33eef87.webp","imageAlt":"搭乗口でろぶー、ミオ、リナがスマホをのぞき込み、窓の外にJAL機の尾翼が見えるAI生成イメージ","url":"/articles/jal-domestic-lost-item-find-chat-guide/","alt":"搭乗口でろぶー、ミオ、リナがスマホをのぞき込み、窓の外にJAL機の尾翼が見えるAI生成イメージ"},{"id":"burbank-clint-eastwood","date":"2026-12-30","dateLabel":"2026.12.30","category":"乗り物","title":"二十歳の僕と、クリント・イーストウッドさん","digestTitle":"二十歳の僕と、クリント・イーストウッドさん","digestLead":"1992年、バーバンク空港でヘリコプターの操縦を学んでいた二十歳の僕。クリント・イーストウッドさんと交わした「ハイ」と、今も大事にしている一枚の写真の話です。","excerpt":"1992年、バーバンク空港でヘリコプターの操縦を学んでいた二十歳の僕。クリント・イーストウッドさんと交わした「ハイ」と、今も大事にしている一枚の写真の話です。","enTitle":"Meeting Clint Eastwood When I Was Twenty","enExcerpt":"I was twenty and learning to fly helicopters at Burbank in 1992. Remembering a few hellos with Clint Eastwood, a conversation about flying and a photo I treasure.","image":"/assets/home/d98605bbd1bba5cc.webp","imageAlt":"バーバンク空港で挨拶を交わす二人の水彩画（AI生成イメージ）","url":"/articles/burbank-clint-eastwood/","alt":"バーバンク空港で挨拶を交わす二人の水彩画（AI生成イメージ）"},{"id":"why-sasanishiki-rice-declined","date":"2026-12-28","dateLabel":"2026.12.28","category":"グルメ","title":"コシヒカリはよく見るのに、ササニシキはどこへ行った？","digestTitle":"コシヒカリはよく見るのに、ササニシキはどこへ行った？","digestLead":"かつて全国2位だったササニシキ。1993年の冷害を機に宮城で起きた主力品種の交代、現在の作付割合、すしのシャリとしての特徴をたどります。","excerpt":"かつて全国2位だったササニシキ。1993年の冷害を機に宮城で起きた主力品種の交代、現在の作付割合、すしのシャリとしての特徴をたどります。","enTitle":"Koshihikari Is a Familiar Name, So Where Did Sasanishiki Go?","enExcerpt":"Sasanishiki once ranked second in Japan. Explore the 1993 cold damage, Miyagi’s shift to Hitomebore, current planting shares, and its place in sushi.","image":"/assets/home/81cc42a2d26faabe.webp","imageAlt":"藍色の皿に置いた握りずし。シャリの粒が見える","url":"/articles/why-sasanishiki-rice-declined/","alt":"藍色の皿に置いた握りずし。シャリの粒が見える"},{"id":"why-nengajo-new-year-postcards","date":"2026-12-27","dateLabel":"2026.12.27","category":"暮らし","title":"年賀状は、なぜ元日に届くの？","digestTitle":"年賀状は、なぜ元日に届くの？","digestLead":"12月27日、三枚だけ年賀状を書こうと思ったら。年賀郵便の始まり、半銭から85円までの料金、発行枚数の変化、初回のミシンと2027年用の賞品をたどります。","excerpt":"12月27日、三枚だけ年賀状を書こうと思ったら。年賀郵便の始まり、半銭から85円までの料金、発行枚数の変化、初回のミシンと2027年用の賞品をたどります。","enTitle":"Why Do Japanese New Year Cards Arrive on New Year's Day?","enExcerpt":"Why Japan sorts New Year mail in December, how a sewing machine became a grand prize, and what three handwritten cards can say in 2027.","image":"/assets/home/3cfa03b2f0cc9ae4.webp","imageAlt":"雪の朝、赤い丸ポストに年賀状を投函するろぶーと、見守るミオとリナ","url":"/articles/why-nengajo-new-year-postcards/","alt":"雪の朝、赤い丸ポストに年賀状を投函するろぶーと、見守るミオとリナ"},{"id":"kindle-year-end-campaign-2026","date":"2026-12-27","dateLabel":"2026.12.27","category":"読書・ガジェット","title":"Kindleはスマホで読める。年末は本を買う？ Kindle+で読む？","digestTitle":"Kindleはスマホで読める。年末は本を買う？ Kindle+で読む？","digestLead":"Kindleをスマホで読む方法、本の購入とKindle+の違い、12月31日のポイント還元と1月4日までの読み放題キャンペーン。","excerpt":"Kindleをスマホで読む方法、本の購入とKindle+の違い、12月31日のポイント還元と1月4日までの読み放題キャンペーン。","enTitle":"Read Kindle on Your Phone: Buy Books or Try Kindle+ This Winter?","enExcerpt":"Learn how to read Kindle books on your phone and compare Japan’s year-end book points fair with the Kindle+ subscription offer.","image":"/assets/home/54b9ea449f86be9a.webp","imageAlt":"冬のリビングで紙の本とスマートフォンを手に取るろぶーたち","url":"/articles/kindle-year-end-campaign-2026/","alt":"冬のリビングで紙の本とスマートフォンを手に取るろぶーたち"},{"id":"why-japan-year-end-cleaning-susuharai","date":"2026-12-27","dateLabel":"2026.12.27","category":"暮らし","title":"ただでさえ忙しい年末に、なぜ大掃除をするの？ 煤払いから見えた理由","digestTitle":"ただでさえ忙しい年末に、なぜ大掃除をするの？ 煤払いから見えた理由","digestLead":"忙しい年末になぜ大掃除をするのか。煤払い、歳神様、地域ごとの時期の違いを一次情報で確かめ、現代は一か所だけ整える考え方まで紹介します。","excerpt":"忙しい年末になぜ大掃除をするのか。煤払い、歳神様、地域ごとの時期の違いを一次情報で確かめ、現代は一か所だけ整える考え方まで紹介します。","enTitle":"Why Do We Deep-Clean at the Busiest Time of Year? The Meaning Behind Susuharai","enExcerpt":"Why does Japan deep-clean at year-end? Primary sources on susuharai, Toshigami and regional timing lead to a lighter modern approach.","image":"/assets/home/71d344d3d7d8dd68.webp","imageAlt":"玄関でろぶーが落ち葉を掃き、ミオが上がりかまちを、リナが靴箱を拭く様子を描いたAI生成イラスト","url":"/articles/why-japan-year-end-cleaning-susuharai/","alt":"玄関でろぶーが落ち葉を掃き、ミオが上がりかまちを、リナが靴箱を拭く様子を描いたAI生成イラスト"},{"id":"soundcore-space-one-pro-review-2026-09-24","date":"2026-12-26","dateLabel":"2026.12.26","category":"ろぶーの気になる事 / ガジェット / オーディオ / 使用記","title":"イヤホンをなくしてきた私が、Soundcore Space One Proを気に入っている理由","digestTitle":"音楽を聴かないときも、Space One Pro","digestLead":"Anker公式で12月26日に税込16,990円。私が電車や休憩室で使ってきた感想です。","excerpt":"電車や休憩室で使う私の実感と、後継機との違い。Anker公式のウィンターセールは12月26日確認で税込16,990円、12月31日17時59分までの予定です。","enTitle":"Why I Like My Soundcore Space One Pro After Losing Earbuds","enExcerpt":"My daily experience and how the two models compare. Anker Japan listed the Space One Pro at ¥16,990 on December 26. The sale ends December 31 at 5:59 p.m. JST.","image":"/assets/home/70ea45b0817c0b03.webp","url":"/articles/soundcore-space-one-pro-review/","imageAlt":"筆者が使っている黒いSoundcore Space One Pro","alt":"筆者が使っている黒いSoundcore Space One Pro"},{"id":"why-plaster-humidity","date":"2026-12-21","dateLabel":"2026.12.21","category":"暮らし","title":"漆喰の壁が吸った湿気は、どこへいく？","digestTitle":"漆喰の壁が吸った湿気は、どこへいく？","digestLead":"漆喰は湿気が多いときに水分を取り込み、空気が乾くと水蒸気として放します。壁が湿気を預かる仕組みと、CO₂で固まる理由を調べました。","excerpt":"漆喰は湿気が多いときに水分を取り込み、空気が乾くと水蒸気として放します。壁が湿気を預かる仕組みと、CO₂で固まる理由を調べました。","enTitle":"Where Does the Moisture a Plaster Wall Absorbs Go?","enExcerpt":"Lime plaster can take up moisture when the air is humid and release it when the air dries. I looked into how that works and why carbon dioxide makes the plaster harden.","image":"/assets/home/24dbb540104da93d.webp","imageAlt":"窓からの光が当たる室内の漆喰壁。AI生成イメージ。","url":"/articles/why-plaster-humidity/","alt":"窓からの光が当たる室内の漆喰壁。AI生成イメージ。"},{"id":"why-ramune-marble","date":"2026-12-20","dateLabel":"2026.12.20","category":"グルメ","title":"ラムネの瓶には、なぜビー玉が入っている？","digestTitle":"ラムネの瓶には、なぜビー玉が入っている？","digestLead":"ラムネのふたを開けると、ガラス玉が下へ落ちて音がします。飲むときに瓶の中で転がるあの玉は、開ける前には何をしていたのでしょう。","excerpt":"ラムネのふたを開けると、ガラス玉が下へ落ちて音がします。飲むときに瓶の中で転がるあの玉は、開ける前には何をしていたのでしょう。","enTitle":"Why Does a Ramune Bottle Have a Glass Marble Inside?","enExcerpt":"When you open a bottle of ramune, the glass marble falls with a clink. What was that marble doing before it started rattling around inside?","image":"/assets/home/877716ad3c6e71f9.webp","imageAlt":"ラムネ瓶の口にあるパッキンの内側に押し付けられたガラス玉","url":"/articles/why-ramune-marble/","alt":"ラムネ瓶の口にあるパッキンの内側に押し付けられたガラス玉"},{"id":"furusato-year-end-2026","date":"2026-12-19","dateLabel":"2026.12.19","category":"暮らし","title":"年末のふるさと納税、何から選ぶ？ 一人暮らしなら冷蔵庫の空きもヒントに","digestTitle":"年末のふるさと納税、何から選ぶ？ 一人暮らしなら冷蔵庫の空きもヒントに","digestLead":"一人暮らしで返礼品が多すぎないか迷ったら。冷蔵庫や受け取り時期から考える選び方と、年内の決済、控除上限、ワンストップ特例を僕の体験と一緒に紹介します。","excerpt":"一人暮らしで返礼品が多すぎないか迷ったら。冷蔵庫や受け取り時期から考える選び方と、年内の決済、控除上限、ワンストップ特例を僕の体験と一緒に紹介します。","enTitle":"Choosing a Furusato Nozei Gift at Year’s End? Check Your Fridge First","enExcerpt":"How I choose thank-you gifts that fit my kitchen, with a worked example of Japan’s hometown tax program and the deadlines for 2026 donations.","image":"/assets/home/9594c57ab36e6812.webp","imageAlt":"冬の窓辺でお米などが入った箱を開け、スマホに配達通知が届く様子","url":"/articles/furusato-year-end-2026/","alt":"冬の窓辺でお米などが入った箱を開け、スマホに配達通知が届く様子"},{"id":"why-window-condensation","date":"2026-12-19","dateLabel":"2026.12.19","category":"暮らし","title":"冬の窓は、なぜ部屋の内側が濡れる？","digestTitle":"冬の窓は、なぜ部屋の内側が濡れる？","digestLead":"冬の朝にカーテンを開けると、部屋の側の窓ガラスに水滴が付いていることがあります。窓を閉めていても濡れるのは、その水が室内の空気から来るためです。","excerpt":"冬の朝にカーテンを開けると、部屋の側の窓ガラスに水滴が付いていることがあります。窓を閉めていても濡れるのは、その水が室内の空気から来るためです。","enTitle":"Why Does the Inside of a Window Get Wet in Winter?","enExcerpt":"Open the curtains on a winter morning and you may find droplets on the room side of the glass. Even with the window closed, water can collect there be","image":"/assets/home/f71d242213506cff.webp","imageAlt":"冬の朝、部屋側に結露がついた窓。","url":"/articles/why-window-condensation/","alt":"冬の朝、部屋側に結露がついた窓。"},{"id":"hanafuu-inami-lunch-2026-12-19","date":"2026-12-19","dateLabel":"2026.12.19","category":"ろぶーの気になる事 / グルメ・旅行","title":"和歌山・印南の花風で海を眺めるランチ｜お造りと天ぷら、海老刺身の定食","digestTitle":"和歌山・印南の花風で海を眺めるランチ｜お造りと天ぷら、海老刺身の定食","digestLead":"海南サクアスからすさみへ向かう途中、国道42号沿いの食事処 花風へ。窓の外の海と、お造りと天ぷらの定食、海老刺身定食を訪問時の写真と価格で紹介します。","excerpt":"海南サクアスからすさみへ向かう途中、国道42号沿いの食事処 花風へ。窓の外の海と、お造りと天ぷらの定食、海老刺身定食を訪問時の写真と価格で紹介します。","enTitle":"Lunch with a Sea View at Hanafuu in Inami, Wakayama","enExcerpt":"A lunch stop on Route 42 between Kainan and Susami, with a sea view, sashimi and tempura, and a shrimp sashimi set. Photos and prices from our visit to Hanafuu.","image":"/assets/home/99df6d489791dade.webp","url":"/articles/hanafuu-inami-lunch/","imageAlt":"花風のお造りと天ぷらの定食","alt":"花風のお造りと天ぷらの定食"},{"id":"changi-airport-cyber-incident-traveler-checks-2026-12-17","date":"2026-12-17","dateLabel":"2026.12.17","category":"ろぶーの気になる事 / 旅行","title":"チャンギ空港のサイバー事故、旅行者は何を確認する？約170万人の予約関連データ流出を5項目で整理","digestTitle":"チャンギ空港のサイバー事故、旅行者は何を確認する？約170万人の予約関連データ流出を5項目で整理","digestLead":"チャンギ空港が予約関連データの流出を発表。約170万人分の旅券情報、影響を受けなかった情報、旅行者が確認したい点を一次情報で整理します。","excerpt":"チャンギ空港が予約関連データの流出を発表。約170万人分の旅券情報、影響を受けなかった情報、旅行者が確認したい点を一次情報で整理します。","enTitle":"Changi Airport Cyber Incident: Five Checks After Booking Data for About 1.7 Million Passengers Was Taken","enExcerpt":"Which flights were affected by the Changi Airport data breach? How to check with your airline, contact the airport and spot suspicious messages.","image":"/assets/home/68083baa0ab0f9e6.webp","url":"/articles/changi-airport-cyber-incident-traveler-checks/","imageAlt":"空港ターミナルと旅券、クラウドデータ、警告アイコンで旅行データ保護を表した横長AI生成編集用画像","alt":"空港ターミナルと旅券、クラウドデータ、警告アイコンで旅行データ保護を表した横長AI生成編集用画像"},{"id":"why-cheese-melts","date":"2026-12-17","dateLabel":"2026.12.17","category":"グルメ","title":"チーズは、なぜ溶け方が違う？","digestTitle":"チーズは、なぜ溶け方が違う？","digestLead":"じゃがいもにとろけるラクレットと、焼いても形が残るハルーミ。たんぱく質、酸度、カルシウムと製法から、チーズの溶け方の違いをひもときます。","excerpt":"じゃがいもにとろけるラクレットと、焼いても形が残るハルーミ。たんぱく質、酸度、カルシウムと製法から、チーズの溶け方の違いをひもときます。","enTitle":"Why Do Some Cheeses Melt Better Than Others?","enExcerpt":"Raclette flows over warm potatoes, while halloumi keeps its shape in a hot pan. See how proteins, acidity, calcium and cheesemaking affect how cheese melts.","image":"/assets/home/fb78ae9cc7dd5482.webp","imageAlt":"じゃがいもにとろりとかかるラクレット","url":"/articles/why-cheese-melts/","alt":"じゃがいもにとろりとかかるラクレット"},{"id":"kyoto-national-museum-year-of-sheep-2027-2026-12-16","date":"2026-12-16","dateLabel":"2026.12.16","category":"Robu's Selection / 日本文化","title":"羊は日本美術でどう描かれた？京都国立博物館「ひつじづくし」を5つの視点で見る","digestTitle":"羊は日本美術でどう描かれた？京都国立博物館「ひつじづくし」を5つの視点で見る","digestLead":"京都国立博物館の新春特集展示「ひつじづくし」を、十二支、羊と山羊、工芸の素材、雪舟作品、関連講座の5視点で公式情報から案内します。","excerpt":"京都国立博物館の新春特集展示「ひつじづくし」を、十二支、羊と山羊、工芸の素材、雪舟作品、関連講座の5視点で公式情報から案内します。","enTitle":"How Has the Sheep Appeared in Japanese Art? Five Ways to See Kyoto National Museum's Hitsuji-zukushi","enExcerpt":"An official-source guide to Kyoto National Museum's Hitsuji-zukushi exhibition through five viewpoints: zodiac imagery, sheep and goats, craft materials, Sesshu, and a related lecture.","image":"/assets/home/87d9597d763cd2db.webp","url":"/articles/kyoto-national-museum-year-of-sheep-2027/","imageAlt":"絵巻・漆・金工・染織などに広がる羊の意匠を表した横長AI生成編集用画像","alt":"絵巻・漆・金工・染織などに広がる羊の意匠を表した横長AI生成編集用画像"},{"id":"fairfield-wakayama-susami-stay-2026-12-16","date":"2026-12-16","dateLabel":"2026.12.16","category":"ろぶーの気になる事 / 旅行・宿泊","title":"フェアフィールドすさみで温泉を楽しむ","digestTitle":"フェアフィールドすさみで温泉を楽しむ","digestLead":"海側の部屋から夕日を見送り、露天風呂で波の音を聞く。フェアフィールド和歌山熊野古道すさみの一泊を、撮ってきた写真と朝食のめはり寿司とともに紹介します。","excerpt":"海側の部屋から夕日を見送り、露天風呂で波の音を聞く。フェアフィールド和歌山熊野古道すさみの一泊を、撮ってきた写真と朝食のめはり寿司とともに紹介します。","enTitle":"Enjoying the Hot Spring at Fairfield Susami","enExcerpt":"A night at Fairfield by Marriott Wakayama Kumano Kodo Susami, from sunset in an ocean-facing room to waves heard from the open-air bath and a boxed breakfast with lettuce-wrapped mehari sushi.","image":"/assets/home/a1ab08ab275f93f1.webp","url":"/articles/fairfield-wakayama-susami-stay/","imageAlt":"海側の客室の窓から、夕日とすさみの海が見える","alt":"海側の客室の窓から、夕日とすさみの海が見える"},{"id":"why-milk-pasteurization","date":"2026-12-15","dateLabel":"2026.12.15","category":"グルメ","title":"牛乳の殺菌に、なぜ2秒と30分がある？","digestTitle":"牛乳の殺菌に、なぜ2秒と30分がある？","digestLead":"牛乳の殺菌は、なぜ2秒の場合と30分の場合があるのでしょう。温度と時間の組み合わせを調べ、北海道・赤井川村の低温殺菌牛乳を使うジェラボの仕事をたどります。","excerpt":"牛乳の殺菌は、なぜ2秒の場合と30分の場合があるのでしょう。温度と時間の組み合わせを調べ、北海道・赤井川村の低温殺菌牛乳を使うジェラボの仕事をたどります。","enTitle":"Why Does Milk Pasteurization Take 2 Seconds or 30 Minutes?","enExcerpt":"Why can milk be treated in seconds or held for half an hour? See how dairies pair time and temperature, and meet a Hokkaido gelato maker who chose low-temperature pasteurized milk.","image":"/assets/home/236c0aafb7393ce0.webp","imageAlt":"牛乳パックと牛乳を注いだグラス。AI生成イメージ。","url":"/articles/why-milk-pasteurization/","alt":"牛乳パックと牛乳を注いだグラス。AI生成イメージ。"},{"id":"why-milk-carton-notch","date":"2026-12-14","dateLabel":"2026.12.14","category":"グルメ","title":"牛乳パックの上に、なぜ小さな切り欠きがある？","digestTitle":"牛乳パックの上に、なぜ小さな切り欠きがある？","digestLead":"冷蔵庫にある牛乳パックの上の端に、小さな切り欠きが入っていることがあります。指でなぞると分かるくぼみです。これは何を知らせる印なのでしょう。","excerpt":"冷蔵庫にある牛乳パックの上の端に、小さな切り欠きが入っていることがあります。指でなぞると分かるくぼみです。これは何を知らせる印なのでしょう。","enTitle":"Why Does a Milk Carton Have a Small Notch on Top?","enExcerpt":"Some milk cartons have a tiny notch along the top edge. You can feel it with a fingertip. What does it tell you?","image":"/assets/home/e93d340954a706d2.webp","imageAlt":"牛乳パックの屋根の左側にある半円形の切り欠き","url":"/articles/why-milk-carton-notch/","alt":"牛乳パックの屋根の左側にある半円形の切り欠き"},{"id":"why-glestain-dimples","date":"2026-12-13","dateLabel":"2026.12.13","category":"グルメ","title":"包丁の側面に、なぜくぼみがある？","digestTitle":"包丁の側面に、なぜくぼみがある？","digestLead":"10年以上使ってきたグレステンの包丁。側面のくぼみが切った食材を離れやすくする仕組みを、図で紹介します。","excerpt":"10年以上使ってきたグレステンの包丁。側面のくぼみが切った食材を離れやすくする仕組みを、図で紹介します。","enTitle":"Why Does a Kitchen Knife Have Dimples on the Blade?","enExcerpt":"A closer look at the dimples on the Glestain knife Roboo has used for over a decade, with diagrams that show how they help food release.","image":"/assets/home/e3900f558c952f29.webp","imageAlt":"ろぶーの左利き用グレステンの刃側面を撮った写真","url":"/articles/why-glestain-dimples/","alt":"ろぶーの左利き用グレステンの刃側面を撮った写真"},{"id":"jal-power-bank-100wh-2027-2026-12-13","date":"2026-12-13","dateLabel":"2026.12.13","category":"ろぶーの気になる事 / 旅行","title":"JALのモバイルバッテリー上限は100Whへ。2027年1月1日前に確認したい5つのこと","digestTitle":"JALのモバイルバッテリー上限は100Whへ。2027年1月1日前に確認したい5つのこと","digestLead":"JALは2027年1月1日搭乗分からモバイルバッテリーの上限を100Wh以下へ変更。預け入れ不可、個数、機内使用、90Wh製品の見方を一次情報で整理します。","excerpt":"JALは2027年1月1日搭乗分からモバイルバッテリーの上限を100Wh以下へ変更。預け入れ不可、個数、機内使用、90Wh製品の見方を一次情報で整理します。","enTitle":"JAL's Power Bank Limit Drops to 100Wh: 5 Things to Check Before January 1, 2027","enExcerpt":"JAL will lower its cabin power-bank limit to 100Wh from January 1, 2027. This primary-source checklist covers checked baggage, on-board use, and how to read a 90Wh label.","image":"/assets/home/dacbe078541d5f0c.webp","url":"/articles/jal-power-bank-100wh-2027/","imageAlt":"旅行バッグの横でモバイルバッテリーのWh表示を確認する手元を表した横長AI生成編集用画像","alt":"旅行バッグの横でモバイルバッテリーのWh表示を確認する手元を表した横長AI生成編集用画像"},{"id":"kitano-tenmangu-momiji-toyouke-chaya-2026-12-12","date":"2026-12-12","dateLabel":"2026.12.12","category":"ろぶーの気になる事 / 旅行・グルメ","title":"北野天満宮の紅葉と、とようけ茶屋の生ゆば丼｜12月の京都・北野を歩く","digestTitle":"北野天満宮の紅葉と、とようけ茶屋の生ゆば丼｜12月の京都・北野を歩く","digestLead":"2026年12月5日、京都の北野天満宮でもみじ苑へ。赤いモミジと黄色いイチョウを見たあと、とようけ茶屋で生ゆば丼と湯豆腐をいただいた日の記録です。","excerpt":"2026年12月5日、京都の北野天満宮でもみじ苑へ。赤いモミジと黄色いイチョウを見たあと、とようけ茶屋で生ゆば丼と湯豆腐をいただいた日の記録です。","enTitle":"Autumn Leaves at Kitano Tenmangu and a Yuba Bowl at Toyouke Chaya","enExcerpt":"An afternoon in Kyoto on December 5, 2026, with maple and ginkgo leaves at Kitano Tenmangu and fresh yuba, simmered tofu, and a short video at Toyouke Chaya.","image":"/assets/home/131dcdd56177b038.webp","url":"/articles/kitano-tenmangu-momiji-toyouke-chaya/","imageAlt":"北野天満宮の紅葉と、とようけ茶屋の生ゆば丼｜12月の京都・北野を歩く","alt":"北野天満宮の紅葉と、とようけ茶屋の生ゆば丼｜12月の京都・北野を歩く"}];
+    const pages = {"all":{"files":[null,"/assets/home/3b55700da607e715.json","/assets/home/c063813ea7b2ee68.json","/assets/home/c55ced9243686072.json","/assets/home/18848937c354fd16.json","/assets/home/2defcfa8367a741f.json"],"total":136},"gourmet":{"files":["/assets/home/0f51411053ea0604.json"],"total":21},"vehicles":{"files":["/assets/home/e947f962b18d8660.json"],"total":7},"travel":{"files":["/assets/home/7e7426f872218be0.json","/assets/home/8fe106b112872090.json"],"total":31},"hotel":{"files":["/assets/home/6ddb7ed5ae875d1c.json"],"total":6},"selection":{"files":["/assets/home/3431e2b17aa0b122.json","/assets/home/f2be82a7460d5cf6.json","/assets/home/d7de4f74029e55ad.json"],"total":51},"ai":{"files":["/assets/home/b1e4abb5643f81f1.json","/assets/home/6a6b9f7891fc66b2.json"],"total":25},"devices":{"files":["/assets/home/2a4103d5a32d9c83.json"],"total":14},"home":{"files":["/assets/home/d6a36f74d0f65111.json"],"total":19},"science":{"files":["/assets/home/1d11d2c246888b62.json"],"total":10},"sound":{"files":["/assets/home/748fb256906d5460.json"],"total":6},"books":{"files":["/assets/home/812d8f7ea21e9bb1.json"],"total":3}};
     const comingSoonFilters = new Set([]);
     const comingSoonImages = {
       all:'assets/images/coming-soon-guide-v7.png',
@@ -1214,110 +458,6 @@
       travel:'assets/images/coming-soon-guide-v7.png',
       selection:'assets/images/coming-soon-guide-v7.png',
       fallback:'assets/images/coming-soon-guide-v7.png'
-    };
-    const photoDescriptions = {
-      'why-planes-avoid-thunderstorm-clouds': "機窓の向こうに広がる小さな積雲と遠くで縦に発達した雲のイラスト",
-      'jal-domestic-lost-item-find-chat-guide': "搭乗口でろぶー、ミオ、リナがスマホをのぞき込み、窓の外にJAL機の尾翼が見えるAI生成イメージ",
-      'burbank-clint-eastwood': 'バーバンク空港で挨拶を交わす二人の水彩画（AI生成イメージ）',
-      'cup-noodle': '麺の下にすき間があるカップヌードルのAI断面イメージ',
-      'ryokan-hiroen': '庭を望む窓際の椅子とテーブルを描いたAI生成イメージ',
-      'anker-power-bank-25000mah-review-2026-09-26':'残量66％を表示したAnker Power Bankの実物写真',
-      'generative-ai-wellbeing-purpose-sompo-2026-09-25':'生成AIと生きがいを考えるAI生成イメージ',
-      'cesa2026-generative-ai-2026-09-21':'ゲーム制作チームがAI生成素材を人の目で確認するAI生成イメージ',
-      'arrows-alpha2-2026-09-21':'arrows Alpha2をイメージしたAI生成画像',
-      'seiko-epson-yn88-yn71-mechanical-watch-guide-2026-09-19':'鉄拳8 麗奈モデルの配色と構成を参考にしたロゴなしAI生成イメージ',
-      'mitz-wakebukuuro-16-2026-09-17':'3つの収納室に着替え、濡れ物、小物を分ける軽量トラベルバッグのAI生成コンセプト画像',
-      'instax-pal-2-features-2026-09-15':'instax Pal 2の光学ファインダーと天面モニターが見える斜め上からのAI生成イメージ',
-      'generative-ai-search-2026-09-15':'従来の検索画面と生成AIの回答を見比べながら情報を確認するAI生成イメージ',
-      'azusa-ice-coffee-2026-09-14':'上高地あずさ珈琲で本人が撮影した、氷の器に入った珈琲と信州ミルク',
-      'sony-wh-ch730n-2026-09-13':'WH-CH730Nの外観を参照して生成した黒いワイヤレスヘッドホンのAI生成イメージ',
-      'sanwa-700-tap093bk-2026-09-13':'ホテルの机で複数の旅行用デバイスへ給電する黒い直挿し電源タップのAI生成イメージ',
-      'nasa-nikon-d5-2026-09-13':'オリオン宇宙船を思わせる船内の窓辺に置かれたプロ向け一眼レフと地球のAI生成イメージ',
-      'kyoto-favorite-unagi-day-2026-09-07':'舞坂 本店で味わった鰻セット',
-      'soufuren-kyoto-shichijo-omiya-2026-09-07':'想夫恋 京都七条大宮店の外観',
-      'seiko-lukia-liberty-limited-2026-2026-09-07': '公式3モデルを参照し、花柄替えバンドを装着したルキア限定モデルのAI生成イメージ',
-      'sony-ult-tower-7-2026-09-05':'夕暮れのテラスに置かれた大型パーティースピーカーを描いたAI生成イメージ',
-      'sharp-niah-ai-home-2026-09-04':'明るい日本のリビングで家電とつながるAIアシスタントを表現したAI生成イメージ',
-      'garmin-fenix-9-pro-titanium-inreach-2026-09-04':'濃紺の岩肌に置かれたチタン調ケースのアウトドアGPSウォッチを描いたAI生成イメージ',
-      'android-motion-assist-guided-vision-2026-09-03':'走行中の車の後部座席で同乗者がスマートフォンを見る説明用AI生成画像',
-      'openai-jalapeno-ai-chip-2026-09-01':'OpenAIの独自AI推論チップJalapeñoを運用するデータセンターのAI生成イメージ',
-      'ai-smartglasses-vietnam-travel-2026-09-01':'空港でAIスマートグラスを着用する旅行者のAI生成イメージ',
-      'aoi-noen-fruit-cafe-2026-08-31':'夜のくだもの王国 アオイ農園で本人が撮影した外観写真',
-      'jr-east-midori-no-madoguchi-ai-2026-08-30':'駅のAI案内端末と人の係員が連携する様子を表現したAI生成イメージ',
-      'gopro-mission-1-pro-ils-2026-08-27':'雪山で小型レンズ交換式カメラを使用するAI生成イメージ',
-      'google-pixel-watch-5-2026-08-26':'夜の街で腕に着けた丸型スマートウォッチのAI生成イメージ',
-      'nasa-coffies-solar-ai-2026-08-15':'太陽の活動領域を示すNASA AI研究の解説イメージ',
-      'garmin-cirqa-smart-band-2026-08-15':'4色の画面なしスマートバンドを異なる角度から見せたAI生成イメージ',
-      'meta-glasses-2026-08-15':'Meta Glassesを題材にしたAI生成イメージ',
-      'breitling-navitimer-samurai-japan-2026-08-14':'ブライトリング ナビタイマー GMT 41 侍ジャパンのAI生成説明画像',
-      'europe-ees-etias-guide-2026-08-14':'欧州旅行の出入国手続きを案内する説明用イメージ',
-      'breitling-navitimer-concorde-2026-08-09':'ブライトリング ナビタイマー コンコルドのAI生成説明用CG',
-      'seiko-astron-hab005j-2026-08-09':'セイコー アストロン HAB005JのAI生成説明用CG',
-      'casio-gwr-b3000-2026-08-09':'カシオ G-SHOCK GWR-B3000のAI生成説明用CG',
-      'spain-eclipse-2026-08-09':'スペインで皆既日食を見上げるレン、ミオ、リナのバックショット（AI生成）',
-      'travel-vietnam-digest-2026-08-09':'ユーザー提供の海外旅行動画',
-      'suma-seaworld-hotel-2026-08-09':'須磨シーワールドホテルで撮影した写真',
-      'hong-kong-dim-sum-shiki-2026-08-09':'香港点心専門店 四季の外観',
-      '2026-07-12':'ベトナムのコーヒー',
-      '2026-07-11':'ベトナムのGrab利用ガイド',
-      '2026-07-10':'週末ドライブ準備',
-      '2026-07-08':'旅行ノート'
-    };
-    const articleDetails = {
-      '2026-07-12': `<div class="article-detail">
-        <h3>地元で親しまれる、ベトナムコーヒーの店</h3>
-        <p>ベトナムのコーヒーは、濃く抽出したロブスタ豆に練乳を合わせる一杯だけではありません。街ごとに違う味と空気があり、店選びそのものが旅の楽しみです。評判や営業状況は変わるため、訪問前に公式情報も確認してください。</p>
-        <div class="coffee-shop-list">
-          <div class="coffee-shop"><strong>Café Giảng（ハノイ）</strong><span>39 Nguyễn Hữu Huân, Hoàn Kiếm</span>1946年創業。卵黄のクリームと濃いコーヒーを合わせた「エッグコーヒー」で知られる老舗です。</div>
-          <div class="coffee-shop"><strong>96B café &amp; roastery（ホーチミン）</strong><span>96B Phan Ngữ, Tân Định</span>ベトナム産のロブスタ、アラビカ、リベリカなど、豆の個性を比べたい人に向くロースタリーです。</div>
-          <div class="coffee-shop"><strong>43 Factory Coffee Roaster（ダナン）</strong><span>Đà Nẵng</span>豆の産地や抽出にこだわるスペシャルティコーヒー店。すっきりした一杯を試したい日に。</div>
-        </div>
-
-        <h3>まず覚えたい定番コーヒー</h3>
-        <ul>
-          <li><strong>cà phê sữa đá</strong>：濃いコーヒー＋練乳＋氷。甘くて力強い定番。</li>
-          <li><strong>cà phê đen đá</strong>：練乳なしのアイスブラック。苦味がはっきりしています。</li>
-          <li><strong>cà phê trứng</strong>：卵黄のふわりとしたクリームをのせる、ハノイ名物。</li>
-          <li><strong>cà phê muối</strong>：塩味のクリームで甘さと苦味を引き立てる一杯。</li>
-        </ul>
-
-        <h3>そのまま使える注文のことば</h3>
-        <p>ベトナム語にカーソルを合わせると、カタカナの読み方が出ます。スマートフォンではベトナム語をタップしてください。</p>
-        <div class="phrase-list">
-          <div class="phrase-row"><span class="vietnamese-phrase" tabindex="0" role="button" data-katakana="チョー トイ モッ カーフェー スア ダー">Cho tôi một cà phê sữa đá.</span><span class="phrase-meaning">アイス練乳コーヒーを1つください。</span></div>
-          <div class="phrase-row"><span class="vietnamese-phrase" tabindex="0" role="button" data-katakana="チョー トイ モッ カーフェー デン ダー">Cho tôi một cà phê đen đá.</span><span class="phrase-meaning">アイスブラックコーヒーを1つください。</span></div>
-          <div class="phrase-row"><span class="vietnamese-phrase" tabindex="0" role="button" data-katakana="イット ドゥオン">Ít đường.</span><span class="phrase-meaning">砂糖は少なめで。</span></div>
-          <div class="phrase-row"><span class="vietnamese-phrase" tabindex="0" role="button" data-katakana="コン ドゥオン">Không đường.</span><span class="phrase-meaning">砂糖なしで。</span></div>
-          <div class="phrase-row"><span class="vietnamese-phrase" tabindex="0" role="button" data-katakana="コン スア">Không sữa.</span><span class="phrase-meaning">ミルク（練乳）なしで。</span></div>
-          <div class="phrase-row"><span class="vietnamese-phrase" tabindex="0" role="button" data-katakana="ウオン オー ダイ">Uống ở đây.</span><span class="phrase-meaning">ここで飲みます。</span></div>
-          <div class="phrase-row"><span class="vietnamese-phrase" tabindex="0" role="button" data-katakana="マン ディ">Mang đi.</span><span class="phrase-meaning">持ち帰りで。</span></div>
-          <div class="phrase-row"><span class="vietnamese-phrase" tabindex="0" role="button" data-katakana="バオ ニュー ティエン">Bao nhiêu tiền?</span><span class="phrase-meaning">いくらですか？</span></div>
-        </div>
-        <div class="article-note">カタカナは発音の目安です。声調を含む実際の発音は地域によって少し異なります。注文時は画面のベトナム語を店員さんに見せても伝わりやすくなります。</div>
-      </div>`,
-      '2026-07-11': `<div class="article-detail">
-        <h3>Grabはベトナム移動の強い味方</h3>
-        <p>Grabはアプリで行き先と料金の目安を確認してから車やバイクを呼べる配車サービスです。流しの車との交渉が不安な時や、目的地の発音に自信がない時にも便利です。</p>
-        <h3>乗るまでの手順</h3>
-        <ol>
-          <li>通信できるSIMまたはWi-Fiを用意し、Grabアプリを設定する。</li>
-          <li>現在地のピンを、車が停まりやすい場所へ合わせる。</li>
-          <li>目的地を入力し、GrabBike・GrabCarなど車種と料金を確認する。</li>
-          <li>予約後に、ナンバープレート・車種・運転手の写真を照合する。</li>
-          <li>乗車後もアプリのルートを確認し、到着したら選択した方法で支払う。</li>
-        </ol>
-        <h3>ここは必ず確認</h3>
-        <ul>
-          <li><strong>ナンバープレート：</strong>アプリ表示と違う車には乗らない。</li>
-          <li><strong>乗車地点：</strong>空港や大型施設では専用の乗車場所が指定される場合があります。</li>
-          <li><strong>現金払い：</strong>大きなお札だけでなく、小額紙幣も用意しておく。</li>
-          <li><strong>追加請求：</strong>アプリ外で不自然な金額を求められたら、その場で承諾せず明細を確認する。</li>
-          <li><strong>GrabBike：</strong>ヘルメットを正しく着用し、大きな荷物がある時は車を選ぶ。</li>
-        </ul>
-        <div class="article-note">料金・対応エリア・決済方法は変更されることがあります。予約画面に表示される最新情報を確認してください。緊急時に備え、車両情報を同行者へ共有しておくと安心です。</div>
-      </div>`,
-      '2026-07-10': `<div class="article-detail"><h3>出発前の安全チェック</h3><p>車の点検・移動時間・持ち物を1ページで確認。</p><ul><li>タイヤ空気圧</li><li>燃料残量</li><li>保険書類の確認</li></ul></div>`,
-      '2026-07-08': `<div class="article-detail"><h3>写真に残らないものを、一言で残す</h3><p>匂い、音、温度、会話を、旅を止めない短いメモにします。</p><ul><li>その場の1分メモ</li><li>夜の5分整理</li><li>帰宅後の再編集</li></ul></div>`
     };
 
     const isPreview = document.documentElement.dataset.runtime === 'preview';
@@ -1413,129 +553,56 @@
     }
 
     // Additional collections for articles without a matching header tab.
-    const readingTopics = {
-      "ai": {
-        "ja": "AI・ロボット",
-        "en": "AI and robotics",
-        "urls": [
-          "/articles/ai-recommendation-link-safety/",
-          "/articles/ai-robot-insurance-coverage-guide/",
-          "/articles/alexa-for-shopping-human-checks/",
-          "/articles/alexa-plus-japan/",
-          "/articles/cesa2026-generative-ai/",
-          "/articles/digital-ad-supply-chain-transparency/",
-          "/articles/elyza-rsi-research-ai-improves-ai/",
-          "/articles/gemini-agent-enterprise-work/",
-          "/articles/generative-ai-team-responsibilities-2026/",
-          "/articles/generative-ai-wellbeing-purpose-sompo/",
-          "/articles/hal-3-evolution-2026/",
-          "/articles/jinshari-bonsai-ai-cultural-knowledge/",
-          "/articles/plamo-3-prime-microsoft-foundry/",
-          "/articles/sarashina-service-six-models-beta/",
-          "/articles/segt-ai-evaluation-pct-explainer/",
-          "/articles/generative-ai-search-2026/",
-          "/articles/hp-dimension-google-beam-review/",
-          "/articles/jr-east-midori-no-madoguchi-ai/",
-          "/articles/meta-glasses/",
-          "/articles/nasa-coffies-solar-ai/",
-          "/articles/nikkei-kai-pr-media-analysis-agent/",
-          "/articles/notta-memo-pro-buying-guide/",
-          "/articles/openai-jalapeno-ai-chip/",
-          "/articles/sharp-niah-ai-home/",
-          "/articles/soracame-pro-seven-checks/"
-        ]
-      },
-      "devices": {
-        "ja": "パソコン・ガジェット",
-        "en": "Computers and gadgets",
-        "urls": [
-          "/articles/amazon-japan-black-friday-2026-best-selling-laptops/",
-          "/articles/anker-nano-power-bank-review/",
-          "/articles/anker-power-bank-25000mah-review/",
-          "/articles/anker-powerport-iii-65w-pod-review/",
-          "/articles/anker-right-angle-usb-c-cable-review/",
-          "/articles/rog-xbox-ally-x20-seven-checks/",
-          "/articles/arrows-alpha2-durability-ai-healthcare/",
-          "/articles/google-pixel-watch-5/",
-          "/articles/jal-power-bank-100wh-2027/",
-          "/articles/kindle-2026-model-comparison/",
-          "/articles/meta-glasses/",
-          "/articles/notta-memo-pro-buying-guide/",
-          "/articles/owl-mw08-review/",
-          "/articles/sanwa-700-tap093bk/"
-        ]
-      },
-      "home": {
-        "ja": "家電・暮らし",
-        "en": "Home and appliances",
-        "urls": [
-          "/articles/rakuten-new-year-2027-air-purifiers/",
-          "/articles/rakuten-new-year-2027-appliances/",
-          "/articles/amazon-black-friday-2026-7-picks/",
-          "/articles/cosori-turboblaze-6l-air-fryer/",
-          "/articles/furusato-year-end-2026/",
-          "/articles/recolte-auto-cooking-pot-rsy2/",
-          "/articles/shark-evopower-system-std-plus/",
-          "/articles/aladdin-dry-circulator-buying-guide/",
-          "/articles/docchimo-pillow-seven-checks/",
-          "/articles/dyson-camerajet-seven-checks/",
-          "/articles/panasonic-eh-nb70-buying-guide/",
-          "/articles/panasonic-er-sc6a-hair-clipper/",
-          "/articles/peacock-wha-40-steam-humidifier/",
-          "/articles/rede-kettle-06l-buying-guide/",
-          "/articles/sharp-niah-ai-home/",
-          "/articles/tiger-hybrid-brew-adg-a060/",
-          "/articles/why-cheese-melts/",
-          "/articles/why-japan-year-end-cleaning-susuharai/",
-          "/articles/why-window-condensation/"
-        ]
-      },
-      "science": {
-        "ja": "科学・自然",
-        "en": "Science and nature",
-        "urls": [
-          "/articles/gecko-planthopper-honeydew-madagascar/",
-          "/articles/nemuri-antimicrobial-peptide/",
-          "/articles/2026-08-09-spain-eclipse/",
-          "/articles/nasa-coffies-solar-ai/",
-          "/articles/shunkai-neutral-atom-quantum-computer/",
-          "/articles/why-cheese-melts/",
-          "/articles/why-milk-pasteurization/",
-          "/articles/why-planes-avoid-thunderstorm-clouds/",
-          "/articles/why-plaster-humidity/",
-          "/articles/why-window-condensation/"
-        ]
-      },
-      "sound": {
-        "ja": "音楽・オーディオ",
-        "en": "Music and audio",
-        "urls": [
-          "/articles/homepod-mini-2-buying-guide/",
-          "/articles/radio-five-stations-next-generation-broadcast-system/",
-          "/articles/sony-berlin-philharmonic-partnership-2026/",
-          "/articles/soundcore-space-one-pro-review/",
-          "/articles/sony-ult-tower-7/",
-          "/articles/sony-wh-ch730n-noise-canceling-headphones/"
-        ]
-      },
-      "books": {
-        "ja": "本・読書",
-        "en": "Books and reading",
-        "urls": [
-          "/articles/kindle-2026-model-comparison/",
-          "/articles/kindle-year-end-campaign-2026/",
-          "/articles/momoi-nurse-kokoro-book-guide/"
-        ]
-      }
-    };
-
-    function visibleArticles() {
-      const topic = Object.hasOwn(readingTopics, activeFilter) ? readingTopics[activeFilter] : null;
-      return [...articles].filter(article =>
-        topic ? topic.urls.includes(article.url)
-          : activeFilter === 'all' || (articleFilters[articleKey(article)] || []).includes(activeFilter)
-      ).sort((a,b)=>b.date.localeCompare(a.date));
+    const readingTopics = {"ai":{"ja":"AI・ロボット","en":"AI and robotics"},"devices":{"ja":"パソコン・ガジェット","en":"Computers and gadgets"},"home":{"ja":"家電・暮らし","en":"Home and appliances"},"science":{"ja":"科学・自然","en":"Science and nature"},"sound":{"ja":"音楽・オーディオ","en":"Music and audio"},"books":{"ja":"本・読書","en":"Books and reading"}};
+    const more = document.querySelector('#more');
+    const statusLine = document.querySelector('#count');
+    const picks = document.querySelector('#picks');
+    const articles = [];
+    let revision = 0, busy = false, failed = false;
+    function visibleArticles() { return articles; }
+    function updatePager() {
+      const en = currentLanguage === 'en';
+      const total = pages[activeFilter].total;
+      more.hidden = articles.length >= total;
+      more.disabled = busy;
+      more.textContent = failed ? (en?'Retry':'再読み込み') : busy ? (en?'Loading…':'読み込み中…') : (en?'Show more':'もっと見る');
+      statusLine.textContent = failed ? (en?'Could not load articles.':'記事を読み込めませんでした。') :
+        (en ? articles.length+' of '+total : total+'件中 '+articles.length+'件を表示');
+      picks.hidden = activeFilter !== 'all';
+      picks.querySelector('strong').textContent = en?'Featured':'おすすめ記事';
+      picks.querySelector('div').replaceChildren(...[0,2,4].map(i=>{
+        const a=first[i], link=document.createElement('a');
+        link.href=previewHref(a);
+        link.textContent=translated(a,localeText[currentLanguage]).title;
+        return link;
+      }));
     }
+    async function nextPage() {
+      if(busy) return;
+      const file=pages[activeFilter].files[articles.length/24];
+      if(!file) return;
+      const ticket=revision;
+      busy=true; failed=false; updatePager();
+      try {
+        const response=await fetch(file);
+        if(!response.ok) throw Error(response.status);
+        const batch=await response.json();
+        if(ticket!==revision) return;
+        if(!Array.isArray(batch)||batch.length!==Math.min(24,pages[activeFilter].total-articles.length)) throw Error('Invalid page');
+        const start=articles.length;
+        articles.push(...batch);
+        if(!start) applyLanguage(currentLanguage);
+        else {
+          cards.insertAdjacentHTML('beforeend',cardHTML(batch,localeText[currentLanguage]));
+          if(document.activeElement===more) cards.children[start].querySelector('a').focus({preventScroll:true});
+        }
+      } catch(error) {
+        if(ticket===revision) {failed=true; console.error(error)}
+      } finally {
+        if(ticket===revision){ busy=false;updatePager() }
+      }
+    }
+    more.addEventListener('click',nextPage);
 
     function applyCategoryFilterFromLocation({ scroll = false } = {}) {
       const filterFromHash = window.location.hash.slice(1).toLowerCase();
@@ -1544,7 +611,10 @@
         || document.querySelector('.nav a[data-filter="all"]');
 
       const isTopic = Object.hasOwn(readingTopics, filterFromHash);
+      revision++; busy=failed=false; articles.length=0;
       activeFilter = isTopic ? filterFromHash : (categoryLink?.dataset.filter || 'all');
+      if(activeFilter==='all') articles.push(...first);
+      else if(pages[activeFilter].total) nextPage();
       selectedDigestDate = '';
       document.querySelectorAll('.nav a[data-filter]').forEach((link) => {
         if (!isTopic && link === categoryLink) link.setAttribute('aria-current', 'page');
@@ -1592,6 +662,30 @@
       });
     }
 
+    function cardHTML(filteredArticles,locale){
+      return filteredArticles.map((article) => {
+          const { title, excerpt } = translated(article, locale);
+          const key = articleKey(article);
+          const readInJapanese = currentLanguage === 'en' && article.japaneseOnly;
+          const readLabel = readInJapanese ? 'Read in Japanese' : locale.read;
+          const linkLanguage = readInJapanese ? ' hreflang="ja"' : '';
+          const imageLinkLabel = readInJapanese ? title + ' (Japanese article)' : title;
+          const media = `<img class="card-image" src="${article.image}" alt="${currentLanguage==='ja'?article.alt:title}" loading="lazy" decoding="async" width="640" height="360">`;
+          return `
+            <article class="card">
+              <a class="card-image-link article-preview-link" href="${previewHref(article)}" data-article-date="${key}" data-read-label="${readLabel}" aria-label="${imageLinkLabel}"${linkLanguage}>
+                ${media}
+              </a>
+              <div class="card-body">
+                <small>${article.category} / ${article.dateLabel}</small>
+                <h3>${title}</h3>
+                <p>${excerpt}</p>
+                <a class="article-preview-link" href="${previewHref(article)}" data-article-date="${key}"${linkLanguage}>${readLabel}</a>
+              </div>
+            </article>
+          `;
+        }).join('');
+    }
     function applyLanguage(language) {
       currentLanguage = localeText[language] ? language : 'ja';
       const locale = localeText[currentLanguage];
@@ -1642,7 +736,12 @@
       consentApprove.textContent = currentLanguage === 'ja' ? '許可する' : 'Allow';
       consentDeny.textContent = currentLanguage === 'ja' ? '今は許可しない' : 'Not now';
 
+      document.querySelector('.pager a').textContent=currentLanguage==='ja'?'サイトマップ':'Sitemap';
+      updatePager();
       const filteredArticles = visibleArticles();
+      if(!filteredArticles.length && pages[activeFilter].total){
+        cards.replaceChildren();button.hidden=true;digest.classList.remove('open');button.setAttribute('aria-expanded','false');
+      } else
       if (comingSoonFilters.has(activeFilter) || filteredArticles.length === 0) {
         const comingSoonImage = comingSoonImages[activeFilter] || comingSoonImages.fallback;
         cards.innerHTML = `<section class="coming-soon" aria-label="Coming... eventually" style="--coming-soon-image:url('${comingSoonImage}')"><div class="coming-soon-copy"><h3>Coming... eventually</h3><p>${locale.soon}</p></div></section>`;
@@ -1651,32 +750,7 @@
         button.hidden = true;
       } else {
         button.hidden = false;
-        cards.innerHTML = filteredArticles.map((article) => {
-          const { title, excerpt } = translated(article, locale);
-          const key = articleKey(article);
-          const readInJapanese = currentLanguage === 'en' && article.japaneseOnly;
-          const readLabel = readInJapanese ? 'Read in Japanese' : locale.read;
-          const linkLanguage = readInJapanese ? ' hreflang="ja"' : '';
-          const imageLinkLabel = readInJapanese ? title + ' (Japanese article)' : title;
-          const media = article.video
-            ? `<video class="card-image" muted playsinline preload="metadata" poster="${article.image}" aria-label="${currentLanguage === 'ja' ? (photoDescriptions[key] || '') : title}"><source src="${article.video}" type="video/mp4"></video>`
-            : article.spritePreview
-              ? `<svg class="card-image" viewBox="0 0 384 512" role="img" aria-label="${currentLanguage === 'ja' ? (photoDescriptions[key] || '') : title}" preserveAspectRatio="xMidYMid meet"><image href="${article.image}" width="1536" height="1024"></image></svg>`
-              : `<img class="card-image" src="${article.image}" alt="${currentLanguage === 'ja' ? (photoDescriptions[key] || '') : title}" loading="lazy" decoding="async" width="800" height="450">`;
-          return `
-            <article class="card">
-              <a class="card-image-link article-preview-link" href="${previewHref(article)}" data-article-date="${key}" data-read-label="${readLabel}" aria-label="${imageLinkLabel}"${linkLanguage}>
-                ${media}
-              </a>
-              <div class="card-body">
-                <small>${article.category} / ${article.dateLabel}</small>
-                <h3>${title}</h3>
-                <p>${excerpt}</p>
-                <a class="article-preview-link" href="${previewHref(article)}" data-article-date="${key}"${linkLanguage}>${readLabel}</a>
-              </div>
-            </article>
-          `;
-        }).join('');
+        cards.innerHTML = cardHTML(filteredArticles,locale);
         if (!selectedDigestDate) selectedDigestDate = articleKey(filteredArticles[0] || articles[0]);
         const selectedArticle = getLocalArticle(selectedDigestDate) || filteredArticles[0] || articles[0];
         renderDigest(selectedArticle, locale);
