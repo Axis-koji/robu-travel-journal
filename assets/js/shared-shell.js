@@ -291,7 +291,7 @@
 
   function currentNavigationKey(shellTheme) {
     if (shellTheme === 'selection') return 'selection';
-    if (/^\/(?:en\/)?articles\/(?:travel-journal|2018-kansai-hong-kong|2018-hong-kong-jade-garden|2018-hong-kong-skycity|2018-fukuoka-[a-z0-9-]+)\/?$/.test(currentPath)) return 'journal';
+    if (/^\/(?:en\/)?articles\/(?:travel-journal|2017-vietnam-bac-giang|2018-kansai-hong-kong|2018-hong-kong-jade-garden|2018-hong-kong-skycity|2018-fukuoka-[a-z0-9-]+)\/?$/.test(currentPath)) return 'journal';
     if (/^\/about\/?$/.test(currentPath)) return 'about';
     if (/^\/(?:en\/)?(?:why\/?|articles\/(?:ryokan-hiroen|cup-noodle)\/?)$/.test(currentPath)) return 'why';
     return regularArticleNavigation[currentPath] || 'home';
